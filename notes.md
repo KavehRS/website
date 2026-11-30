@@ -14,18 +14,6 @@ body_class: notes-hub
 <ol class="note-list" data-hub-list>
   {% assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
   {% for post in notes %}
-  {% include note-label.html post=post %}
-  <li>
-    <div class="note-meta">
-      <span>{{ note_label }}</span>
-      {% if post.date %}
-      <time datetime="{{ post.date | date_to_xmlschema }}">{% include jalali-date.html date=post.date %}</time>
-      {% endif %}
-    </div>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    {% if post.description %}
-    <p lang="fa" dir="rtl">{{ post.description }}</p>
-    {% endif %}
-  </li>
+  {% include note-list-item.html post=post %}
   {% endfor %}
 </ol>
