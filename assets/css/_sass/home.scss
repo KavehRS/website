@@ -101,7 +101,7 @@ html:has(body.site-home) { background: $ink; }
   max-width: 1120px;
   margin: 0 auto;
   min-height: 4.25rem;
-  padding: 0.4rem 1.5rem;
+  padding: 0 1.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -119,8 +119,15 @@ html:has(body.site-home) { background: $ink; }
 
 .site-logo {
   display: block;
-  height: 6.5rem;
   width: auto;
+}
+
+.site-brand .site-logo {
+  height: 2.5rem;
+}
+
+.site-footer-brand .site-logo {
+  height: 6.5rem;
 }
 
 .site-nav {
@@ -193,7 +200,7 @@ html:has(body.site-home) { background: $ink; }
 }
 
 .site-page {
-  padding-top: 7.35rem;
+  padding-top: 4.25rem;
 }
 
 .site-page main {
@@ -895,7 +902,7 @@ html { scroll-behavior: smooth; }
     column-gap: 1.25rem;
   }
 
-  .site-logo {
+  .site-footer-brand .site-logo {
     height: 5.25rem;
   }
 }
