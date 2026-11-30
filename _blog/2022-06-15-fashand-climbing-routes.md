@@ -9,7 +9,7 @@ description: >-
 date: 2022-06-15
 report_status: completed
 categories: [rock-climbing]
-tags: [سنگ‌نوردی, فشند, البرز, مسیر]
+tags: [Mountaineering, سنگ‌نوردی, فشند, البرز, مسیر]
 image: /assets/mount/logbook/2022-06-15-fashand-climbing-routes/fashand-climbing-01.jpg
 peak:
   name: منطقه سنگ‌نوردی فشند

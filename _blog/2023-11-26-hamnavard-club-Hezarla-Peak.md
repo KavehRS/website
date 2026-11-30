@@ -5,6 +5,7 @@ lang: fa-IR
 dir_attr: rtl
 description: "گزارش صعود زمستانه قله هزارلا (۳۵۵۶ م) با باشگاه همنورد تهران در ۵ آذر ۱۴۰۲؛ مسیر وارنگه‌رود و جزئیات برنامه."
 date: 2023-11-26
+tags: [Mountaineering]
 categories: [winter-ascent, hiking]
 image: /assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/3.jpg
 peak:
