@@ -1,7 +1,9 @@
 <footer class="site-footer" dir="ltr">
   <div class="site-footer-inner">
     <div class="site-footer-top">
-      <a class="site-footer-brand" href="{{ '/' | relative_url }}">KavehRS.</a>
+      <a class="site-footer-brand" href="{{ '/' | relative_url }}">
+        <img class="site-logo" src="{{ '/assets/images/logos/2/kavehrs.jpg' | relative_url }}" alt="KavehRS" width="702" height="642">
+      </a>
       <form class="site-footer-search" action="{{ '/notes/' | relative_url }}" method="get" role="search">
         <label class="visually-hidden" for="footer-q">Search notes</label>
         <input id="footer-q" type="search" name="q" placeholder="Search notes" autocomplete="off">
@@ -39,19 +41,13 @@
         {% endunless %}
       </div>
       <div class="site-footer-columns">
-        <nav class="site-footer-sites" aria-label="Sites">
+        <nav aria-label="Sites">
           <ul class="site-footer-col">
             <li><a href="https://www.theuiaa.org/">UIAA</a></li>
             <li><a href="https://ski-mo.info/">Ski-MO</a></li>
             <li><a href="https://logbook.rocks/">Log Book</a></li>
             <li><a href="https://skibergsteigen.ir/">SKIBERGSTEIGEN</a></li>
             <li><a href="https://iceclimbing.sport/">UIAA Ice Climbing</a></li>
-
-          </ul>
-        </nav>
-         <nav class="site-footer-sites" aria-label="Sites2">
-          <ul class="site-footer-col">
-
             <li><a href="https://sportclimbing.ir/">Sport Climbing in Iran</a></li>
             <li><a href="https://climbingschool.ir/">Tehran Climbing School</a></li>
           </ul>
