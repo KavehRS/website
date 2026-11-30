@@ -6,7 +6,7 @@ dir_attr: rtl
 description: "گزارش کمپ آموزشی تکنیک‌های پیمایش برفچال در قله لشگرک و دشت حصارچال، علم‌کوه."
 date: 2026-07-05
 categories: [training-camp, snowfield, high-altitude]
-tags: [یخنوردی, البرز, لشگرک, حصارچال, علم‌کوه, برفچال]
+tags: [Mountaineering, یخنوردی, البرز, لشگرک, حصارچال, علم‌کوه, برفچال]
 image: /assets/mount/logbook/2026-07-01-TrainingCampforSnowNavigationTechniques-lashgarak/cover.jpg
 peak:
   name: "لشگرک بزرگ"

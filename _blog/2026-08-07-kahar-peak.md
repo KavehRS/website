@@ -8,7 +8,7 @@ date: 2026-08-07
 report_status: completed
 
 categories: [high-altitude, hiking]
-tags: [کهار, البرز, کلوان, آسارا, طالقان, کوهنوردی, گزارش صعود, کوهنوردی مرتفع, کوهپیمایی]
+tags: [Mountaineering, کهار, البرز, کلوان, آسارا, طالقان, کوهنوردی, گزارش صعود, کوهنوردی مرتفع, کوهپیمایی]
 peak:
   name: "کهار"
   elevation_m: 4015

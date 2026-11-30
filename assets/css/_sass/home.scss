@@ -692,6 +692,14 @@ html:has(body.site-home) { background: $ink; }
   border-top: 1px solid rgba(15, 23, 42, 0.12);
 }
 
+body.notes-hub .note-list {
+  margin-top: 1.5rem;
+}
+
+body.notes-hub .note-list li:first-child {
+  border-top: 0;
+}
+
 .note-meta {
   display: flex;
   gap: 1rem;

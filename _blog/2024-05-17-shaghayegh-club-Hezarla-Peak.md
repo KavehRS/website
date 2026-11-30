@@ -5,6 +5,7 @@ lang: fa-IR
 dir_attr: rtl
 description: "گزارش صعود به قله هزارلا با باشگاه شقایق در ۲۸ اردیبهشت ۱۴۰۳؛ مسیر وارنگه‌رود، شرایط برنامه و تصاویر."
 date: 2024-05-17
+tags: [Mountaineering]
 categories: [hiking]
 image: /assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/7.jpg
 peak:

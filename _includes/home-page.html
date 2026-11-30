@@ -156,24 +156,7 @@ Project cards render only from _data/showcase.yml.
     {% if latest_notes.size > 0 %}
     <ol class="note-list">
       {% for post in latest_notes limit: 4 %}
-      {% assign note_label = "Personal note" %}
-      {% for tag in post.tags %}
-        {% if tag contains "کوه" or tag contains "سنگ" or tag contains "یخ" or tag contains "صعود" %}
-          {% assign note_label = "Mountaineering" %}
-        {% endif %}
-      {% endfor %}
-      <li>
-        <div class="note-meta">
-          <span>{{ note_label }}</span>
-          {% if post.date %}
-          <time datetime="{{ post.date | date_to_xmlschema }}">{% include jalali-date.html date=post.date %}</time>
-          {% endif %}
-        </div>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        {% if post.description %}
-        <p lang="fa" dir="rtl">{{ post.description }}</p>
-        {% endif %}
-      </li>
+      {% include note-list-item.html post=post %}
       {% endfor %}
     </ol>
     <p class="section-more"><a href="{{ '/notes/' | relative_url }}">All notes</a></p>

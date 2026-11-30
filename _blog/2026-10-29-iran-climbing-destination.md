@@ -3,6 +3,7 @@ layout: post
 title: "ایران، مقصدی تازه برای سنگ‌نوردی"
 description: "ایران برای سنگ‌نوردان بین‌المللی: مسیرهای ورزشی نزدیک تهران، البرز، زاگرس و دماوند."
 date: 2026-10-29
+tags: [Personal note]
 lang: fa
 lang_name: فارسی
 lang_order: 1

@@ -1,0 +1,22 @@
+{% comment %}
+Set note_label for a blog post: prefer explicit Mountaineering / Personal note tags,
+else Persian keyword heuristic, else Personal note.
+{% endcomment %}
+{% assign note_label = "Personal note" %}
+{% assign note_label_explicit = false %}
+{% for tag in include.post.tags %}
+  {% if tag == "Mountaineering" %}
+    {% assign note_label = "Mountaineering" %}
+    {% assign note_label_explicit = true %}
+  {% elsif tag == "Personal note" %}
+    {% assign note_label = "Personal note" %}
+    {% assign note_label_explicit = true %}
+  {% endif %}
+{% endfor %}
+{% unless note_label_explicit %}
+  {% for tag in include.post.tags %}
+    {% if tag contains "کوه" or tag contains "سنگ" or tag contains "یخ" or tag contains "صعود" %}
+      {% assign note_label = "Mountaineering" %}
+    {% endif %}
+  {% endfor %}
+{% endunless %}

@@ -6,7 +6,7 @@ lang: fa-IR
 dir_attr: rtl
 description: "یازده فوریه، روز بین‌المللی زنان و دختران در علم؛ تبریک به زنان سرزمینم و یادآوری نقش زنان در علوم کامپیوتر و رمزنگاری."
 date: 2021-02-11
-tags: [علم, زنان, STEM]
+tags: [Personal note, علم, زنان, STEM]
 ---
 
 ![روز بین‌المللی زنان و دختران در علم](https://kavehrs.com/assets/images/11feb-02.jpg)

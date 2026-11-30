@@ -6,7 +6,7 @@ date: 2026-10-19
 lang: fa
 permalink: /tafavot-sood-varzeshi-va-sangnavardi/
 categories: [آموزش, صعودهای ورزشی]
-tags: [صعود ورزشی, سنگ‌نوردی, بولدر, لید, سرعت]
+tags: [Mountaineering, صعود ورزشی, سنگ‌نوردی, بولدر, لید, سرعت]
 nav_exclude: true
 ---
 
