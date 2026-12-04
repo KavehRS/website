@@ -14,6 +14,16 @@ layout: default
 {% if page.date %}
 <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}"><small>{% include jalali-date.html date=page.date %}</small></time></p>
 {% endif %}
+{% if page.translation_of %}
+  {% assign orig_url = page.translation_of.url | default: page.translation_of %}
+  {% assign orig_title = page.translation_of.title %}
+  {% assign orig_site = page.translation_of.site | default: 'skimo.info' %}
+  {% if orig_url and orig_url != '' %}
+<p class="translation-notice" style="margin: 0.75rem 0 1.25rem; padding: 0.65rem 0.9rem; border-right: 3px solid #666; font-size: 0.92rem;">
+  این یادداشت ترجمهٔ فارسی از مقالهٔ اصلی منتشرشده در <a href="{{ orig_url | escape }}" rel="noopener">{{ orig_site }}</a>{% if orig_title %} (<span lang="{{ page.translation_of.lang | default: 'en' | escape }}" dir="ltr">{{ orig_title | escape }}</span>){% endif %} است.
+</p>
+  {% endif %}
+{% endif %}
 {% assign default_img = site.logo | default: '/assets/images/logos/1/kavehrs.jpg' %}
 {% if page.image.path %}
   {% assign cover_src = page.image.path %}
