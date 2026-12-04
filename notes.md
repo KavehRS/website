@@ -1,7 +1,7 @@
 ---
 layout: default
 title: یادداشت‌ها
-description: "یادداشت‌های شخصی و گزارش‌های صعود کاوه‌ رضائی‌شیراز در یک فهرست."
+description: "یادداشت‌های شخصی و گزارش‌های صعود کاوه رضائی‌شیراز در یک فهرست."
 permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
