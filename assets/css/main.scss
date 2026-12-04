@@ -52,10 +52,16 @@ article img:not(.about-photo) {
 /* جاستیفای متن‌ها بر اساس زبان/جهت صفحه */
 html[dir="rtl"] article,
 html[dir="rtl"] article p,
-html[dir="rtl"] article li,
 html[dir="rtl"] article blockquote {
     text-align: justify;
     text-align-last: right;
+    overflow-wrap: break-word;
+}
+
+html[dir="rtl"] article li {
+    text-align: right;
+    text-align-last: right;
+    overflow-wrap: break-word;
 }
 
 html[dir="ltr"] article,
@@ -73,8 +79,55 @@ html[dir="rtl"] article h3,
 html[dir="rtl"] article h4,
 html[dir="rtl"] article h5,
 html[dir="rtl"] article h6 {
+    font-family: Vazir, Inter, sans-serif;
+    font-weight: 700;
     text-align: right;
     text-align-last: right;
+}
+
+html[dir="rtl"] body.site-page article h1,
+html[dir="rtl"] body.site-page .post-headline {
+    font-size: 2rem;
+    line-height: 1.5;
+    margin-bottom: 0.4rem;
+    white-space: normal;
+}
+
+html[dir="rtl"] body.site-page article h2 {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin-top: 1.85rem;
+    margin-bottom: 0.6rem;
+}
+
+html[dir="rtl"] body.site-page article h3 {
+    font-size: 1.35rem;
+    line-height: 1.65;
+    margin-top: 1.4rem;
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 450px) {
+    html[dir="rtl"] body.site-page article h1,
+    html[dir="rtl"] body.site-page .post-headline {
+        font-size: 1.75rem;
+    }
+
+    html[dir="rtl"] body.site-page article h2 {
+        font-size: 1.45rem;
+    }
+
+    html[dir="rtl"] body.site-page article h3 {
+        font-size: 1.25rem;
+    }
+}
+
+html[dir="rtl"] body.site-page article ol {
+    list-style-type: persian;
+}
+
+html[dir="rtl"] body.site-page article ol.note-list {
+    list-style-type: none;
 }
 
 html[dir="ltr"] article h1,
@@ -119,8 +172,14 @@ article pre {
 }
 
 /* اگر منو هم در یک خط نباشد */
-nav a {
+nav:not(.related-posts):not(.crumbs) a {
     font-size: 0.9rem;
     margin-left: 10px;   /* فاصله‌ی بین آیتم‌های منو */
     white-space: nowrap;
+}
+
+.related-posts a,
+.crumbs a {
+    white-space: normal;
+    margin-left: 0;
 }
