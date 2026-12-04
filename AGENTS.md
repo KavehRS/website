@@ -10,7 +10,7 @@ bundle install
 bundle exec jekyll build
 ```
 
-Build must succeed before opening or merging a PR. Drafts under `_drafts/` and `.cursor/` must never appear in `_site/`.
+Build must succeed before opening or merging a PR. Drafts under `_drafts/`, `.cursor/`, and internal `docs/` must never appear in `_site/`.
 
 ## Collections
 
@@ -81,6 +81,17 @@ When asked for a `پست جدید وبلاگ` / یادداشت شخصی / update
 7. Homepage `/` lists the newest non-redirect `site.blog` notes (including climb reports); do not hardcode teasers in `index.md`.
 8. For a Cursor Automation, paste `.cursor/automations/blog-post-prompt.md` at https://cursor.com/automations/new
 9. Open a PR on `cursor/<descriptive-name>-33ce`, verify `bundle exec jekyll build`.
+
+## `skimo.info` Persian notes
+
+Standing publishing rules (owner decision, 2026-12-04):
+
+1. Every article, guide, and glossary entry published on `https://skimo.info` gets a Persian translation under `_blog/YYYY-MM-DD-<slug>.md` (listed on `/notes/`).
+2. Obey `.cursor/rules/skimo-persian-notes.mdc` and follow `docs/skimo-persian-notes-workflow.md` end-to-end.
+3. Before publishing any Persian translation, run **six review passes by six different agents** (fluency, terminology, source accuracy, reader comprehension, orthography/RTL/BiDi, tone/final proofread) and apply all verified findings.
+4. Preserve self-referencing canonical, reciprocal `hreflang` (`fa` ↔ `en`/`de`/`fr` + `x-default` via `alternates:`), visible `skimo.info` attribution (`translation_of:`), and `pending external expert review` / Mountain Safety Notices on safety content.
+5. Follow the terminology and RTL/BiDi standards (e.g., `ترنسیور بهمن`, `بادپناه` for leeward wind-loaded slopes — never invert safety directions — ZWNJ, `<span dir="ltr" lang="...">` / `<bdi dir="ltr">`, `Vazir` headings, zero mobile overflow).
+6. Images must be the owner's own photos (copyright documented) or openly licensed (`CC0`, Public Domain, `CC BY`, `CC BY-SA`) with verified license/credit and high quality; keep `# image:` commented out until verified assets exist.
 
 ## Instagram agent
 
