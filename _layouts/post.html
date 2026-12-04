@@ -19,7 +19,7 @@ layout: default
   {% assign orig_title = page.translation_of.title %}
   {% assign orig_site = page.translation_of.site | default: 'skimo.info' %}
   {% if orig_url and orig_url != '' %}
-<p class="translation-notice" style="margin: 0.75rem 0 1.25rem; padding: 0.65rem 0.9rem; border-right: 3px solid #666; font-size: 0.92rem;">
+<p class="translation-notice">
   این یادداشت ترجمهٔ فارسیِ {% if page.translation_of.kind %}{{ page.translation_of.kind }}{% else %}مطلب اصلی{% endif %} منتشرشده در <a href="{{ orig_url | escape }}" rel="noopener">{{ orig_site }}</a>{% if orig_title %} با عنوان «<span lang="{{ page.translation_of.lang | default: 'en' | escape }}" dir="ltr">{{ orig_title | escape }}</span>»{% endif %} است.
 </p>
   {% endif %}
