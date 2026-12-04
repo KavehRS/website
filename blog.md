@@ -1,14 +1,11 @@
 ---
-layout: default
+layout: redirect
 title: یادداشت‌ها
-description: "یادداشت‌های شخصی کاوه‌ رضائی‌شیراز."
+description: "یادداشت‌های شخصی و گزارش‌های صعود در /notes/ فهرست می‌شوند."
 permalink: /blog/
+redirect_to: /notes/
+sitemap: false
+noindex: true
 lang: fa-IR
 dir_attr: rtl
 ---
-
-<h1>یادداشت‌ها</h1>
-<p>یادداشت‌های منتشرشده این‌جا فهرست شده‌اند:</p>
-<ul>
-  <li><a href="{{ '/notes/' | relative_url }}">یادداشت‌های شخصی</a></li>
-</ul>

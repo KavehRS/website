@@ -124,4 +124,13 @@ Owner follow-up left: Cloudflare Email Routing MX is present but routing is unco
 - Updated site/hub descriptions, CollectionPage `about`, `/llms.txt`, daily SEO skill/automation, and unpublished `_seo/authority-roadmap.md`.
 - Published note bodies were not rewritten.
 
+## 2026-12-04 — Priority-2 technical SEO
+
+- Converted thin `/blog/` hub (`blog.md`) into a `layout: redirect` → `/notes/` with `sitemap: false` + `noindex: true` (same pattern as `logbook.md`).
+- H1 hierarchy: contact page `h2` → `h1` (styles shared via `.band h1` in `home.scss`); removed duplicate markdown `#` H1s from iran-climbing-destination and sport-climbing-vs-rock-climbing notes (layout already emits `page.title` as H1).
+- Added `last_modified_at: 2026-12-04` on `index.md`, `notes.md`, `_pages/contact.html`, `_pages/rcs.md` so jekyll-sitemap emits `<lastmod>` for those static pages.
+- Origin `robots.txt`: kept search/citation Allow + Content-Signal; added explicit Disallow for GPTBot, Google-Extended, ClaudeBot, anthropic-ai, CCBot, Bytespider, meta-externalagent, Meta-ExternalAgent, Applebot-Extended.
+- Image CLS: GitHub Pages legacy skips custom `_plugins/`, so added `.cursor/scripts/stamp-image-dimensions.py` → `_data/image_dims.yml` + stamped local `_blog` markdown/HTML `<img>` width/height; `_layouts/post.html` looks up cover dims from `site.data.image_dims`. Relative-ized women-and-girls-in-science asset URLs so they get stamped. Left the one external Blogger image alone.
+- Cloudflare Transform Rules / CSP hardening was skipped (N8n MCP declined / unavailable this run).
+
 

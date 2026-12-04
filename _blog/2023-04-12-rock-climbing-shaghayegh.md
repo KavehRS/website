@@ -131,7 +131,7 @@ peak:
 
 ---
 
-![عکس دست جمعی تیم در کنار دیواره](/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5988_orig.jpeg "عکس یادگاری تیم در سایت سنگ‌نوردی شقایق")
+<img src="/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5988_orig.jpeg" alt="عکس دست جمعی تیم در کنار دیواره" width="650" height="285" loading="lazy" decoding="async">
 
 ---
 
@@ -149,19 +149,19 @@ peak:
   - مسیر «اپال»
   - مسیر «ارمغان»
 
-![تمرین روی مسیر پیروز](/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5985_orig.jpeg "تمرین اعضا روی مسیر پیروز")
+<img src="/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5985_orig.jpeg" alt="تمرین روی مسیر پیروز" width="607" height="1080" loading="lazy" decoding="async">
 
 - **مسیر «پیروز»:** توسط **پیام غلامی، سید مهدی حسینی، علیرضا فیاضی و احمد ممی‌پور** صعود شد.
 
 - **مسیر «اپال»:** توسط **علیرضا فیاضی، پیام غلامی و سید مهدی حسینی** صعود شد.
 
-![تمرین روی مسیر اپال](/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5984_orig.jpeg "تمرین روی مسیر اپال")
+<img src="/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5984_orig.jpeg" alt="تمرین روی مسیر اپال" width="608" height="1080" loading="lazy" decoding="async">
 
-![صعود اعضا روی مسیر](/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5982_orig.jpeg "صعود یکی از اعضا روی مسیر")
+<img src="/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5982_orig.jpeg" alt="صعود اعضا روی مسیر" width="608" height="1080" loading="lazy" decoding="async">
 
 - **مسیر «ارمغان»:** توسط **سید مهدی حسینی و مجتبی عقلی‌دی** صعود شد. **پارسا سروش** به صورت ته‌طناب این مسیر را صعود کرد.
 
-![تمرین روی مسیر ارمغان و آموزش فرود](/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5983_orig.jpeg "تمرین روی مسیر ارمغان و آموزش فرود با پروسیک توسط مربی")
+<img src="/assets/mount/logbook/2023-04-12-rock-climbing-shaghayegh/5983_orig.jpeg" alt="تمرین روی مسیر ارمغان و آموزش فرود" width="563" height="1000" loading="lazy" decoding="async">
 
 - **آموزش فرود با پروسیک:** سید مهدی حسینی به عنوان مربی، به پارسا سروش آموزش فرود با پروسیک را دادند.
 

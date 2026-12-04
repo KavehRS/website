@@ -79,11 +79,11 @@ peak:
 در ساعت 13 تیم به منظور استراحت و صرف ناهار به مدت 15 دقیقه توقف داشت و سپس ادامه فرود را از سر گرفتیم،در کل ساعات صعود به قله هیچ تیم دیگری در منطقه دیده نمی‌شد ولی در این ساعت، با تیم‌های صعود کننده مختلفی روبرو شدیم و سپس در ساعت 16:05 دقیقه با رسیدن به روستای فشند برنامه پایان یافت.
 
 
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/1.jpg) <br>
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/2.jpg)<br>
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/3.jpg)<br>
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/4.jpg)<br>
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/5.jpg)<br>
-![صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/6.jpg)<br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/1.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/2.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"><br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/3.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"><br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/4.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"><br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/5.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"><br>
+<img src="/assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/6.jpg" alt="صعود به خوراسان کوه هشتگرد - سرپرست برنامه کاوه رضائی شیراز" width="650" height="650" loading="lazy" decoding="async"><br>
 
 

@@ -37,16 +37,16 @@ peak:
 
 شرکت کنندگان در برنامه راس ساعت ۶ در محل ورودی پارک نیلوفر جمع شدند و پس از معرفی اولیه، در ساعت ۶:۱۰ حرکت را شروع کردند، پس از عبور از شیب انتهای پارک، توقفی کوتاه برای ارائه مسائل آموزشی در مورد گام‌برداری، البسه و نحوه استفاده از باتون داشتیم، سپس مسیر را از پاکوب مسیر نرمال تا محل استخرهای آب ادامه دادیم، در این محل با توجه به وضعیت خوب جسمانی شرکت‌کننده‌های برنامه، همچنین تست نفراتی که به عنوان پیش‌برنامه برنامه‌های شاخص پیش رو در این برنامه شرکت کرده بودند، از سمت راست مسیر نرمال، پیمایش را ادامه دادیم تا صعود کنندگان با چالش پیمایش شیب تند محک زده شوند که همگی به بهترین شکل از این چالش سربلند بیرون آمدند (به صعود اولی‌ها کمک و راهنمایی‌های بیشتری شد تا بتوانند این چالش را بگذرانند) پس از عبور از این چالش و بازگشت به روی یال، توقفی به منظور استراحت و صبحانه داشتیم و بعد از آن مسیر باقی مانده با قله را پیمودیم و در ساعت ۱۰:۳۰ دقیقه بر فراز قله بودیم مسیر بازگشت را کاملا از مسیر نرمال بازگشتیم و در محل مسطح پیش از شیب نرسیده به استخرها، برای ناهار توقف داشتیم، پس از آن در ساعت ۱۴:۳۵ دقیقه به پارک نیلوفر رسیدیم و توقف به منظور ریکاوری، گفتگوهای پایانی داشتیم تا ساعت ۱۴:۵۰ دقیقه که همگی شرکت‌کننده‌های در برنامه محل را ترک کردند با توجه به اینکه اکثریت شرکت کنندگان در برنامه صعود اولی بودند، آقایان کاوه رضائی، پیام آزادی، امید حسین راد و محسن عنبری به تناوب در نقش عقبدار، میاندار و سرقدم تیم فعال بودند.
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-1.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-1.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-2.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-2.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-3.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-3.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="960" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-4.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-4.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="960" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-5.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-5.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="960" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-6.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-6.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="606" loading="lazy" decoding="async">
 
-![قله عرقچین - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-7.jpg)
+<img src="/assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-7.jpg" alt="قله عرقچین - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="960" loading="lazy" decoding="async">

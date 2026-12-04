@@ -2,8 +2,8 @@
 # JSON catalog for agents: https://www.kavehrs.com/webmcp-catalog.json
 #
 # Search and live AI answers (RAG / grounding / citation): allowed.
-# Foundation-model training: not granted here. Training crawlers listed by
-# Cloudflare managed robots.txt (GPTBot, Google-Extended, ClaudeBot, …) stay disallowed.
+# Foundation-model training: not granted here. Training crawlers listed below
+# (and by Cloudflare managed robots.txt) stay disallowed.
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
@@ -26,5 +26,33 @@ Allow: /
 
 User-agent: Bingbot
 Allow: /
+
+# AI training crawlers — disallow (search/citation bots above stay allowed)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
 
 Sitemap: https://www.kavehrs.com/sitemap.xml

@@ -45,9 +45,9 @@ peak:
 
 
 
-![قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/1.jpg) <br>
-![قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/2.jpg) <br>
-![قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/3.jpg) <br>
+<img src="/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/1.jpg" alt="قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/2.jpg" alt="قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2023-11-26-hamnavard-club-Hezarla-Peak/3.jpg" alt="قله هزارلا  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="1050" loading="lazy" decoding="async"> <br>
 
 
 

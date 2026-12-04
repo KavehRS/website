@@ -41,23 +41,23 @@ peak:
 
 
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/1.jpg) <br>
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/2.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/1.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="787" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/2.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="787" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/3.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/3.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="576" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/4.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/4.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="960" height="1280" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/5.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/5.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1050" height="1400" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/6.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/6.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="1050" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/7.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/7.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="787" height="1400" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/8.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/8.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="787" height="1400" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/9.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/9.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="787" loading="lazy" decoding="async"> <br>
 
-![قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/10.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/10.jpg" alt="قله‌های واریش، لیز و لیچه  - سرپرست برنامه کاوه رضائی شیراز" width="1400" height="787" loading="lazy" decoding="async"> <br>
 
 

@@ -6,6 +6,7 @@ permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
 body_class: notes-hub
+last_modified_at: 2026-12-04
 ---
 
 <h1>یادداشت‌ها</h1>

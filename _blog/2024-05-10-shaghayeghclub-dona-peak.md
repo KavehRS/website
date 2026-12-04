@@ -171,33 +171,33 @@ peak:
 - **۰۵:۰۰** – حرکت با دو دستگاه ون و دو خودرو سواری از جلوی درب ورودی پارک چمران کرج به سمت تهران و سپس بزرگراه تهران-شمال.
 - **پس از تونل کندوان** – در پل زنگوله وارد جاده فرعی منتهی به سمت روستای دونا شدیم.
 
-![نمای مسیر صعود](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6634_orig.jpg "شروع پیمایش از روستای دونا")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6634_orig.jpg" alt="نمای مسیر صعود" width="650" height="1155" loading="lazy" decoding="async">
 
 - **۰۶:۳۰** – رسیدن به روستای دونا.
 - **پس از آماده‌سازی و نرمش صبحگاهی** – وارد مسیر پاکوب کنار رودخانه واقع در دره شمالی روستا شده و پیمایش را پی گرفتیم.
 - در این مرحله، خانم رضایی (سرپرست محترم برنامه) از تیم جدا شدند و هدایت تیم بر عهده سرقدم و مسئول فنی تیم قرار گرفت.
 
-![مسیر دره شمالی](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6635_orig.jpg "پیمایش در مسیر دره شمالی روستا")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6635_orig.jpg" alt="مسیر دره شمالی" width="650" height="1155" loading="lazy" decoding="async">
 
-![ادامه مسیر در دره](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6638_orig.jpg "ادامه پیمایش در دره")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6638_orig.jpg" alt="ادامه مسیر در دره" width="650" height="1155" loading="lazy" decoding="async">
 
-![نمایی از گروه در مسیر](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6639_orig.jpg "گروه در حال پیمایش مسیر")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6639_orig.jpg" alt="نمایی از گروه در مسیر" width="650" height="488" loading="lazy" decoding="async">
 
 - **پس از مدتی** – با صعود از شیب یال واقع در غرب (سمت چپ) دره و سوار شدن بر روی یال، صعود به سمت قله را آغاز کردیم.
 
-![صعود به یال غربی](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6640_orig.jpg "صعود از شیب یال غربی")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6640_orig.jpg" alt="صعود به یال غربی" width="650" height="488" loading="lazy" decoding="async">
 
-![نمای یال و مسیر](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6641_orig.jpg "نمای یال اصلی مسیر صعود")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6641_orig.jpg" alt="نمای یال و مسیر" width="650" height="488" loading="lazy" decoding="async">
 
-![ادامه مسیر روی یال](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6642_orig.jpg "ادامه پیمایش روی یال")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6642_orig.jpg" alt="ادامه مسیر روی یال" width="650" height="488" loading="lazy" decoding="async">
 
 - **۰۹:۰۰** – رسیدن به محل مسطحی که مناسب برای توقف بود. توقف به مدت ۲۰ دقیقه برای صرف صبحانه.
 - **پس از توقف** – پیمایش بر روی یال را از سر گرفتیم.
 - **از ارتفاع ۳۰۰۰ متر به بالا** – در مقاطع ناپیوسته، لکه‌های بزرگی از برف وجود داشت که به واسطه نیاز به برف‌کوبی، پیمایش را کمی مشکل‌تر می‌کرد.
 
-![برف‌چال‌های مسیر](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6636_orig.jpg "برف‌چال‌های بزرگ در ارتفاعات بالا")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6636_orig.jpg" alt="برف‌چال‌های مسیر" width="650" height="1155" loading="lazy" decoding="async">
 
-![ادامه مسیر برفی](/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6637_orig.jpg "ادامه پیمایش روی برف")
+<img src="/assets/mount/logbook/2024-05-10-shaghayeghclub-dona-peak/6637_orig.jpg" alt="ادامه مسیر برفی" width="650" height="488" loading="lazy" decoding="async">
 
 - **۱۲:۴۰** – **همگی اعضای تیم موفق به صعود بر روی قله دونا (۳۶۰۰ متر) شدند.**
 - **۱۲:۴۰ تا ۱۳:۰۰** – گرفتن عکس‌های تکی و گروهی و استراحت کوتاه بر روی قله.

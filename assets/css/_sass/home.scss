@@ -405,6 +405,7 @@ html:has(body.site-home) { background: $ink; }
 .eyebrow-dark { color: $accent; }
 
 .hero h1,
+.band h1,
 .band h2 {
   font-family: Inter, Vazir, sans-serif;
   font-weight: 500;
@@ -480,6 +481,7 @@ html:has(body.site-home) { background: $ink; }
   color: $paper;
 }
 
+.band h1,
 .band h2 {
   font-size: clamp(2rem, 4vw, 3.25rem);
   max-width: 16ch;

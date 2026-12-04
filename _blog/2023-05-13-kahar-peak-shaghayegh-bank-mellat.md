@@ -214,15 +214,15 @@ peak:
 - **طی مسیر** – عبور از جاده چالوس و رسیدن به دو‌راهی ورودی روستای کلوان (فاصله ۳۵ کیلومتر از جاده چالوس)
 - **ورود به روستای کلوان** – طی ۹ کیلومتر جاده آسفالت، رسیدن به روستای کلوان در ارتفاع حدود ۲۱۵۰ متر
 
-![نمای مسیر صعود](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6035_orig.jpeg "شروع پیمایش از روستای کلوان")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6035_orig.jpeg" alt="نمای مسیر صعود" width="650" height="867" loading="lazy" decoding="async">
 
 - **پس از رسیدن به روستا** – با توجه به تجمع گروهی با جمعیت زیاد در ابتدای مسیر، به سرعت آماده شده و پیمایش را آغاز کردیم.
 
-![مسیر پیمایش در دامنه‌ها](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6036_orig.jpeg "پیمایش در دامنه‌های جنوبی قله کهار")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6036_orig.jpeg" alt="مسیر پیمایش در دامنه‌ها" width="650" height="867" loading="lazy" decoding="async">
 
-![ادامه مسیر صعود](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6037_orig.jpeg "ادامه مسیر به سمت جان‌پناه")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6037_orig.jpeg" alt="ادامه مسیر صعود" width="650" height="867" loading="lazy" decoding="async">
 
-![نمایی از گروه در مسیر](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6038_orig.jpeg "گروه در حال پیمایش مسیر برفی")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6038_orig.jpeg" alt="نمایی از گروه در مسیر" width="650" height="867" loading="lazy" decoding="async">
 
 - **۱۰:۰۰** – رسیدن به **جان‌پناه کهار** (ارتفاع ۳۲۰۰ متر) پس از استراحت‌های مختصر در طول مسیر.
 - **در مسیر قبل از جان‌پناه** – به دلیل عبور از روی برف‌چال، نیاز به برف‌کوبی و تراورس از مسیر مملو از برف بود که با همیاری سرپرست گروه و آقای مهرآور با افراد کم‌تجربه‌تر به خوبی انجام شد.
@@ -231,11 +231,11 @@ peak:
 - **پیش از قرار گرفتن روی یال اصلی** – به دلیل وزش باد، لحظاتی برای پوشیدن بادگیر توقف داشتیم.
 - **ادامه مسیر** – بقیه مسیر را که شامل دو مرحله برف‌کوبی و تراورس بر روی برف‌چال‌ها بود، به خوبی طی کردیم.
 
-![نمای قله و خط‌الراس](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6040_orig.jpeg "نمای قله کهار و خط‌الراس منتهی به ناز")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6040_orig.jpeg" alt="نمای قله و خط‌الراس" width="650" height="488" loading="lazy" decoding="async">
 
 - **۱۲:۰۵** – **موفق به صعود قله کهار (۴۰۵۰ متر) شدیم.**
 
-![عکس یادگاری بر فراز قله](/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6039_orig.jpeg "عکس یادگاری تیم بر فراز قله کهار")
+<img src="/assets/mount/logbook/2023-05-13-kahar-peak-shaghayegh-bank-mellat/6039_orig.jpeg" alt="عکس یادگاری بر فراز قله" width="650" height="488" loading="lazy" decoding="async">
 
 - **در توقف کوتاه بر قله کهار** – آقای مهرآور به معرفی خط‌الراس منتهی به قله ناز، همچنین سایر قلل قابل مشاهده پرداختند.
 - **پس از استراحت و گرفتن عکس‌های یادگاری** – به سمت جان‌پناه مسیر فرود را در پیش گرفتیم.

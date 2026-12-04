@@ -45,9 +45,9 @@ peak:
 
 به دلیل نمایان شدن علایم ارتفاع زدگی در برخی همنوردان، بلافاصله با گرفتن عکس‌های یادگاری فرود را شروع کردیم و مسیر بازگشت از سمت کاسه را در پیش گرفتیم، در داخل کاسه به مدت ۱۵ دقیقه برای استراحت و ناهار توقف کردیم، سپس به سمت گردنه وزرا و بعد از آن دشت محل کمپ حرکت کردیم و حدود ساعت ۱۵ به محل کمپ رسیده، پس از جمع کردن لوازم و چادرها به سمت روستا حرکت کردیم و ساعت 17 در داخل روستا برنامه به پایان رسید.
 
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/1.jpg) <br>
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/2.jpg) <br>
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/3.jpg) <br>
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/4.jpg) <br>
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/5.jpg) <br>
-![قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-20-khalno-gendarme/6.jpg) <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/1.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="650" height="1156" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/2.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="650" height="1156" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/3.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="630" height="1400" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/4.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="650" height="1156" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/5.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="650" height="863" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-06-20-khalno-gendarme/6.jpg" alt="قله‌ خلنو از تیغه‌های ژاندارم - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="577" loading="lazy" decoding="async"> <br>

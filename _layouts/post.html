@@ -26,6 +26,21 @@ layout: default
   {% assign cover_alt = page.title %}
 {% endif %}
 {% if cover_src and cover_src != empty and cover_src != default_img %}
+  {% unless cover_w and cover_h %}
+    {% assign dim_key = cover_src | split: '?' | first | split: '#' | first %}
+    {% unless dim_key contains '://' %}
+      {% unless dim_key contains '/assets/' %}
+        {% if dim_key contains 'assets/' %}
+          {% assign dim_key = dim_key | prepend: '/' %}
+        {% endif %}
+      {% endunless %}
+      {% assign cover_dims = site.data.image_dims[dim_key] %}
+      {% if cover_dims %}
+        {% assign cover_w = cover_w | default: cover_dims.width %}
+        {% assign cover_h = cover_h | default: cover_dims.height %}
+      {% endif %}
+    {% endunless %}
+  {% endunless %}
   {% if cover_src contains '://' %}
     {% assign cover_href = cover_src %}
   {% else %}

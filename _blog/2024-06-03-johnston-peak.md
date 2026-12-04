@@ -40,12 +40,12 @@ peak:
 
 ساعت ۵:۱۰ از میدان نوبنیاد به سمت روستای آبنیک حرکت کردیم و پس از رسیدن به روستا به منظور حفظ امنیت خودروها در بافت اصلی روستا ماشین‌ها را پارک کردیم و از خیابان جانستان، مسیر صعود را آغاز کردیم، در طول مسیر منتهی به غار بیوک آقا دو بار از رودخانه رد شدیم، در کنار غار و کنار آب برای صرف صبحانه استراحت کردیم و سپس مسیر را به سمت قله از سر گرفتیم، پیش از دست به سنگ نخست، دو نفر از اعضای تیم بخاطر گرفتگی شدید عضلانی توان همراهی نداشتند در همان نقطه تا بازگشت تیم توقف کردند تیم صعود کننده، پس از عبور از دست به سنگ‌های سمت چپ مسیر، در ساعت ۱۴:۰۰ به قله رسیدن و پس از نیم ساعت توقف و صرف ناهار شروع به فرود کردیم، در ساعت ۱۶:۰۰ به محل توقف دو نفر باقی مانده و در ساعت ۲۱ به روستای آبنیک رسیدیم و برنامه پایان یافت.
 
-![قله جانستون - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-03-johnston-peak/johnston-1.jpg)
+<img src="/assets/mount/logbook/2024-06-03-johnston-peak/johnston-1.jpg" alt="قله جانستون - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async">
 
-![قله جانستون - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-03-johnston-peak/johnston-2.jpg)
+<img src="/assets/mount/logbook/2024-06-03-johnston-peak/johnston-2.jpg" alt="قله جانستون - سرپرست برنامه کاوه رضائی شیراز" width="855" height="537" loading="lazy" decoding="async">
 
-![قله جانستون - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-03-johnston-peak/johnston-3.jpg)
+<img src="/assets/mount/logbook/2024-06-03-johnston-peak/johnston-3.jpg" alt="قله جانستون - سرپرست برنامه کاوه رضائی شیراز" width="720" height="1280" loading="lazy" decoding="async">
 
-![قله جانستون - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-03-johnston-peak/johnston-4.jpg)
+<img src="/assets/mount/logbook/2024-06-03-johnston-peak/johnston-4.jpg" alt="قله جانستون - سرپرست برنامه کاوه رضائی شیراز" width="1280" height="606" loading="lazy" decoding="async">
 
-![قله جانستون - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-06-03-johnston-peak/johnston-5.jpg)
+<img src="/assets/mount/logbook/2024-06-03-johnston-peak/johnston-5.jpg" alt="قله جانستون - سرپرست برنامه کاوه رضائی شیراز" width="720" height="1280" loading="lazy" decoding="async">

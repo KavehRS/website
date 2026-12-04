@@ -178,41 +178,41 @@ peak:
 - **۰۴:۰۰** – حرکت از کرج با ماشین شخصی به سمت جاده چالوس و روستای حسنکدر.
 - **۰۴:۴۵** – رسیدن به کوچه جنب امامزاده روستای حسنکدر.
 
-![شروع پیمایش از روستای حسنکدر](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6387_orig.jpg "شروع پیمایش از کنار امامزاده روستای حسنکدر")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6387_orig.jpg" alt="شروع پیمایش از روستای حسنکدر" width="650" height="867" loading="lazy" decoding="async">
 
 - **۰۵:۰۰** – شروع پیمایش از روستای حسنکدر، جنب امامزاده، در ارتفاع ۲۱۷۵ متری.
 
-![مسیر اولیه صعود](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6389_orig.jpg "مسیر اولیه صعود از روستا")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6389_orig.jpg" alt="مسیر اولیه صعود" width="650" height="1443" loading="lazy" decoding="async">
 
 - **پس از عبور از کنار یک مرکز آنتن** – طی مسیر تقریباً ۱٫۵ کیلومتری در شیب تقریباً ۳۰ درجه، بر روی یال اصلی قرار گرفتیم.
 - مسیر نسبتاً پاکوب و کاملاً مشخص است.
 - قبل از رسیدن به یال، در سمت راست پاکوب، محل کمپ با سنگ‌چین کاملاً مشخص است (ارتفاع حدود ۲۴۰۰ متر).
 
-![مسیر یال اصلی](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6391_orig.jpg "پیمایش بر روی یال اصلی")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6391_orig.jpg" alt="مسیر یال اصلی" width="650" height="1443" loading="lazy" decoding="async">
 
-![نمای تیغه‌های مسیر](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6392_orig.jpg "تیغه‌های متوالی مسیر")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6392_orig.jpg" alt="نمای تیغه‌های مسیر" width="650" height="1443" loading="lazy" decoding="async">
 
 - **ادامه مسیر از روی تیغه‌های اصلی** – در ارتفاع ۲۸۰۰ متری، توقف کوتاهی برای صرف آب و تنقلات داشتیم.
 
-![توقف در ارتفاع ۲۸۰۰ متری](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6398_orig.jpg "توقف کوتاه در ارتفاع ۲۸۰۰ متری")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6398_orig.jpg" alt="توقف در ارتفاع ۲۸۰۰ متری" width="650" height="867" loading="lazy" decoding="async">
 
 - **نکته فنی:** با توجه به ریزشی بودن مسیر، استفاده از **هلمت (Helmet)** الزامی بود. با توجه به تغییر فصل، ریزش‌ها بیشتر شده و نیاز به احتیاط در حین صعود، مخصوصاً برای نفرات پایین‌دست، وجود دارد. پیشنهاد می‌شود در مسیرهای ریزشی به صورت تک‌تک و به ترتیب صعود نمود.
 
 - **مسیر کاملاً نیاز به دست به سنگ داشت** و به شدت ریزشی است که باید از مسیری دارای تیغه‌های متوالی عبور کرد. پیشنهاد می‌شود حتماً از کارگاه و **ابزار حمایت (Belay)** با طناب استفاده شود. با توجه به اینکه کل تیم تمرینات مستمر سنگ‌نوردی داشتند، بنا بر تشخیص سرپرست در هیچ‌کجای مسیر نیازی به استفاده از ابزارهای فنی، کارگاه گرفتن و **ابزار حمایت (Belay)** نبود و همگی نفرات به خوبی مسیر را طی کردند.
 
-![ادامه مسیر فنی](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6388_orig.jpg "ادامه مسیر فنی و ریزشی")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6388_orig.jpg" alt="ادامه مسیر فنی" width="650" height="293" loading="lazy" decoding="async">
 
 - **در طول مسیر صعود** – سرپرست برنامه با طرح سوالاتی در مورد اصول کوهنوردی، اصول و استانداردهای امداد و نجات، مطالب آموزشی مورد نیاز را به همنوردان منتقل می‌کرد. همچنین با توجه به نزدیکی فصل زمستان، مسیر زمستانه و نقاط حادثه‌خیز و بهمن‌خیز مسیر را معرفی کردند.
 
-![نزدیک به قله](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6394_orig.jpg "نزدیک به قله هزاربند")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6394_orig.jpg" alt="نزدیک به قله" width="650" height="293" loading="lazy" decoding="async">
 
-![دهلیز پایانی](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6395_orig.jpg "دهلیز پایانی مسیر")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6395_orig.jpg" alt="دهلیز پایانی" width="650" height="293" loading="lazy" decoding="async">
 
 - **۰۸:۵۴** – **پس از عبور از دهلیز آخر، تمام تیم موفق به صعود قله شدند** و به یکدیگر تبریک گفتند.
 
-![صعود به قله](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6396_orig.jpg "لحظه صعود به قله هزاربند")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6396_orig.jpg" alt="صعود به قله" width="650" height="1443" loading="lazy" decoding="async">
 
-![عکس دسته‌جمعی بر فراز قله](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6397_orig.jpg "عکس یادگاری تیم بر فراز قله هزاربند")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6397_orig.jpg" alt="عکس دسته‌جمعی بر فراز قله" width="650" height="292" loading="lazy" decoding="async">
 
 - **۰۸:۵۴ تا ۰۹:۳۰** – توقف بر روی قله برای استراحت، صرف صبحانه و گرفتن عکس. طبق پیش‌بینی انجام شده برای شرایط جوی، صعود نسبتاً با سرعت انجام شد تا در حین برگشت که حدود ساعت ۱۲ بارش مختصری پیش‌بینی شده بود، روی تیغه‌ها دچار مشکل نشویم.
 
@@ -226,11 +226,11 @@ peak:
 - همنوردان با همان شور و نشاط زمان صعود، اقدام به فرود کردند.
 - در میانه فرود از تیغه‌ها، به تیم صعودکننده استعدادیابی هیمالیانوردی هیأت استان البرز برخوردیم و با توجه به خطرات محیط، با احتیاط از کنارشان به فرود ادامه دادیم.
 
-![فرود از تیغه‌ها](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6398_orig.jpg "فرود از تیغه‌های مسیر")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6398_orig.jpg" alt="فرود از تیغه‌ها" width="650" height="867" loading="lazy" decoding="async">
 
 - با توجه به شناختی که در مسیر صعود از توان اعضای تیم کسب شده بود و با توجه به احتمال بارندگی و خطرات ناشی از آن، در فرود توقف‌ها فقط به یک مورد در ارتفاع ۲۶۰۰ متری محدود شد. از محدوده ریزشی دور شده بودیم و نفرات **هلمت (Helmet)** را از سر برداشته و به مسیر ادامه دادیم.
 
-![فرود در مسیر پایین‌تر](/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6397_orig.jpg "فرود در بخش‌های پایین‌تر مسیر")
+<img src="/assets/mount/logbook/2023-10-20-shaghayeghclub-hezarband-peak/6397_orig.jpg" alt="فرود در مسیر پایین‌تر" width="650" height="292" loading="lazy" decoding="async">
 
 - **در مسیر بازگشت** – سرپرست برنامه با طرح سوالاتی و ایجاد گفتگو در مورد استانداردهای مرتبط به طول عمر و شیوه استفاده از پوشاک، کفش، عینک و سایر تجهیزات کوهنوردی، مطالب آموزشی مرتبط با این اقلام را با همنوردان به اشتراک گذاشتند.
 

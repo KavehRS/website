@@ -188,7 +188,7 @@ peak:
 
 - **~۱۰:۰۰** – **صعود به قله کماچال (حدود ۳۰۵۰ متر)**.
 
-![صعود به قله کماچال](/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/summit.jpg "لحظه صعود به قله کماچال")
+<img src="/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/summit.jpg" alt="صعود به قله کماچال" width="1280" height="959" loading="lazy" decoding="async">
 
 - **توقف بر روی قله** – استراحت، صرف صبحانه، گرفتن عکس‌های یادگاری و لذت بردن از چشمانداز ۳۶۰ درجه.
 
@@ -200,8 +200,8 @@ peak:
 - **~۱۴:۰۰** – **رسیدن به پارکینگ توچال و پایان برنامه**.
 
 
-![ قله کماچال](/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/1.jpg "نمایی از مسیر کماچال")
-![قله کماچال](/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/2.jpg "نمایی از مسیر کماچال")
+<img src="/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/1.jpg" alt=" قله کماچال" width="540" height="1200" loading="lazy" decoding="async">
+<img src="/assets/mount/logbook/2023-07-07-hamnavard-kamachal-peak/2.jpg" alt="قله کماچال" width="540" height="1200" loading="lazy" decoding="async">
 
 ---
 

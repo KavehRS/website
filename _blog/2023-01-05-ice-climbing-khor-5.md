@@ -136,7 +136,7 @@ peak:
 ---
 
 
-![بازگشت به روستا و شرایط جاده](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5839_orig.jpg "عکس دست جمعی تیم")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5839_orig.jpg" alt="بازگشت به روستا و شرایط جاده" width="650" height="867" loading="lazy" decoding="async">
 
 
 
@@ -155,11 +155,11 @@ peak:
 - **۰۸:۲۰ تا ۰۸:۳۰** – استراحت کوتاه و صرف صبحانه سبک.
 - **۰۸:۳۰ تا ۰۹:۰۰** – جلسه نظری: آقای بهمن‌دار انواع ابزارهای یخ‌نوردی شامل پیچ‌یخ، تبر، کرامپون، هارنس و طناب را معرفی کرده و نحوه استفاده صحیح از هرکدام را شرح دادند. تجهیزات اعضا بررسی و تنظیم شد.
 
-![تمرین یخ‌نوردی - جلسه آموزش ابزارها](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5844_orig.jpg "آموزش ابزارهای یخ‌نوردی توسط مربی")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5844_orig.jpg" alt="تمرین یخ‌نوردی - جلسه آموزش ابزارها" width="650" height="867" loading="lazy" decoding="async">
 
 - **۰۹:۰۰** – حرکت به زیر آبشار برای برپایی کارگاه آموزشی. مربی با نصب پیچ‌یخ و ایجاد کارگاه آبالاکوف، مراحل ساخت ایستگاه ایمنی را به صورت عملی نمایش دادند.
 
-![برپایی کارگاه آبالاکوف](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5847_orig.jpg "کارگاه آبالاکوف روی آبشار")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5847_orig.jpg" alt="برپایی کارگاه آبالاکوف" width="650" height="867" loading="lazy" decoding="async">
 
 - **۰۹:۱۵ تا ۱۲:۳۰** – تمرینات عملی:
    - نحوه صحیح کوبیدن پیچ‌یخ در زاویه مناسب
@@ -168,13 +168,13 @@ peak:
   - هر یک از اعضا به نوبت صعود کرده و نقش حمایت‌کننده را نیز تجربه کردند.
   - بارش برف سبک در تمام این مدت ادامه داشت.
 
-![تمرین صعود با تبر و کرامپون](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5845_orig.jpg "صعود عملی روی آبشار")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5845_orig.jpg" alt="تمرین صعود با تبر و کرامپون" width="650" height="863" loading="lazy" decoding="async">
 
-![تمرین حمایت و بلای](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5842_orig.jpg "حمایت تیمی در حین صعود")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5842_orig.jpg" alt="تمرین حمایت و بلای" width="650" height="868" loading="lazy" decoding="async">
 
-![تمرین تکنیک پا و تعادل](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5841_orig.jpg "تمرین تعادل روی یخ")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5841_orig.jpg" alt="تمرین تکنیک پا و تعادل" width="650" height="863" loading="lazy" decoding="async">
 
-![نمای کلی از آبشار و تیم در حال تمرین](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5840_orig.jpg "نمای آبشار شماره ۵ در حین تمرین")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5840_orig.jpg" alt="نمای کلی از آبشار و تیم در حال تمرین" width="650" height="863" loading="lazy" decoding="async">
 
 
 - **۱۲:۳۰** – بازگشت به محل کمپ (پای آبشار) برای صرف ناهار و استراحت (به مدت ۴۵ دقیقه).
@@ -184,7 +184,7 @@ peak:
   - اعضا چندین بار فرود و صعود مجدد را انجام دادند.
 
 
-![تمرین فرود با کارگاه آبالاکوف](/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5846_orig.jpg "فرود با کارگاه آبالاکوف")
+<img src="/assets/mount/logbook/2023-01-05-ice-climbing-khor-5/5846_orig.jpg" alt="تمرین فرود با کارگاه آبالاکوف" width="650" height="867" loading="lazy" decoding="async">
 
 
 

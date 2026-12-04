@@ -6,6 +6,7 @@ permalink: /mount/rcs/
 published: true
 lang: fa-IR
 dir_attr: rtl
+last_modified_at: 2026-12-04
 ---
 # منابع آموزشی مقدماتی هلال احمر (1400)
 

@@ -22,7 +22,7 @@ peak:
 
 ## اطراف غار
 
-![مسیرهای سنگ‌نوردی اطراف غار فشند](/assets/mount/logbook/2022-06-15-fashand-climbing-routes/fashand-climbing-01.jpg)
+<img src="/assets/mount/logbook/2022-06-15-fashand-climbing-routes/fashand-climbing-01.jpg" alt="مسیرهای سنگ‌نوردی اطراف غار فشند" width="1280" height="960" loading="lazy" decoding="async">
 
 عکس اول (اطراف غار):
 
@@ -35,7 +35,7 @@ peak:
 
 ## از چپ به راست
 
-![مسیرهای سنگ‌نوردی فشند از چپ به راست](/assets/mount/logbook/2022-06-15-fashand-climbing-routes/fashand-climbing-02.jpg)
+<img src="/assets/mount/logbook/2022-06-15-fashand-climbing-routes/fashand-climbing-02.jpg" alt="مسیرهای سنگ‌نوردی فشند از چپ به راست" width="1280" height="960" loading="lazy" decoding="async">
 
 عکس دوم، از چپ به راست:
 

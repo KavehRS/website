@@ -52,20 +52,20 @@ peak:
 
 
 
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/1.jpg) <br>
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/2.jpg) <br>
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/3.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/1.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="490" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/2.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="867" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/3.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="867" loading="lazy" decoding="async"> <br>
 
 
 پس از استراحت، در ادامه مسیر و در ساعت  10:20 با پایان شیب تند و رسیدن به  ابتدای یال اصلی منتهی به قله هزارلا، استراحت 15 دقیقه‌ای داشتیم، در این محل با تشخیص سرپرست، آقای جواندل به عنوان سرقدم جایگزین شدند و صعود از سر گرفته شد.
 
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/4.jpg) <br>
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/5.jpg) <br>
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/6.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/4.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="366" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/5.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="488" loading="lazy" decoding="async"> <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/6.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="1154" loading="lazy" decoding="async"> <br>
 
 خستگی ناشی از صعود، و ضعف جسمانی برخی از شرکت کنندگان، باعث کند شدن تیم و ایجاد فاصله بین نفرات شده بود که با توجه به افزایش میزان ابر، همچنین شدت گرفتن سرعت باد، در محل همواری در ارتفاع 3300 متری که امکان توقف امن وجود داشت، ضمن توقفی کوتاه، تیم به دودسته تقسیم شد و تیم نخست با راهنمایی سرپرست به سرقدمی آقای مرادی ادامه صعود را در پیش گرفتند و تیم دوم به همراهی آقای حسین‌راد در محل منتظر صعود و بازگشت بقیه تیم شدند، سرپرست برنامه ابتدا با توقف همراه تیم دوم به منظور اطمینان از پایداری وضعیت تیم و آموزش استفاده از چادر ضد باد پرداخت، سپس با سرعت خود را به عقب تیم صعود کننده رساند و در ساعت 12:40 دقیقه اعضای تیم صعود، بر فراز قله بودند، با توجه به شدت گرفتن سرعت باد پس از گرفتن عکس‌های جمعی و انفرادی فرود را با سر قدمی آقای مرادی و عقبداری سرپرست برنامه در ساعت 12:50 دقیقه شروع کردند.
 
-![قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز](/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/7.jpg) <br>
+<img src="/assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/7.jpg" alt="قله هزارلا 14030228 - سرپرست برنامه کاوه رضائی شیراز" width="650" height="488" loading="lazy" decoding="async"> <br>
 
 
 در ساعت 14 به محل توقف تیم دوم رسیده و توقف نیم ساعته برای استراحت و ناهار داشتیم، سپس همگی نفرات اقدام به فرود کرده و برنامه در ساعت 15:30 دقیقه  با رسیدن تمامی نفرات تیم به پارکینگ وارنگه‌رود پایان یافت.
