@@ -1,0 +1,88 @@
+---
+description: Standing publishing rules, six-pass review gate, terminology, RTL/BiDi typography, hreflang attribution, and image rights for Persian skimo.info notes under /notes/
+alwaysApply: true
+---
+
+# Persian `skimo.info` notes — standing publishing rules
+
+Standing decisions stated by the site owner (Kaveh Rezaei Shiraz, https://www.kavehrs.com) on 2026-12-04. These apply to **every** Persian translation of `skimo.info` content published on `kavehrs.com`. Full operational workflow and reference tables live in `docs/skimo-persian-notes-workflow.md`.
+
+## 1. Mandatory Persian edition under `/notes/`
+
+- Every article, guide, and glossary entry published on `https://skimo.info` gets a Persian translation published as a note in `_blog/YYYY-MM-DD-<slug>.md` (URL `/blog/YYYY-MM-DD-<slug>/`, listed on `https://www.kavehrs.com/notes/`).
+- Do not invent legal data, credentials, or expert reviewers. Operator is Kaveh Rezaei Shiraz (`https://www.kavehrs.com`).
+- Safety content without a credentialed reviewer MUST keep the `pending external expert review` flag and Mountain Safety Notice (`هشدار ایمنی کوهستان`), rendered as `در انتظار بازبینی متخصص مستقل (خارج از تیم تحریریه)` — never `متخصص مستقل خارجی` (which reads as "foreign/non-Iranian expert").
+
+## 2. Mandatory six-pass review before publishing
+
+Before **any** Persian translation is published or merged live, **six different agents** must review it through six distinct lenses, and every verified finding must be applied:
+
+1. **Natural fluency** — eliminate English-to-Persian translationese, calques, trailing `هنگامی که...` clauses, stacked passives, broken subject-verb agreement, and bureaucratic verbs (`می‌نمایند`, `خاموش نمایید`, `برمی‌گزینند`, `بررسی حضوری`, `قابل رؤیت`).
+2. **Terminology consistency** — align with Iranian mountaineering/ski usage, MSFI (`msfi.ir`), and `_blog/2026-12-04-skimo-technical-glossary.md`.
+3. **Accuracy against the source** — verify every fact, number, slope threshold, unit, grading scale, URL, safety caveat, hedge (`helping`, `almost`), and `pending_external_review` status against `skimo.info`. Never soften certified-training warnings or drop safety clauses.
+4. **Reader comprehension** — ensure an ordinary Iranian hiker or piste skier new to SkiMo understands on first read: expand foreign acronyms (`EAWS`, `UIAA`, `DAV/ÖAV`) on first mention, gloss technical terms inline (`terrain traps`, `runout zones`, `serac`, `whiteout`), and break up dense paragraphs.
+5. **Orthography, typography, and RTL/BiDi** — verify Academy *Dastur-e Khatt* orthography, ZWNJ hygiene, BiDi isolation, `Vazir` headings, heading size hierarchy, Persian numerals, and zero horizontal overflow on mobile (`375px`) and desktop (`1280px`).
+6. **Tone, style, and final proofread** — standard educational Persian register, consistent polite 2nd-person plural (`شما` / `-ید`), direct 2nd-person safety imperatives (`همیشه ... بررسی کنید`, not passive `همیشه باید ... شود`), clean front matter, no duplicate attribution notice, and zero typos or broken sentences.
+
+## 3. Terminology conventions (never invert safety meanings)
+
+- **Leeward wind-loaded slopes (`wind-loading aspects`):** use `جبهه‌های بارگذاری‌شده با باد (بادپناه)` or `شیب‌های پشت به باد (بادپناه)`. **NEVER** translate wind-loaded slopes as `بادگیر` (`بادگیر` means *windward*, the scoured opposite side of the ridge — an error that inverts avalanche safety guidance).
+- **Avalanche transceiver (`avalanche transceiver / beacon`):** use `ترنسیور بهمن` (`دستگاه فرستنده–گیرندهٔ بهمن / ترنسیور بهمن`; colloquial `بیکن / زنده‌یاب بهمن` may be noted once). Do not rely on bare `ردیاب بهمن` (evokes a GPS tracker).
+- **Companion rescue (`companion rescue`):** use `امداد و نجات همراهان`. **NEVER** use `امداد و نجات هم‌طناب` for avalanche companion rescue (tourers travel unroped on avalanche slopes; reserve `هم‌طناب` / `کُرده` strictly for glacier rope teams).
+- **Runout zones:** use `مناطق توقف بهمن (نواحی تخلیهٔ بهمن)` — never bare `نواحی تخلیه` (evokes safe *evacuation zones*).
+- **Sheltered (from wind):** use `محفوظ از باد`, `بادپناه`, or `کم‌باد` — never `پناهگاه‌دار` (means "having a mountain hut").
+- **Snowpack & aspect terms:**
+  - `depth hoar` → `برفک عمقی (بلورهای جامی‌شکل عمقی)` (never `یخ‌زدگی عمقی`)
+  - `surface hoar` → `برفک سطحی / شبنم یخ‌زدهٔ سطحی`
+  - `aspect rose` / `compass rose` → `نمودار هشت‌جهتهٔ جهات شیب (گل‌جهت قطب‌نما)` (never `گل‌باد`, which means *wind rose*)
+  - `wind-scoured` → `بادروفته` (not ambiguous `بادخورده`)
+  - `dry powder` → `برف پودری خشک`; `slab` → `تختهٔ برف` / `بهمن تخته‌ای`
+  - `névé` → `یخ‌برف (نِوِه / névé)` (never unvocalized `نوهٔ سفت`)
+  - `whiteout` → `برف‌گیجه / سپیدکوری` (not generic `دید صفر`)
+  - `serac` → `برج یخی (سراک)`
+- **Institutions & techniques:**
+  - `UIAA` → `فدراسیون جهانی کوهنوردی (UIAA)` (never `صعودهای ورزشی`)
+  - `Mountain Safety Desk` → `بخش ایمنی کوهستان` (never `میز ایمنی کوهستان`)
+  - `transition` → `تغییر وضعیت` / `ترنزیشن` (avoid bureaucratic `تبدیل وضعیت`)
+  - `ski depot` → `دیپو اسکی / محل گذاشتن اسکی` (not `انبار اسکی`)
+  - `established tracks` (skin tracks) → `مسیرهای برف‌کوبی‌شده (پاکوب‌شده)` (not `کوبیده‌شده`, which means groomed pistes)
+  - Keep `آلپاین` for ski gear/technique (`اسکی آلپاین`, `فیکس آلپاین`) and `آلپی` for mountaineering/terrain/huts (`کوهنوردی آلپی`, `پناهگاه آلپی`).
+- **Banned calques / coinages:** never write `تورروها`, `گام‌درون‌رو`, `نقاط خطر منزوی`, `مرگ‌ومیرهای تفریحی`, `فاصلهٔ سخاوتمندانه`, `سخت‌افزار` (for ski gear), `خودخدمت`, `نوار چسب پوست`, `زمین شدید`, `قضاوت کوهنوردی`, or `انتظارات بولتن`.
+- **Disambiguating diacritics:** write `سُرش` (damma on `س`, never `سرِش`) and `سُر می‌خورد` / `سُر بخورد` where `سر` could misread as *sar*.
+
+## 4. RTL, BiDi, orthography, and typography rules
+
+- Front matter MUST set `lang: fa-IR` and `dir_attr: rtl`.
+- Use strictly Persian `ی` (`U+06CC`), `ک` (`U+06A9`), Persian digits (`۰–۹`) in prose/headings/`<ol>`/Jalali dates, Persian punctuation (`،`, `؛`, `؟`, `« »`), thousands separator `٬`, and **no space before `:`**. Zero Arabic `ي`/`ك`/`ة` or `٠–٩`.
+- **ZWNJ (`U+200C`) hygiene:** mandatory on `می‌`/`نمی‌`, `ها`/`های`, `تر`/`ترین`, ezafe on silent `ه` (`هٔ`), `به‌روزرسانی`, `جست‌وجو`, and number compounds (`دونفره`, `یک‌روزه`, `پنج‌درجه‌ای`). Use a **full space** on compound infinitives (`رها شدن`, `قفل کردن`, `گرم شدن`, `مدفون شدن`, `دور زدن`) and after `قابل` (`قابل توجه`, `غیرقابل پیش‌بینی`). Use Academy hamza (`خط‌الرأس`, `تأیید`, `مؤثر`, `رؤیت`, `مؤسسهٔ`). Never leave a stray ZWNJ next to a space (`U+200C U+0020`). Avoid ASCII `-` in Persian compounds and `و/یا`.
+- **Wrap Latin in `dir="ltr"`:**
+  - Wrap inline English/German/French/Italian terms, acronyms, and scale codes in `<span dir="ltr" lang="en">...</span>` (using the accurate ISO language code, or `<span dir="ltr">...</span>` for language-neutral codes/compass letters).
+  - For multi-language label sequences (`EN:` / `DE:` / `FR:`), wrap each label+value pair in its own BiDi isolate: `<bdi dir="ltr"><strong>EN:</strong> <span lang="en">...</span></bdi>` — never leave bare `**EN:**` outside `dir="ltr"` (causes colon-jumping like `:EN:`).
+  - Wrap leading Latin acronyms in reference lists with `<bdi dir="ltr">...</bdi>`.
+  - Never write Persian digit ratios with `/` (`۶۵/۳۵` reverses visually to `۳۵/۶۵` in RTL); write `۶۵ به ۳۵` in Persian words.
+  - Never glue a Latin letter directly to a Persian word (`Uشکل` → `به شکل <span dir="ltr">U</span>` or `<span dir="ltr">U</span>‌شکل`).
+- **Fonts & layout:**
+  - Keep `Vazir` in the RTL heading stack (`h1`–`h6`: `font-family: Vazir, Inter, sans-serif; font-weight: 700;`) and preserve strict descending heading sizes (`h1 > h2 > h3`).
+  - Keep `html[dir="rtl"] article li` right-aligned (never `text-align: justify` on list items).
+  - Keep `html[dir="rtl"] body.site-page article ol { list-style-type: persian; }`.
+  - **Zero horizontal overflow on mobile (`375px`):** keep `white-space: normal` on `.related-posts a` and `.crumbs a`, and `overflow-wrap: break-word` on RTL articles/lists.
+
+## 5. Attribution, canonical, and reciprocal `hreflang`
+
+- **Self-referencing canonical:** keep the default `jekyll-seo-tag` canonical pointing to `https://www.kavehrs.com/blog/YYYY-MM-DD-<slug>/`. Never point canonical to `skimo.info`.
+- **Visible attribution (`translation_of:`):** populate `translation_of` (`url`, `lang`, `title`, `site: "skimo.info"`, optional `kind`) in front matter so `_layouts/post.html` renders the top `.translation-notice` and switches the bottom byline to `ترجمه و انتشار: کاوه رضائی‌شیراز`. Do not repeat the notice verbatim in paragraph 1.
+- **Reciprocal `hreflang` (`alternates:`):** populate `alternates:` with `fa` (self URL), `en`, `de`, `fr`, and `x-default` (`skimo.info` English source URL) so `_layouts/default.html` emits `<link rel="alternate" hreflang="...">` tags. Ensure the corresponding `skimo.info` pages carry the reciprocal `hreflang="fa"` link back to this note.
+
+## 6. Image rights and quality
+
+- Every image must be either:
+  1. The **owner's own photo** (copyright documented), OR
+  2. **Openly licensed** (`CC0`, Public Domain, `CC BY`, or `CC BY-SA`) with verified license, author/creator, source URL, and visible attribution.
+- High quality only (sharp, properly sized, no watermarks, no low-res thumbnails).
+- **No images of unclear rights.** Never use scraped, unverified stock, or unattributed photos.
+- Until verified images exist, store `.gitkeep` in `assets/blog/YYYY-MM-DD-<slug>/` and keep `# image:` commented out in front matter.
+
+## 7. Ship
+
+- Follow `docs/skimo-persian-notes-workflow.md` end-to-end.
+- Confirm `bundle exec jekyll build` succeeds and neither `_drafts/`, `.cursor/`, nor `docs/` appears in `_site/`.

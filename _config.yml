@@ -124,6 +124,7 @@ exclude:
   - .github
   - AGENTS.md
   - _seo
+  - docs
 
 
 

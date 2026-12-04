@@ -16,6 +16,8 @@ When the user asks for a new blog post (`پست جدید وبلاگ` / یادد�
 
 Instagram imports into `_blog/` use this same file shape via the Instagram agent (`.cursor/agents/instagram.md`) plus `.cursor/skills/instagram-to-blog/SKILL.md`.
 
+Persian translations of `https://skimo.info` content live in `_blog/` too, but **also** obey `.cursor/rules/skimo-persian-notes.mdc` and `docs/skimo-persian-notes-workflow.md` (six-pass multi-agent review gate, `translation_of:` attribution, reciprocal `alternates:` `hreflang`, Iranian Persian SkiMo terminology, RTL/BiDi isolation, educational polite `شما` register instead of personal `من` authorship, and strict image-rights rules).
+
 ## File and URL
 
 - New file: `_blog/YYYY-MM-DD-<slug>.md` with **zero-padded** month and day
