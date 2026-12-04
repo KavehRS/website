@@ -133,4 +133,9 @@ Owner follow-up left: Cloudflare Email Routing MX is present but routing is unco
 - Image CLS: GitHub Pages legacy skips custom `_plugins/`, so added `.cursor/scripts/stamp-image-dimensions.py` → `_data/image_dims.yml` + stamped local `_blog` markdown/HTML `<img>` width/height; `_layouts/post.html` looks up cover dims from `site.data.image_dims`. Relative-ized women-and-girls-in-science asset URLs so they get stamped. Left the one external Blogger image alone.
 - Cloudflare Transform Rules / CSP hardening was skipped (N8n MCP declined / unavailable this run).
 
+## 2026-12-04 — Host last external blog image + /blog hub Page Rule
+
+- Hosted the remaining external Blogger image from `2008-08-08-silence-over-zahra-bani-yaqub` locally under `assets/blog/2008-08-08-silence-over-zahra-bani-yaqub/zahra-bani-yaqub.jpg` (197×256) with explicit `width`/`height` for CLS; refreshed `_data/image_dims.yml`.
+- Cloudflare Page Rules: 301 for `/blog` hub only (not individual `/blog/:path/` note URLs).
+
 
