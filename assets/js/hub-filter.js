@@ -14,6 +14,11 @@
       input.value = (query || '').trim();
     }
     items.forEach(function (item) {
+      var periodHidden = item.hasAttribute('data-period-hide');
+      if (periodHidden) {
+        item.hidden = true;
+        return;
+      }
       if (!q) {
         item.hidden = false;
         return;
@@ -22,6 +27,10 @@
       item.hidden = text.indexOf(q) === -1;
     });
   }
+
+  window.__hubFilterApply = function () {
+    apply(input ? input.value : '');
+  };
 
   var params = new URLSearchParams(window.location.search);
   apply(params.get('q') || '');
