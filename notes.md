@@ -19,7 +19,7 @@ last_modified_at: 2026-12-05
   {% include note-list-item.html post=post %}
   {% endfor %}
 </ol>
-<nav class="notes-period-nav" aria-label="صفحه‌بندی سال و ماه">
+<nav class="notes-period-nav" aria-label="صفحه‌بندی سال و فصل">
   <label for="notes-period">صفحه</label>
   <select id="notes-period" name="period"></select>
 </nav>

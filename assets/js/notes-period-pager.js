@@ -6,20 +6,7 @@
   var heading = document.getElementById('notes-period-heading');
   if (!list || !select) return;
 
-  var MONTH_NAMES = [
-    'فروردین',
-    'اردیبهشت',
-    'خرداد',
-    'تیر',
-    'مرداد',
-    'شهریور',
-    'مهر',
-    'آبان',
-    'آذر',
-    'دی',
-    'بهمن',
-    'اسفند'
-  ];
+  var SEASON_NAMES = ['بهار', 'تابستان', 'پاییز', 'زمستان'];
 
   var DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
 
@@ -80,17 +67,35 @@
     return new Date(map.year, map.month - 1, map.day);
   }
 
+  // Jalali months 1–3 بهار, 4–6 تابستان, 7–9 پاییز, 10–12 زمستان
+  function seasonIndex(jm) {
+    return Math.ceil(jm / 3);
+  }
+
   function periodKey(jy, jm, currentYear) {
     if (jy < currentYear) return String(jy);
-    return jy + '-' + String(jm).padStart(2, '0');
+    return jy + '-s' + seasonIndex(jm);
   }
 
   function periodLabel(key) {
-    var parts = key.split('-');
-    var year = Number(parts[0]);
-    if (parts.length === 1) return toPersianDigits(year);
-    var month = Number(parts[1]);
-    return MONTH_NAMES[month - 1] + ' ' + toPersianDigits(year);
+    var yearMatch = key.match(/^(\d{4})(?:-s([1-4]))?$/);
+    if (!yearMatch) return key;
+    var year = Number(yearMatch[1]);
+    if (!yearMatch[2]) return toPersianDigits(year);
+    return SEASON_NAMES[Number(yearMatch[2]) - 1] + ' ' + toPersianDigits(year);
+  }
+
+  // Old monthly links (?period=1405-09) map to the matching season page.
+  function normalizeRequestedPeriod(requested, periodMap) {
+    if (!requested) return null;
+    if (periodMap[requested]) return requested;
+    var monthMatch = requested.match(/^(\d{4})-(\d{2})$/);
+    if (!monthMatch) return null;
+    var year = Number(monthMatch[1]);
+    var month = Number(monthMatch[2]);
+    if (month < 1 || month > 12) return null;
+    var mapped = year + '-s' + seasonIndex(month);
+    return periodMap[mapped] ? mapped : null;
   }
 
   function parseItemDate(item) {
@@ -134,7 +139,7 @@
     }
   });
 
-  // Newest first: year pages and month pages share lexicographic order for YYYY and YYYY-MM.
+  // Newest first: year pages (YYYY) and season pages (YYYY-sN) sort lexicographically.
   periodOrder.sort(function (a, b) {
     if (a === b) return 0;
     return a < b ? 1 : -1;
@@ -160,8 +165,18 @@
 
   function readRequestedPeriod() {
     var params = new URLSearchParams(window.location.search);
-    var requested = params.get('period');
-    if (requested && periodMap[requested]) return requested;
+    var raw = params.get('period');
+    var normalized = normalizeRequestedPeriod(raw, periodMap);
+    if (normalized) {
+      // Rewrite legacy monthly ?period=YYYY-MM links to the season key.
+      if (raw && raw !== normalized) {
+        var rewriteUrl = new URL(window.location.href);
+        if (normalized === periodOrder[0]) rewriteUrl.searchParams.delete('period');
+        else rewriteUrl.searchParams.set('period', normalized);
+        history.replaceState(null, '', rewriteUrl);
+      }
+      return normalized;
+    }
     return periodOrder[0];
   }
 
