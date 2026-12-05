@@ -47,7 +47,8 @@ Before **any** Persian translation is published or merged live, **six different 
   - `ski depot` → `دیپو اسکی / محل گذاشتن اسکی` (not `انبار اسکی`)
   - `established tracks` (skin tracks) → `مسیرهای برف‌کوبی‌شده (پاکوب‌شده)` (not `کوبیده‌شده`, which means groomed pistes)
   - Keep `آلپاین` for ski gear/technique (`اسکی آلپاین`, `فیکس آلپاین`) and `آلپی` for mountaineering/terrain/huts (`کوهنوردی آلپی`, `پناهگاه آلپی`).
-- **Banned calques / coinages:** never write `تورروها`, `گام‌درون‌رو`, `نقاط خطر منزوی`, `مرگ‌ومیرهای تفریحی`, `فاصلهٔ سخاوتمندانه`, `سخت‌افزار` (for ski gear), `خودخدمت`, `نوار چسب پوست`, `زمین شدید`, `قضاوت کوهنوردی`, or `انتظارات بولتن`.
+- **Practitioner term:** for a ski mountaineer use `کوهنورد با اسکی` (plural `کوهنوردان با اسکی`). Keep `کوهنوردی با اسکی` / `اسکی کوهستان` for the activity/discipline. **NEVER** write `اسکی‌کوهنورد` or `اسکی‌کوهنوردان`.
+- **Banned calques / coinages:** never write `اسکی‌کوهنورد` / `اسکی‌کوهنوردان`, `تورروها`, `گام‌درون‌رو`, `نقاط خطر منزوی`, `مرگ‌ومیرهای تفریحی`, `فاصلهٔ سخاوتمندانه`, `سخت‌افزار` (for ski gear), `خودخدمت`, `نوار چسب پوست`, `زمین شدید`, `قضاوت کوهنوردی`, or `انتظارات بولتن`.
 - **Disambiguating diacritics:** write `سُرش` (damma on `س`, never `سرِش`) and `سُر می‌خورد` / `سُر بخورد` where `سر` could misread as *sar*.
 
 ## 4. RTL, BiDi, orthography, and typography rules

@@ -112,6 +112,7 @@ Distilled from the six-pass audit of the pilot article and 40-term technical glo
 | English Source | Preferred Persian Term | Notes / Avoid |
 |---|---|---|
 | `ski mountaineering (SkiMo)` | `اسکی کوهستان` (mention MSFI's `کوهنوردی با اسکی` on first introduction when useful) | Keep `آلپاین` for ski gear/technique (`اسکی آلپاین`, `فیکس آلپاین`, `پیچ‌های آلپاین`) and `آلپی` for mountaineering/terrain/clubs/huts (`کوهنوردی آلپی`, `پناهگاه آلپی`). |
+| `ski mountaineer` / `ski mountaineers` | `کوهنورد با اسکی` / `کوهنوردان با اسکی` | Never `اسکی‌کوهنورد` / `اسکی‌کوهنوردان`. Reserve `کوهنوردی با اسکی` for the activity, not the person. |
 | `surface hoar` | `برفک سطحی / شبنم یخ‌زدهٔ سطحی` | Do not revert to bare English mid-paragraph after introducing the Persian term. |
 | `wind-scoured` | `بادروفته` | Avoid ambiguous `بادخورده`. |
 | `dry powder` | `برف پودری خشک` | Avoid bare `پودر خشک`. |
@@ -132,7 +133,8 @@ Distilled from the six-pass audit of the pilot article and 40-term technical glo
 
 ### Banned English calques & unnatural coinages
 
-- `تورروها` → `اسکی‌بازان تورینگ` / `اسکی‌کوهنوردان`
+- `تورروها` → `اسکی‌بازان تورینگ` / `کوهنوردان با اسکی`
+- `اسکی‌کوهنورد` / `اسکی‌کوهنوردان` → `کوهنورد با اسکی` / `کوهنوردان با اسکی`
 - `گام‌درون‌رو` (`step-in`) → `فشاری / خودقفل‌شونده`
 - `نقاط خطر منزوی` (`isolated danger spots`) → `نقاط خطر پراکنده / منفرد`
 - `مرگ‌ومیرهای تفریحی` (`recreational fatalities`) → `حوادث مرگبار در برنامه‌های تفریحی`
