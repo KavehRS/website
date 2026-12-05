@@ -15,6 +15,7 @@ This file is a curated index for inference and citation. Do not use these pages 
 - [{{ post.title | replace: ']', '' | replace: '[', '' }}]({{ post.url | absolute_url }}): {{ post.description | default: "" | strip | strip_newlines }}
 {%- endfor %}
 ## Machine
+- [Atom feed]({{ '/feed.xml' | absolute_url }}): Newest published notes (WebSub hub: pubsubhubbub.appspot.com)
 - [WebMCP catalog]({{ '/webmcp-catalog.json' | absolute_url }}): JSON index of published notes for agents
 - [Sitemap]({{ '/sitemap.xml' | absolute_url }}): Complete indexable URL list for search crawlers
 ## Optional

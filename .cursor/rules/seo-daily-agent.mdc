@@ -46,6 +46,8 @@ When touching `_blog/` during SEO work:
 
 Cadence: every 45 minutes until the owner pauses it. Watch **official** SEO docs and AI-citation materials (`_seo/guidance-sources.yml`), then apply **technical** site signals only (`robots.txt`, `/llms.txt`, WebMCP, IndexNow, `rel=describedby`, crawl headers).
 
+Hourly search pings are separate: `.github/workflows/search-pings.yml` + `docs/search-pings.md` (Atom `/feed.xml` via WebSub; IndexNow for Bing/participants). Google’s sitemap/RSS ping endpoint is retired — do not invent a Google URL-ping call.
+
 This is not a Google rank refresh.
 
 **Never edit existing `_blog/*.md` bodies, titles, descriptions, or tags** on this watch. Do not add `note_kind` or recreate `/tech/`. Research notes go in unpublished `_seo/watch-inbox.md`.
