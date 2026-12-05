@@ -114,6 +114,7 @@ Related scheduled agents (mandatory after billing recharge; paused until then):
 - Weather refresh for **active climb reports** published as `_blog/` notes (redirect stubs remain in `_logbook/`)
 - Daily SEO: `.cursor/automations/daily-seo-prompt.md` + `.github/workflows/daily-seo-agent.yml`
 - SEO + AI-source watch (every 45 minutes; technical crawl signals only, never rewrite published posts): `.cursor/automations/seo-ai-source-watch-prompt.md` + `.github/workflows/seo-ai-source-watch.yml`
+- Search-engine pings (hourly WebSub feed + IndexNow; :30 article rotation): `.github/workflows/search-pings.yml` — see `docs/search-pings.md`. Google has no general URL-ping API (feed WebSub only); Bing/others use IndexNow with the public key at `/c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt`.
 
 
 ## Daily SEO agent

@@ -1,0 +1,95 @@
+# Scheduled search-engine pings for https://www.kavehrs.com
+#
+# :00 UTC — WebSub publish of /feed.xml (Google-related feed subscribers)
+#           + IndexNow of the feed URL and sitemap (Bing and other IndexNow engines)
+# :30 UTC — IndexNow of exactly one published article URL
+#           (oldest → newest by whole hours since START in search_pings.py; then stay on newest)
+#
+# Google retired its free sitemap/RSS ping endpoint in 2023 and has no general
+# URL-ping API. Bing retired its sitemap ping. This workflow uses what still works:
+# WebSub (PubSubHubbub) for feed notification, IndexNow for Bing/participants.
+#
+# IndexNow key is the public file already hosted at
+# /c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt (no repo secret required).
+
+name: Search engine pings
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+    - cron: "30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Log intended pings without sending HTTP requests"
+        type: boolean
+        default: true
+      mode:
+        description: "feed, article, or auto (auto follows UTC minute like the crons)"
+        type: choice
+        options:
+          - auto
+          - feed
+          - article
+        default: auto
+
+permissions:
+  contents: read
+
+concurrency:
+  group: search-pings
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Resolve mode
+        id: mode
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          MODE="auto"
+          DRY_RUN="false"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            case "$EVENT_SCHEDULE" in
+              "0 * * * *") MODE="feed" ;;
+              "30 * * * *") MODE="article" ;;
+              *) MODE="auto" ;;
+            esac
+          else
+            MODE="${INPUT_MODE:-auto}"
+            if [ "${INPUT_DRY_RUN:-true}" = "true" ]; then
+              DRY_RUN="true"
+            fi
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "dry_run=$DRY_RUN" >> "$GITHUB_OUTPUT"
+          echo "Resolved mode=$MODE dry_run=$DRY_RUN"
+
+      - name: Run unit tests
+        working-directory: .github/scripts
+        run: python3 -m unittest test_search_pings.py -v
+
+      - name: Run search pings
+        working-directory: .github/scripts
+        env:
+          MODE: ${{ steps.mode.outputs.mode }}
+          DRY_RUN: ${{ steps.mode.outputs.dry_run }}
+        run: |
+          set -euo pipefail
+          ARGS=(--mode "$MODE")
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          if [ "$MODE" = "feed" ] && [ "$DRY_RUN" != "true" ]; then
+            ARGS+=(--validate-live-feed)
+          fi
+          python3 search_pings.py "${ARGS[@]}"
