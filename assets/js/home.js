@@ -2,6 +2,34 @@
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
+  var themeBtn = document.querySelector(".theme-toggle");
+
+  if (themeBtn) {
+    var root = document.documentElement;
+    function syncThemeButton() {
+      var isDark = root.getAttribute("data-theme") === "dark";
+      themeBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
+      themeBtn.setAttribute(
+        "aria-label",
+        isDark ? "Switch to light theme" : "Switch to dark theme"
+      );
+    }
+
+    syncThemeButton();
+    themeBtn.addEventListener("click", function () {
+      var nextDark = root.getAttribute("data-theme") !== "dark";
+      if (nextDark) {
+        root.setAttribute("data-theme", "dark");
+      } else {
+        root.removeAttribute("data-theme");
+      }
+      try {
+        localStorage.setItem("kavehrs-theme", nextDark ? "dark" : "light");
+      } catch (e) {}
+      syncThemeButton();
+    });
+  }
+
   if (!header || !toggle || !nav) return;
 
   function setOpen(open) {

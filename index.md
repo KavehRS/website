@@ -1,13 +1,13 @@
 ---
 layout: home
 permalink: /
-title: Kaveh RezaeiShiraz
+title: Kaveh Rezaei Shiraz
 description: >-
-  Kaveh RezaeiShiraz is a software engineer interested in technology, data,
-  and open-source software, and a mountain guide.
+  Kaveh Rezaei Shiraz — software engineer in Tehran, mountaineer, rock climber,
+  and dry-tooling enthusiast sharing notes and climb reports.
 image:
-  path: /assets/images/home/hero.jpg
-  alt: A valley path and river below a mountain ridge at dusk.
+  path: /assets/mount/logbook/2023-06-04-kholeno-peak/87117171Master.jpg
+  alt: Sunlit snow-covered ridges of Kholeno Peak in the Central Alborz mountains under a clear blue sky.
 published: true
 lang: en
 locale: en_US

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Contact
-description: How to reach Kaveh RezaeiShiraz.
+description: How to reach Kaveh Rezaei Shiraz.
 permalink: /contact/
 published: true
 lang: en
@@ -12,10 +12,11 @@ main_class: contact-main
 last_modified_at: 2026-12-04
 ---
 
-<section class="band band-dark" id="contact">
+<section class="band band-light" id="contact">
   <div class="band-inner contact-band">
-    <p class="eyebrow">Contact</p>
+    <p class="eyebrow eyebrow-pine">Contact</p>
     <h1>Get in touch</h1>
+    <p class="lede lede-muted">Always happy to hear from fellow engineers, climbers, or readers.</p>
     <form class="contact-form" action="https://formspree.io/me@kavehrs.com" method="POST" accept-charset="UTF-8">
       <p class="visually-hidden">
         <label for="contact-company">Company</label>
@@ -27,14 +28,14 @@ last_modified_at: 2026-12-04
       <input id="contact-from" type="email" name="email" required autocomplete="email">
       <label for="contact-message">Message</label>
       <textarea id="contact-message" name="message" required rows="6"></textarea>
-      <button type="submit">Send</button>
+      <button type="submit">Send message</button>
     </form>
     {% if site.email %}
     {% assign mail_user = site.email | split: "@" | first %}
     {% assign mail_host = site.email | split: "@" | last %}
     {% assign mail_user_last = mail_user | size | minus: 1 %}
     {% assign mail_host_last = mail_host | size | minus: 1 %}
-    <p class="contact-email"><button type="button" id="contact-email">Email</button></p>
+    <p class="contact-email"><button type="button" id="contact-email">Show email address</button></p>
     <script>
       (function () {
         var button = document.getElementById("contact-email");

@@ -18,7 +18,8 @@ layout: compress
     {% if page.noindex %}
     <meta name="robots" content="noindex, follow">
     {% endif %}
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=header-seal">
+    <script>try{if(localStorage.getItem("kavehrs-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=warm-light-2026">
     {% seo %}
     {% if page.alternates and page.alternates.size > 0 %}
       {% assign has_self_alt = false %}

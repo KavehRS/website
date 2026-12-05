@@ -4,7 +4,7 @@ title: کاوه رضائی‌شیراز
 tagline: "مهندس نرم‌افزار و کوهنورد"
 description: >-
   یادداشت‌های شخصی و گزارش‌های صعود کاوه رضائی‌شیراز، مهندس نرم‌افزار و کوهنورد.
-  Kaveh RezaeiShiraz — personal notes and climb reports
+  Kaveh Rezaei Shiraz — personal notes and climb reports
   
 lang: fa-IR
 locale: fa_IR
@@ -27,7 +27,7 @@ author:
 
 # Social profiles for jekyll-seo-tag JSON-LD
 social:
-  name: Kaveh RezaeiShiraz
+  name: Kaveh Rezaei Shiraz
   links:
     - https://www.linkedin.com/in/kavehrs
     - https://github.com/kavehrs

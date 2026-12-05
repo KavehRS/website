@@ -1,58 +1,61 @@
 {% comment %}
-Homepage sections. Persian biography is the text previously published on this page.
-Project cards render only from _data/showcase.yml.
+Homepage sections. Persian biography is preserved from the published page.
+Notes list renders dynamically from site.blog (non-redirect entries).
 {% endcomment %}
 
 <section class="hero" aria-labelledby="hero-title">
   <img
     class="hero-photo"
-    src="{{ '/assets/images/home/hero.jpg' | relative_url }}"
-    alt="A valley path and river below a mountain ridge at dusk, on the way toward Kholeno."
+    src="{{ '/assets/mount/logbook/2023-06-04-kholeno-peak/87117171Master.jpg' | relative_url }}"
+    alt="Sunlit snow-covered ridges of Kholeno Peak in the Central Alborz mountains under a clear blue sky."
     width="1600"
-    height="900"
+    height="1186"
     fetchpriority="high"
     decoding="async">
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-copy">
-    <p class="eyebrow">Software Engineer</p>
-    <h1 id="hero-title">Building systems.<br>Exploring possibilities.</h1>
-    <p class="hero-intro">Kaveh RezaeiShiraz is a software engineer interested in technology, data, and open-source software, and a mountain guide.</p>
+    <p class="eyebrow hero-eyebrow">Software Engineer &middot; Mountaineer</p>
+    <h1 id="hero-title">Hi, I&rsquo;m Kaveh Rezaei Shiraz.</h1>
+    <p class="hero-intro">I&rsquo;m a software engineer in Tehran who enjoys open-source tools, data, and reliable systems. Away from the keyboard, I spend my time in the mountains &mdash; mountaineering, rock climbing, and dry tooling.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#about">About Me</a>
+      <a class="btn btn-primary" href="#about">A little about me</a>
+      <a class="btn btn-quiet" href="{{ '/notes/' | relative_url }}">Read my notes</a>
     </div>
   </div>
+  <p class="hero-credit">
+    <a href="{{ '/blog/2023-06-04-kholeno-peak/' | relative_url }}">Kholeno (4,375 m), Central Alborz &middot; Photo by Kaveh</a>
+  </p>
 </section>
 
 <section class="band band-light" id="about">
   <div class="band-inner">
-    <p class="eyebrow eyebrow-dark">About</p>
-    <h2>A Little About Me</h2>
-    <p class="lede">Technology is his profession and curiosity is his motivation. He is a mountain guide in mountaineering, rock climbing, and dry tooling.</p>
+    <p class="eyebrow eyebrow-pine">About</p>
+    <h2>A little about me</h2>
+    <p class="lede">Technology is my craft and curiosity keeps me moving. Between software, books, and open-source tinkering, I head into the mountains whenever I can.</p>
 
     <div class="about-layout">
-      <figure class="portrait" style="display:block;width:16rem;max-width:100%;aspect-ratio:1/1;border-radius:50%;overflow:hidden;margin:0;clip-path:circle(50%)">
+      <figure class="portrait">
         <img
           src="{{ '/assets/images/home/portrait.jpg' | relative_url }}"
-          alt="Kaveh RezaeiShiraz with a laptop on a ridge above the clouds."
+          alt="Kaveh Rezaei Shiraz with a laptop on a mountain ridge above the clouds."
           width="400"
           height="400"
-          decoding="async"
-          style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
+          decoding="async">
       </figure>
 
       <ol class="interest-list">
         <li>
           <span class="interest-index">01</span>
           <div>
-            <h3>Technology</h3>
-            <p>A guide in software engineering, systems, databases, infrastructure, and technology.</p>
+            <h3>Software &amp; Systems</h3>
+            <p>I build and look after software, databases, and the infrastructure behind them.</p>
           </div>
         </li>
         <li>
           <span class="interest-index">02</span>
           <div>
             <h3>Open Source</h3>
-            <p>A guide in open-source tools, personal projects, experimentation, and technical exploration.</p>
+            <p>I enjoy open-source tools, personal projects, and experimenting with new technology.</p>
             {% if site.github %}
             <p><a href="https://github.com/{{ site.github }}">github.com/{{ site.github }}</a></p>
             {% endif %}
@@ -62,7 +65,7 @@ Project cards render only from _data/showcase.yml.
           <span class="interest-index">03</span>
           <div>
             <h3>Mountains</h3>
-            <p>A guide in mountaineering, rock climbing, and dry tooling.</p>
+            <p>I&rsquo;m a mountaineer and climber &mdash; drawn to high ridges, rock climbing, ice climbing, and dry tooling.</p>
           </div>
         </li>
       </ol>
@@ -76,90 +79,88 @@ Project cards render only from _data/showcase.yml.
   </div>
 </section>
 
-<section class="band band-mist" id="professional">
+<section class="band band-sand band-compact" id="professional">
   <div class="band-inner">
-    <p class="eyebrow">Professional</p>
-    <h2>Where the work sits</h2>
-    <p class="lede lede-muted">He works as a software engineer. These are areas of the job and of ongoing interest. They are not a certificate list, and they are not ranked.</p>
+    <p class="eyebrow eyebrow-pine">Work</p>
+    <h2>What I work on</h2>
+    <p class="lede lede-muted">Day to day, my work sits where software, data, and infrastructure meet.</p>
     <ul class="practice-list">
       <li>
-        <h3>Software Engineering</h3>
-        <p>A guide in building and looking after software, with a standing interest in open-source tools.</p>
+        <h3>Software &amp; Open Source</h3>
+        <p>Building and maintaining software, with a standing preference for open-source tools.</p>
       </li>
       <li>
-        <h3>Database Systems &amp; Data Management</h3>
-        <p>A guide in how information is stored, shaped, and kept reliable.</p>
+        <h3>Data &amp; Integration</h3>
+        <p>Keeping databases reliable and connecting separate systems so they work cleanly together.</p>
       </li>
       <li>
-        <h3>Systems Integration</h3>
-        <p>A guide in connecting separate systems so they can work as one.</p>
+        <h3>Infrastructure &amp; Automation</h3>
+        <p>Looking after servers, networks, and DevOps workflows to cut out manual repetition.</p>
       </li>
       <li>
-        <h3>IT Infrastructure</h3>
-        <p>A guide in the machines, networks, and services that software depends on.</p>
-      </li>
-      <li>
-        <h3>Automation &amp; DevOps</h3>
-        <p>A guide in reducing repeated manual work in how software is run.</p>
-      </li>
-      <li>
-        <h3>Artificial Intelligence &amp; Emerging Technologies</h3>
-        <p>A guide in following new tools closely enough to see where they actually help.</p>
+        <h3>AI &amp; Emerging Tech</h3>
+        <p>Following new tools closely enough to see where they actually help.</p>
       </li>
     </ul>
   </div>
 </section>
 
-<section class="band band-photo" id="outdoors">
+<section class="band band-light" id="outdoors">
   <div class="band-inner">
-    <p class="eyebrow">Outdoors</p>
-    <h2>Beyond Technology</h2>
-    <p class="lede lede-muted">Exploring the mountains, learning from nature, and challenging personal limits.</p>
+    <p class="eyebrow eyebrow-pine">Outdoors</p>
+    <h2>In the mountains</h2>
+    <p class="lede lede-muted">Climbing and moving through the mountains is where I recharge and test my limits &mdash; from frozen waterfalls to rock crags and snowy approaches.</p>
     <div class="photo-mosaic">
       <figure class="photo-ice">
-        <img
-          src="{{ '/assets/images/home/ice.jpg' | relative_url }}"
-          alt="A climber on a frozen waterfall, with two people watching from the snow at Khor."
-          width="650"
-          height="863"
-          decoding="async">
+        <a class="photo-frame" href="{{ '/blog/2023-01-05-ice-climbing-khor-5/' | relative_url }}">
+          <img
+            src="{{ '/assets/images/home/ice.jpg' | relative_url }}"
+            alt="A climber on a frozen waterfall, with two people watching from the snow at Khor."
+            width="650"
+            height="863"
+            decoding="async">
+        </a>
         <figcaption><a href="{{ '/blog/2023-01-05-ice-climbing-khor-5/' | relative_url }}">Ice climbing, Khor</a></figcaption>
       </figure>
       <figure class="photo-rock">
-        <img
-          src="{{ '/assets/images/home/rock.jpg' | relative_url }}"
-          alt="A rock face at Fashand with climbing routes marked across the stone."
-          width="1280"
-          height="960"
-          decoding="async">
+        <a class="photo-frame" href="{{ '/blog/2022-06-15-fashand-climbing-routes/' | relative_url }}">
+          <img
+            src="{{ '/assets/images/home/rock.jpg' | relative_url }}"
+            alt="A rock face at Fashand with climbing routes marked across the stone."
+            width="1280"
+            height="960"
+            decoding="async">
+        </a>
         <figcaption><a href="{{ '/blog/2022-06-15-fashand-climbing-routes/' | relative_url }}">Rock routes, Fashand</a></figcaption>
       </figure>
       <figure class="photo-snow">
-        <img
-          src="{{ '/assets/images/home/snow.jpg' | relative_url }}"
-          alt="People with packs walking up a snowy slope among trees, toward Palangchal."
-          width="837"
-          height="491"
-          decoding="async">
+        <a class="photo-frame" href="{{ '/blog/2024-02-02-palangchal-shelter/' | relative_url }}">
+          <img
+            src="{{ '/assets/images/home/snow.jpg' | relative_url }}"
+            alt="People with packs walking up a snowy slope among trees, toward Palangchal."
+            width="837"
+            height="491"
+            decoding="async">
+        </a>
         <figcaption><a href="{{ '/blog/2024-02-02-palangchal-shelter/' | relative_url }}">Winter approach, Palangchal</a></figcaption>
       </figure>
     </div>
-    <p class="photo-note"><a href="{{ '/notes/' | relative_url }}">Notes</a></p>
+    <p class="section-more"><a href="{{ '/notes/' | relative_url }}">Browse climb reports in Notes &rarr;</a></p>
   </div>
 </section>
 
-<section class="band band-light" id="notes">
+<section class="band band-sand" id="notes">
   <div class="band-inner">
-    <p class="eyebrow eyebrow-dark">Notes</p>
-    <h2>Notes &amp; Articles</h2>
-    {% assign latest_notes = site.blog | sort: "date" | reverse %}
+    <p class="eyebrow eyebrow-pine">Notes</p>
+    <h2>Recent notes &amp; climb reports</h2>
+    {% assign latest_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
     {% if latest_notes.size > 0 %}
     <ol class="note-list">
       {% for post in latest_notes limit: 4 %}
       {% include note-list-item.html post=post %}
       {% endfor %}
     </ol>
-    <p class="section-more"><a href="{{ '/notes/' | relative_url }}">All notes</a></p>
+    <p class="section-more"><a href="{{ '/notes/' | relative_url }}">All notes &rarr;</a></p>
     {% else %}
     <p class="project-empty">Notes will appear here when they are published.</p>
     {% endif %}
