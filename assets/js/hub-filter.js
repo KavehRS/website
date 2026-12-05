@@ -14,8 +14,9 @@
       input.value = (query || '').trim();
     }
     items.forEach(function (item) {
-      var periodHidden = item.hasAttribute('data-period-hide');
-      if (periodHidden) {
+      var filterHidden =
+        item.hasAttribute('data-period-hide') || item.hasAttribute('data-kind-hide');
+      if (filterHidden) {
         item.hidden = true;
         return;
       }

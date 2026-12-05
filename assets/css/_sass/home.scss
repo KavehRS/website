@@ -445,8 +445,8 @@ html[data-theme="dark"] .theme-icon-moon { display: none; }
 .notes-period-nav {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 0.65rem 0.85rem;
+  align-items: flex-end;
+  gap: 0.75rem 1rem;
   margin: 1.75rem 0 0.5rem;
   padding: 0.95rem 1rem;
   background: var(--bg-alt);
@@ -458,15 +458,21 @@ html[data-theme="dark"] .theme-icon-moon { display: none; }
   display: none;
 }
 
+.notes-period-field {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 10rem;
+}
+
 .notes-period-nav label {
   color: var(--ink);
   font-weight: 600;
 }
 
 .notes-period-nav select {
-  flex: 1 1 12rem;
-  min-width: 10rem;
-  max-width: 100%;
+  width: 100%;
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--line-strong);

@@ -6,7 +6,7 @@ permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
 body_class: notes-hub
-last_modified_at: 2026-12-05 06:20:00 +0330
+last_modified_at: 2026-12-05 06:25:00 +0330
 ---
 
 <h1>یادداشت‌ها</h1>
@@ -19,8 +19,18 @@ last_modified_at: 2026-12-05 06:20:00 +0330
   {% include note-list-item.html post=post %}
   {% endfor %}
 </ol>
-<nav class="notes-period-nav" aria-label="صفحه‌بندی سال و فصل">
-  <label for="notes-period">صفحه</label>
-  <select id="notes-period" name="period"></select>
+<nav class="notes-period-nav" aria-label="صفحه‌بندی سال، فصل و نوع یادداشت">
+  <div class="notes-period-field">
+    <label for="notes-period">صفحه</label>
+    <select id="notes-period" name="period"></select>
+  </div>
+  <div class="notes-period-field">
+    <label for="notes-kind">نوع</label>
+    <select id="notes-kind" name="kind">
+      <option value="">همه</option>
+      <option value="personal">Personal note</option>
+      <option value="mountaineering">Mountaineering</option>
+    </select>
+  </div>
 </nav>
-<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}?v=seasons-1405" defer></script>
+<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}?v=kind-filter-1405" defer></script>

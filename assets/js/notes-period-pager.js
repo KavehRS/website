@@ -3,10 +3,12 @@
 
   var list = document.querySelector('[data-hub-list][data-notes-periods]');
   var select = document.getElementById('notes-period');
+  var kindSelect = document.getElementById('notes-kind');
   var heading = document.getElementById('notes-period-heading');
   if (!list || !select) return;
 
   var SEASON_NAMES = ['بهار', 'تابستان', 'پاییز', 'زمستان'];
+  var KIND_ALL = '';
 
   var DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
 
@@ -86,16 +88,16 @@
   }
 
   // Old monthly links (?period=1405-09) map to the matching season page.
-  function normalizeRequestedPeriod(requested, periodMap) {
+  function normalizeRequestedPeriod(requested, availableMap) {
     if (!requested) return null;
-    if (periodMap[requested]) return requested;
+    if (availableMap[requested]) return requested;
     var monthMatch = requested.match(/^(\d{4})-(\d{2})$/);
     if (!monthMatch) return null;
     var year = Number(monthMatch[1]);
     var month = Number(monthMatch[2]);
     if (month < 1 || month > 12) return null;
     var mapped = year + '-s' + seasonIndex(month);
-    return periodMap[mapped] ? mapped : null;
+    return availableMap[mapped] ? mapped : null;
   }
 
   function parseItemDate(item) {
@@ -119,10 +121,14 @@
     return new Date(map.year, map.month - 1, map.day);
   }
 
+  function normalizeKind(value) {
+    if (value === 'personal' || value === 'mountaineering') return value;
+    return KIND_ALL;
+  }
+
   var currentYear = toJalali(tehranNow()).year;
   var items = Array.prototype.slice.call(list.querySelectorAll(':scope > li'));
-  var periodMap = {};
-  var periodOrder = [];
+  var allPeriodKeys = {};
 
   items.forEach(function (item) {
     var date = parseItemDate(item);
@@ -133,89 +139,160 @@
     var j = toJalali(date);
     var key = periodKey(j.year, j.month, currentYear);
     item.setAttribute('data-period-key', key);
-    if (!periodMap[key]) {
-      periodMap[key] = true;
-      periodOrder.push(key);
+    allPeriodKeys[key] = true;
+    if (!item.getAttribute('data-note-kind')) {
+      item.setAttribute('data-note-kind', 'personal');
     }
   });
 
-  // Newest first: year pages (YYYY) and season pages (YYYY-sN) sort lexicographically.
-  periodOrder.sort(function (a, b) {
-    if (a === b) return 0;
-    return a < b ? 1 : -1;
-  });
-
-  var nav = select.closest('.notes-period-nav');
-
-  if (!periodOrder.length) {
-    if (nav) nav.hidden = true;
-    if (heading) heading.hidden = true;
-    return;
+  function periodsForKind(kind) {
+    var map = {};
+    var order = [];
+    items.forEach(function (item) {
+      var key = item.getAttribute('data-period-key');
+      if (!key) return;
+      var itemKind = item.getAttribute('data-note-kind') || 'personal';
+      if (kind && itemKind !== kind) return;
+      if (!map[key]) {
+        map[key] = true;
+        order.push(key);
+      }
+    });
+    order.sort(function (a, b) {
+      if (a === b) return 0;
+      return a < b ? 1 : -1;
+    });
+    return { map: map, order: order };
   }
 
-  select.innerHTML = '';
-  periodOrder.forEach(function (key) {
-    var option = document.createElement('option');
-    option.value = key;
-    option.textContent = periodLabel(key);
-    select.appendChild(option);
-  });
-  if (nav) nav.setAttribute('data-ready', '');
-  if (heading) heading.removeAttribute('hidden');
+  var nav = select.closest('.notes-period-nav');
+  var state = {
+    kind: KIND_ALL,
+    period: null,
+    periodMap: {},
+    periodOrder: []
+  };
 
-  function readRequestedPeriod() {
-    var params = new URLSearchParams(window.location.search);
-    var raw = params.get('period');
-    var normalized = normalizeRequestedPeriod(raw, periodMap);
-    if (normalized) {
-      // Rewrite legacy monthly ?period=YYYY-MM links to the season key.
-      if (raw && raw !== normalized) {
-        var rewriteUrl = new URL(window.location.href);
-        if (normalized === periodOrder[0]) rewriteUrl.searchParams.delete('period');
-        else rewriteUrl.searchParams.set('period', normalized);
-        history.replaceState(null, '', rewriteUrl);
-      }
-      return normalized;
+  function syncUrl() {
+    var url = new URL(window.location.href);
+    if (!state.period || state.period === state.periodOrder[0]) {
+      url.searchParams.delete('period');
+    } else {
+      url.searchParams.set('period', state.period);
     }
-    return periodOrder[0];
+    if (!state.kind) url.searchParams.delete('kind');
+    else url.searchParams.set('kind', state.kind);
+    history.replaceState(null, '', url);
   }
 
   function setHeading(key) {
     if (!heading) return;
-    heading.textContent = periodLabel(key);
+    heading.textContent = key ? periodLabel(key) : '';
   }
 
-  function applyPeriod(key, updateUrl) {
-    if (!periodMap[key]) key = periodOrder[0];
-    select.value = key;
-    setHeading(key);
+  function fillPeriodSelect() {
+    select.innerHTML = '';
+    state.periodOrder.forEach(function (key) {
+      var option = document.createElement('option');
+      option.value = key;
+      option.textContent = periodLabel(key);
+      select.appendChild(option);
+    });
+  }
+
+  function applyVisibility() {
     items.forEach(function (item) {
       var itemKey = item.getAttribute('data-period-key');
-      if (itemKey === key) item.removeAttribute('data-period-hide');
+      var itemKind = item.getAttribute('data-note-kind') || 'personal';
+      var periodOk = itemKey === state.period;
+      var kindOk = !state.kind || itemKind === state.kind;
+      if (periodOk) item.removeAttribute('data-period-hide');
       else item.setAttribute('data-period-hide', '');
+      if (kindOk) item.removeAttribute('data-kind-hide');
+      else item.setAttribute('data-kind-hide', '');
     });
     if (typeof window.__hubFilterApply === 'function') {
       window.__hubFilterApply();
     } else {
       items.forEach(function (item) {
-        item.hidden = item.hasAttribute('data-period-hide');
+        item.hidden =
+          item.hasAttribute('data-period-hide') || item.hasAttribute('data-kind-hide');
       });
-    }
-    if (updateUrl) {
-      var url = new URL(window.location.href);
-      if (key === periodOrder[0]) url.searchParams.delete('period');
-      else url.searchParams.set('period', key);
-      history.replaceState(null, '', url);
     }
   }
 
+  function applyFilters(opts) {
+    opts = opts || {};
+    var periods = periodsForKind(state.kind);
+    state.periodMap = periods.map;
+    state.periodOrder = periods.order;
+
+    if (!state.periodOrder.length) {
+      if (nav) nav.hidden = true;
+      if (heading) heading.hidden = true;
+      items.forEach(function (item) {
+        item.setAttribute('data-period-hide', '');
+        item.setAttribute('data-kind-hide', '');
+      });
+      if (typeof window.__hubFilterApply === 'function') window.__hubFilterApply();
+      return;
+    }
+
+    if (nav) {
+      nav.hidden = false;
+      nav.setAttribute('data-ready', '');
+    }
+    if (heading) heading.removeAttribute('hidden');
+
+    if (!state.periodMap[state.period]) {
+      state.period = state.periodOrder[0];
+    }
+
+    fillPeriodSelect();
+    select.value = state.period;
+    if (kindSelect) kindSelect.value = state.kind;
+    setHeading(state.period);
+    applyVisibility();
+    if (opts.updateUrl) syncUrl();
+  }
+
+  function readInitialState() {
+    var params = new URLSearchParams(window.location.search);
+    state.kind = normalizeKind(params.get('kind'));
+    var periods = periodsForKind(state.kind);
+    state.periodMap = periods.map;
+    state.periodOrder = periods.order;
+    var rawPeriod = params.get('period');
+    var normalized = normalizeRequestedPeriod(rawPeriod, state.periodMap);
+    state.period = normalized || state.periodOrder[0] || null;
+    if (rawPeriod && normalized && rawPeriod !== normalized) {
+      syncUrl();
+    }
+  }
+
+  if (!Object.keys(allPeriodKeys).length) {
+    if (nav) nav.hidden = true;
+    if (heading) heading.hidden = true;
+    return;
+  }
+
+  readInitialState();
+  applyFilters({ updateUrl: false });
+
   select.addEventListener('change', function () {
-    applyPeriod(select.value, true);
+    state.period = select.value;
+    applyFilters({ updateUrl: true });
   });
 
-  window.__notesPeriodApply = function () {
-    applyPeriod(select.value || readRequestedPeriod(), false);
-  };
+  if (kindSelect) {
+    kindSelect.addEventListener('change', function () {
+      state.kind = normalizeKind(kindSelect.value);
+      // Keep current period when possible; otherwise jump to newest for this kind.
+      applyFilters({ updateUrl: true });
+    });
+  }
 
-  applyPeriod(readRequestedPeriod(), false);
+  window.__notesPeriodApply = function () {
+    applyFilters({ updateUrl: false });
+  };
 })();
