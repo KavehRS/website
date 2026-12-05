@@ -6,7 +6,7 @@ permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
 body_class: notes-hub
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-05 06:20:00 +0330
 ---
 
 <h1>یادداشت‌ها</h1>
@@ -23,4 +23,4 @@ last_modified_at: 2026-12-05
   <label for="notes-period">صفحه</label>
   <select id="notes-period" name="period"></select>
 </nav>
-<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}?v=seasons-1405" defer></script>
