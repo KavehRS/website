@@ -15,9 +15,13 @@
 name: Logbook Weather Cloud Agent
 
 on:
-  schedule:
-    # 04:00 / 10:00 / 16:00 / 22:00 Asia/Tehran = 00:30 / 06:30 / 12:30 / 18:30 UTC
-    - cron: "30 0,6,12,18 * * *"
+  # schedule disabled 2026-12-06 — GitHub Actions account billing lock
+  # (same runner failure as search-pings / daily-seo). Already
+  # disabled_inactivity in Actions UI; keep cron commented so a
+  # re-enable cannot start unpaid jobs. Restore after billing unlock:
+  # schedule:
+  #   # 04:00 / 10:00 / 16:00 / 22:00 Asia/Tehran = 00:30 / 06:30 / 12:30 / 18:30 UTC
+  #   - cron: "30 0,6,12,18 * * *"
   workflow_dispatch:
 
 jobs:

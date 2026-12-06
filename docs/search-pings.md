@@ -18,15 +18,29 @@ Scheduled discovery pings for https://www.kavehrs.com. Implemented by:
 
 **Bottom line for Google:** only the Atom feed WebSub publish runs. Individual article URLs are **not** POSTed to Google (no supported API). Discovery for Google still relies on crawl, sitemap, and feed subscription signals.
 
-## Schedule (UTC)
+## Schedule status (2026-12-06)
+
+**GitHub Actions schedules on `KavehRS/website` are disabled** because the owning account is **billing-locked** (jobs fail instantly with *“The job was not started because your account is locked due to a billing issue”* — no runner, no paid minutes used, but noise and red Xes). Owner chose not to set up paid Actions billing.
+
+- Cron triggers are commented out in `.github/workflows/search-pings.yml` (file + `workflow_dispatch` kept for restore).
+- **Live pings temporarily run from `Alpinschool/skimo.info` Actions** (temporary fallback; see that repo’s search-pings workflow / PR #26).
+- API disable (`PUT .../actions/workflows/<id>/disable`) was not available to the agent token (403); the schedule comment-out is the repo-side equivalent.
+
+### How to re-enable on this repo
+
+1. Clear the GitHub billing lock (https://github.com/settings/billing — payment method / Actions spending limit).
+2. Uncomment the `schedule:` block in `.github/workflows/search-pings.yml`.
+3. Optionally also `gh api -X PUT repos/KavehRS/website/actions/workflows/442354507/enable` if the workflow was disabled in the UI.
+4. Confirm a green `workflow_dispatch` run with `dry_run=false`, then retire the skimo.info fallback.
+
+### Intended schedule (UTC) — restore after unlock
 
 | Cron | Mode | Action |
 |---|---|---|
 | `0 * * * *` | `feed` | Validate live `/feed.xml` → WebSub publish → IndexNow(`[feed.xml, sitemap.xml]`) |
 | `30 * * * *` | `article` | IndexNow **one** published article URL |
 
-`workflow_dispatch` allows `dry_run` (default `true`) and `mode` (`auto` / `feed` / `article`).
-
+`workflow_dispatch` allows `dry_run` (default `true`) and `mode` (`auto` / `feed` / `article`) and remains available even while cron is commented out.
 ## Article rotation (stateless)
 
 Published notes = every `_blog/*.{md,markdown}` with `layout != redirect`, not `published: false`, not `noindex: true`, sorted by `date` ascending (oldest first). Persian notes and climb reports in `_blog/` are included.

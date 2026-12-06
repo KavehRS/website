@@ -44,9 +44,9 @@ When touching `_blog/` during SEO work:
 
 ## 45-minute SEO + AI-source watch
 
-Cadence: every 45 minutes until the owner pauses it. Watch **official** SEO docs and AI-citation materials (`_seo/guidance-sources.yml`), then apply **technical** site signals only (`robots.txt`, `/llms.txt`, WebMCP, IndexNow, `rel=describedby`, crawl headers).
+Cadence: every 45 minutes when enabled. **GitHub Actions cron for this watch is commented out as of 2026-12-06** (account billing lock). Prefer Cursor Automations / coordinator runs until billing unlock + cron restore. Watch **official** SEO docs and AI-citation materials (`_seo/guidance-sources.yml`), then apply **technical** site signals only (`robots.txt`, `/llms.txt`, WebMCP, IndexNow, `rel=describedby`, crawl headers).
 
-Hourly search pings are separate: `.github/workflows/search-pings.yml` + `docs/search-pings.md` (Atom `/feed.xml` via WebSub; IndexNow for Bing/participants). Google’s sitemap/RSS ping endpoint is retired — do not invent a Google URL-ping call.
+Hourly search pings are separate: `.github/workflows/search-pings.yml` + `docs/search-pings.md` (Atom `/feed.xml` via WebSub; IndexNow for Bing/participants). **As of 2026-12-06 the kavehrs.com Actions schedule is commented out** (account billing lock; owner declined paid Actions); live pings temporarily run from `Alpinschool/skimo.info` Actions — see `docs/search-pings.md`. Google’s sitemap/RSS ping endpoint is retired — do not invent a Google URL-ping call.
 
 This is not a Google rank refresh.
 

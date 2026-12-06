@@ -52,15 +52,16 @@ If a forecast change is **noticeable**, add/update `## چالش‌های برن�
 
 ## Automation billing (owner)
 
-Scheduled agents (weather 4×/day, SEO daily, SEO+AI-source every 45 minutes) are **configured but paused** until the site owner recharges their Cursor account and enables:
+**GitHub Actions account billing lock (2026-12-06):** scheduled triggers were **commented out** in `.github/workflows/search-pings.yml`, `daily-seo-agent.yml`, `logbook-weather-agent.yml`, and `seo-ai-source-watch.yml` so locked runners stop spawning red scheduled failures. Owner does not want paid Actions setup. `workflow_dispatch` remains. Live search pings temporarily come from `Alpinschool/skimo.info` Actions; daily publishing comes from the coordinator timer. See `docs/search-pings.md` for re-enable steps.
+
+Separately, Cursor-side agents (weather / SEO / AI-source) stay **configured but paused** until the site owner recharges their Cursor account and enables:
 
 - Cursor Automation(s) from `.cursor/automations/`, **and/or**
-- GitHub secret `CURSOR_API_KEY` for `.github/workflows/logbook-weather-agent.yml` and `.github/workflows/seo-ai-source-watch.yml`
+- GitHub secret `CURSOR_API_KEY` for `.github/workflows/logbook-weather-agent.yml` and `.github/workflows/seo-ai-source-watch.yml` (after GitHub billing unlock + uncommenting `schedule:`)
 
 Until then: all rules still apply when the user or a manual agent run triggers work.
 
-**After recharge: enable schedulers — mandatory always-on; do not wait for user prompts for weather refresh.**
-
+**After GitHub billing unlock + Cursor recharge: restore cron blocks and enable schedulers — mandatory always-on; do not wait for user prompts for weather refresh.**
 
 ## Climb reports (this site)
 
@@ -109,12 +110,12 @@ When asked to convert Instagram posts into blog notes (`پست‌های اینس
 8. For a Cursor Automation, paste `.cursor/automations/instagram-to-blog-prompt.md` at https://cursor.com/automations/new
 9. Open a PR on `cursor/<descriptive-name>-33ce`, verify `bundle exec jekyll build`.
 
-Related scheduled agents (mandatory after billing recharge; paused until then):
+Related scheduled agents (mandatory after GitHub + Cursor billing recharge; **GitHub cron commented out 2026-12-06** — see Automation billing above):
 
-- Weather refresh for **active climb reports** published as `_blog/` notes (redirect stubs remain in `_logbook/`)
-- Daily SEO: `.cursor/automations/daily-seo-prompt.md` + `.github/workflows/daily-seo-agent.yml`
-- SEO + AI-source watch (every 45 minutes; technical crawl signals only, never rewrite published posts): `.cursor/automations/seo-ai-source-watch-prompt.md` + `.github/workflows/seo-ai-source-watch.yml`
-- Search-engine pings (hourly WebSub feed + IndexNow; :30 article rotation): `.github/workflows/search-pings.yml` — see `docs/search-pings.md`. Google has no general URL-ping API (feed WebSub only); Bing/others use IndexNow with the public key at `/c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt`.
+- Weather refresh for **active climb reports** published as `_blog/` notes (redirect stubs remain in `_logbook/`) — workflow `workflow_dispatch` only until cron restored
+- Daily SEO: `.cursor/automations/daily-seo-prompt.md` + `.github/workflows/daily-seo-agent.yml` (schedule off; coordinator timer covers daily publishing for now)
+- SEO + AI-source watch (every 45 minutes; technical crawl signals only, never rewrite published posts): `.cursor/automations/seo-ai-source-watch-prompt.md` + `.github/workflows/seo-ai-source-watch.yml` (schedule off)
+- Search-engine pings (hourly WebSub feed + IndexNow; :30 article rotation): `.github/workflows/search-pings.yml` — schedule off; **live pings temporarily from skimo.info Actions**. See `docs/search-pings.md`. Google has no general URL-ping API (feed WebSub only); Bing/others use IndexNow with the public key at `/c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt`.
 
 
 ## Daily SEO agent

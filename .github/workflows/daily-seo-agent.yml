@@ -9,8 +9,11 @@
 name: Daily SEO Cloud Agent
 
 on:
-  schedule:
-    - cron: "0 3 * * *"
+  # schedule disabled 2026-12-06 — GitHub Actions account billing lock
+  # (jobs never start a runner). Daily publishing is driven by the
+  # coordinator timer instead. Restore cron after billing unlock:
+  # schedule:
+  #   - cron: "0 3 * * *"
   workflow_dispatch:
 
 jobs:
