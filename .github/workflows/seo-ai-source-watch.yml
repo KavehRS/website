@@ -11,11 +11,15 @@
 name: SEO + AI-source watch
 
 on:
-  schedule:
-    # True 45-minute cadence (UTC)
-    - cron: "0,45 0,3,6,9,12,15,18,21 * * *"
-    - cron: "30 1,4,7,10,13,16,19,22 * * *"
-    - cron: "15 2,5,8,11,14,17,20,23 * * *"
+  # schedule disabled 2026-12-06 — GitHub Actions account billing lock
+  # (same runner failure as search-pings / daily-seo). Already
+  # disabled_inactivity in Actions UI; keep cron commented so a
+  # re-enable cannot start unpaid jobs. Restore after billing unlock:
+  # schedule:
+  #   # True 45-minute cadence (UTC)
+  #   - cron: "0,45 0,3,6,9,12,15,18,21 * * *"
+  #   - cron: "30 1,4,7,10,13,16,19,22 * * *"
+  #   - cron: "15 2,5,8,11,14,17,20,23 * * *"
   workflow_dispatch:
 
 jobs:

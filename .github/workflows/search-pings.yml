@@ -15,9 +15,12 @@
 name: Search engine pings
 
 on:
-  schedule:
-    - cron: "0 * * * *"
-    - cron: "30 * * * *"
+  # schedule disabled 2026-12-06 — GitHub Actions account billing lock
+  # (jobs never start a runner). Live pings temporarily run from
+  # Alpinschool/skimo.info Actions. Restore cron after billing unlock:
+  # schedule:
+  #   - cron: "0 * * * *"
+  #   - cron: "30 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
