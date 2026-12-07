@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "گزارش برنامه صعود به قله جانستون"
+title: "گزارش صعود قله جانستون از آبنیک"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش برنامه صعود به قله جانستون از روستای آبنیک؛ مسیر، زمان‌بندی و تصاویر."
+description: "گزارش صعود قله جانستون (حدود ۳۹۵۰ م) از روستای آبنیک با باشگاه همنورد؛ مسیر، زمان‌بندی و تصاویر."
 date: 2024-06-03
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, قله جانستون, آبنیک, البرز مرکزی, کوهنوردی]
 categories: [hiking, technical-mountaineering]
 image: /assets/mount/logbook/2024-06-03-johnston-peak/johnston-1.jpg
 peak:

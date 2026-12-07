@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "گزارش برنامه قله عرقچین"
+title: "گزارش صعود قله عرقچین"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش برنامه صعود به قله عرقچین؛ جزئیات مسیر، زمان‌بندی و تصاویر تیم."
+description: "گزارش صعود قله عرقچین (حدود ۲۷۸۰ م) شمال تهران با باشگاه همنورد؛ مسیر، زمان‌بندی و ترکیب تیم."
 date: 2024-03-30
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, قله عرقچین, تهران, البرز, کوهنوردی]
 categories: [hiking]
 image: /assets/mount/logbook/2024-03-30-araghchin-peak/araghchin-1.jpg
 peak:

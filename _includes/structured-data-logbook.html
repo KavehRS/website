@@ -37,9 +37,20 @@
   "mainEntity": {
     "@type": "Person",
     "name": {{ site.author.name | jsonify }},
-    "alternateName": {{ site.title | jsonify }},
+    "alternateName": ["Kaveh Rezaei Shiraz", "KavehRS", {{ site.title | jsonify }}],
     "url": "{{ site.url }}{{ site.baseurl }}/",
     "jobTitle": {{ site.tagline | jsonify }},
+    "knowsAbout": [
+      "کوهنوردی",
+      "اسکی کوهستان",
+      "کوهنوردی با اسکی",
+      "اسکی تورینگ",
+      "سنگ‌نوردی",
+      "یخ‌نوردی",
+      "بهمن‌شناسی",
+      "ترنسیور بهمن",
+      "گزارش صعود"
+    ],
     "sameAs": [{% for link in site.social.links %}{{ link | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
   }
 }
@@ -77,12 +88,12 @@
 </script>
 {% endif %}
 
-{% if page.peak %}
+{% if page.collection == 'blog' and page.layout != 'redirect' %}
 {% assign peak = page.peak %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   "headline": {{ page.title | jsonify }},
   "description": {{ page.description | default: page.excerpt | strip_html | truncate: 300 | jsonify }},
   "inLanguage": {{ page.lang | default: site.lang | jsonify }},
@@ -95,6 +106,7 @@
   "author": {
     "@type": "Person",
     "name": {{ site.author.name | jsonify }},
+    "alternateName": ["Kaveh Rezaei Shiraz", "KavehRS"],
     "url": "{{ site.author.url }}",
     "sameAs": [{% for link in site.social.links %}{{ link | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
   },
@@ -103,7 +115,7 @@
     "name": {{ site.author.name | jsonify }},
     "url": "{{ site.author.url }}"
   }{% if article_image %},
-  "image": {{ article_image_json }}{% endif %},
+  "image": {{ article_image_json }}{% endif %}{% if peak %},
   "about": {
     "@type": "Mountain",
     "name": {{ peak.name | jsonify }}{% if peak.elevation_m %},
@@ -121,7 +133,12 @@
       "@type": "Place",
       "name": {{ peak.region | jsonify }}
     }{% endif %}
-  }{% if page.tags %},
+  }{% elsif page.translation_of %},
+  "about": [
+    {"@type": "Thing", "name": "اسکی کوهستان"},
+    {"@type": "Thing", "name": "کوهنوردی با اسکی"},
+    {"@type": "Thing", "name": "اسکی تورینگ"}
+  ]{% endif %}{% if page.tags %},
   "keywords": {{ page.tags | join: ', ' | jsonify }}{% endif %}
 }
 </script>
@@ -144,7 +161,11 @@
   },
   "about": [
     {"@type": "Thing", "name": "یادداشت شخصی"},
-    {"@type": "Thing", "name": "گزارش برنامه صعود کوهنوردی"}
+    {"@type": "Thing", "name": "گزارش صعود"},
+    {"@type": "Thing", "name": "اسکی کوهستان"},
+    {"@type": "Thing", "name": "کوهنوردی با اسکی"},
+    {"@type": "Thing", "name": "سنگ‌نوردی"},
+    {"@type": "Thing", "name": "بهمن‌شناسی"}
   ],
   "mainEntity": {
     "@type": "ItemList",

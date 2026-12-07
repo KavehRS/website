@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "صعود خط‌الراس دارآباد از روی تیغه‌ها"
+title: "گزارش صعود خط‌الراس دارآباد از روی تیغه‌ها"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش صعود خط‌الراس دارآباد از مسیر تیغه‌ها؛ مشخصات برنامه و تصاویر مسیر."
+description: "گزارش صعود و پیمایش خط‌الراس دارآباد از مسیر تیغه‌ها؛ قله دارآباد، شرایط تیم و تصمیم‌های سرپرستی."
 date: 2024-07-05
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, خط‌الراس دارآباد, تیغه, تهران, البرز, کوهنوردی فنی]
 categories: [technical-mountaineering]
 image: /assets/mount/logbook/2024-07-05-darabad-ridge/darabad-ridge-1.jpg
 peak:

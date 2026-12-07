@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "صعود به قله هزارلا (باشگاه شقایق ۱۴۰۳)"
+title: "گزارش صعود قله هزارلا با باشگاه شقایق"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش صعود به قله هزارلا با باشگاه شقایق در ۲۸ اردیبهشت ۱۴۰۳؛ مسیر وارنگه‌رود، شرایط برنامه و تصاویر."
+description: "گزارش صعود قله هزارلا از وارنگه‌رود با باشگاه شقایق؛ شرایط مسیر، نقاب برفی و جزئیات برنامه."
 date: 2024-05-17
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, قله هزارلا, وارنگه‌رود, البرز, باشگاه شقایق]
 categories: [hiking]
 image: /assets/mount/logbook/2024-05-17-shaghayegh-club-Hezarla-Peak/7.jpg
 peak:

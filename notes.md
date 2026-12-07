@@ -1,16 +1,16 @@
 ---
 layout: default
-title: یادداشت‌ها
-description: "یادداشت‌های شخصی و گزارش‌های صعود کاوه رضائی‌شیراز در یک فهرست."
+title: یادداشت‌ها | گزارش صعود، سنگ‌نوردی و اسکی کوهستان
+description: "یادداشت‌های شخصی، گزارش صعود قله‌های البرز، سنگ‌نوردی، یخ‌نوردی و ترجمه‌های فارسی اسکی کوهستان و بهمن‌شناسی از کاوه رضائی‌شیراز."
 permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
 body_class: notes-hub
-last_modified_at: 2026-12-05 06:25:00 +0330
+last_modified_at: 2026-12-07
 ---
 
 <h1>یادداشت‌ها</h1>
-<p>یادداشت‌های شخصی و گزارش‌های صعود اینجا در یک فهرست هستند.</p>
+<p>یادداشت‌های شخصی، گزارش‌های صعود، سنگ‌نوردی و یخ‌نوردی، و یادداشت‌های فارسی اسکی کوهستان (کوهنوردی با اسکی) و بهمن‌شناسی اینجا در یک فهرست هستند.</p>
 {% include hub-filter.html toolname="filter_notes" tooldescription="Filter notes and climb reports listed on this page by title or summary text." %}
 <p id="notes-period-heading" class="notes-period-heading" aria-live="polite"></p>
 <ol class="note-list" data-hub-list data-notes-periods>

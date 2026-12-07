@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "گزارش برنامه پیمایش مسیر پناهگاه پلنگچال"
+title: "گزارش پیمایش مسیر پناهگاه پلنگچال"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش پیمایش مسیر پناهگاه پلنگ‌چال؛ مشخصات برنامه، شرایط مسیر و تصاویر صعود."
+description: "گزارش پیمایش زمستانی مسیر پناهگاه پلنگچال از درکه؛ مشخصات برنامه، شرایط برف و تصاویر صعود."
 date: 2024-02-02
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, پلنگچال, درکه, تهران, کوهنوردی زمستانه]
 categories: [winter-ascent, hiking]
 image: /assets/mount/logbook/2024-02-02-palangchal-shelter/palangchal-1.jpg
 peak:

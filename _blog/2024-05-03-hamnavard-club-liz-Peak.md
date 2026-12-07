@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "صعود قله‌های واریش، لیز و لیچه"
+title: "گزارش صعود قله‌های واریش، لیز و لیچه"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش صعود به قله‌های واریش، لیز و لیچه با باشگاه همنورد تهران همراه با تصاویر."
+description: "گزارش صعود قله‌های واریش، لیز و لیچه (تا حدود ۳۸۸۰ م) با باشگاه همنورد تهران؛ مسیر و جزئیات برنامه."
 date: 2024-05-06
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, قله لیچه, واریش, البرز, کوهنوردی]
 categories: [hiking]
 image: /assets/mount/logbook/2024-05-03-hamnavard-club-liz-Peak/5.jpg
 peak:

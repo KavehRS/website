@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "واژه‌نامهٔ فنی اسکی کوهستان (SkiMo): ۴۰ اصطلاح تخصصی"
+title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
 lang: fa-IR
 dir_attr: rtl
-description: "ترجمهٔ فارسی واژه‌نامهٔ فنی سه‌زبانهٔ اسکی کوهستان (skimo.info): ۴۰ اصطلاح برف‌شناسی، ایمنی بهمن، امداد و نجات، تجهیزات و مقیاس‌های دشواری با معادل‌های (EN/DE/FR)."
+description: "واژه‌نامهٔ فارسی اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح بهمن‌شناسی، ترنسیور بهمن، امداد و نجات، تجهیزات و مقیاس دشواری با معادل‌های EN/DE/FR."
 date: 2026-12-04
-tags: [Mountaineering, اسکی کوهستان, SkiMo, واژه‌نامه, ایمنی بهمن, کوهنوردی, آموزش]
+tags: [Mountaineering, اسکی کوهستان, اسکی تورینگ, کوهنوردی با اسکی, واژه‌نامه, ترنسیور بهمن, بهمن‌شناسی, آموزش]
 translation_of:
   url: "https://skimo.info/en/glossary/"
   lang: "en"
@@ -23,10 +23,19 @@ alternates:
     href: "https://skimo.info/fr/glossary/"
   - lang: "x-default"
     href: "https://skimo.info/en/glossary/"
+related:
+  - title: "اسکی کوهستان چیست؟ کوهنوردی با اسکی و تفاوت با اسکی تورینگ"
+    url: /blog/2026-12-04-what-is-ski-mountaineering/
+  - title: "پنج مشکل بهمن برای کوهنورد با اسکی؛ از بهمن‌شناسی تا انتخاب زمین"
+    url: /blog/2026-12-06-five-eaws-avalanche-problems-explained/
+  - title: "ترنسیور بهمن: مراحل جست‌وجو برای کوهنورد با اسکی"
+    url: /blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/
 # image: /assets/blog/2026-12-04-skimo-technical-glossary/cover.jpg
 ---
 
-این یادداشت برگردان کامل فارسیِ **واژه‌نامهٔ فنی سه‌زبانهٔ اسکی کوهستان** است. نسخه‌های [انگلیسی](https://skimo.info/en/glossary/)، [آلمانی](https://skimo.info/de/glossary/) و [فرانسوی](https://skimo.info/fr/glossary/) آن جداگانه در [<span dir="ltr" lang="en">skimo.info</span>](https://skimo.info/en/glossary/) منتشر می‌شوند و به‌روز می‌مانند. اینجا هر **۴۰ اصطلاح تخصصی** این رشته را می‌بینید — از برف‌شناسی و خطر بهمن تا امداد و نجات، ایمنی یخچال، تجهیزات، تکنیک صعود، مقیاس‌های دشواری و پیمایش‌های چندروزه — با معادل دقیق انگلیسی (<span dir="ltr" lang="en">EN</span>)، آلمانی (<span dir="ltr" lang="de">DE</span>) و فرانسوی (<span dir="ltr" lang="fr">FR</span>). در بخش‌های بهمن، کوتاه‌نوشت <span dir="ltr" lang="en">EAWS</span> یعنی «سرویس‌های اروپایی هشدار بهمن»؛ همان نهادی که پنج الگوی استاندارد خطر بهمن («مشکل بهمن») را تعریف کرده است.
+**پاسخ کوتاه:** این یادداشت واژه‌نامهٔ فارسی **اسکی کوهستان** و **اسکی تورینگ** است — چهل اصطلاح برای برف‌شناسی و بهمن‌شناسی، ترنسیور بهمن و امداد، تجهیزات، تکنیک صعود و مقیاس دشواری، با معادل انگلیسی، آلمانی و فرانسوی.
+
+برگردان کامل فارسیِ واژه‌نامهٔ فنی سه‌زبانه است. نسخه‌های [انگلیسی](https://skimo.info/en/glossary/)، [آلمانی](https://skimo.info/de/glossary/) و [فرانسوی](https://skimo.info/fr/glossary/) جداگانه در [<span dir="ltr" lang="en">skimo.info</span>](https://skimo.info/en/glossary/) به‌روز می‌مانند. برای تعریف رشته به [اسکی کوهستان چیست؟](/blog/2026-12-04-what-is-ski-mountaineering/) بروید؛ برای پنج مشکل استاندارد بهمن به [یادداشت مشکلات بهمن](/blog/2026-12-06-five-eaws-avalanche-problems-explained/) و برای مراحل جست‌وجو به [ترنسیور بهمن](/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/). در بخش‌های بهمن، کوتاه‌نوشت <span dir="ltr" lang="en">EAWS</span> یعنی «سرویس‌های اروپایی هشدار بهمن».
 
 <div style="margin: 1rem 0; padding: 0.75rem 1rem; border-right: 3px solid #b45309; font-size: 0.94rem;">
   <strong>هشدار ایمنی کوهستان (<span dir="ltr" lang="en">Mountain Safety Notice</span>):</strong> اسکی کوهستان از اساس با خطر محیط کوهستان مرتفع، بهمن، یخچال و آب‌وهوا گره خورده است. هیچ مطلب آنلاینی جای آموزش آلپیِ دارای گواهی معتبر، تمرین عملی امداد و نجات همراهان، یا بولتن رسمی محلی بهمن را نمی‌گیرد.

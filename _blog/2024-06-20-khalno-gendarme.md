@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "صعود قله خلنو از تیغه‌های ژاندارم"
+title: "گزارش صعود قله خلنو از تیغه‌های ژاندارم"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش صعود قله خلنو از مسیر تیغه‌های ژاندارم؛ جزئیات برنامه و تصاویر صعود."
+description: "گزارش صعود قله خلنو (خلهنو، ۴۳۷۵ م) از مسیر تیغه‌های ژاندارم و روستای لالان؛ جزئیات برنامه و مسیر فنی."
 date: 2024-06-20
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, قله خلنو, خلهنو, ژاندارم, لالان, البرز]
 categories: [high-altitude, technical-mountaineering]
 image: /assets/mount/logbook/2024-06-20-khalno-gendarme/6.jpg
 peak:
