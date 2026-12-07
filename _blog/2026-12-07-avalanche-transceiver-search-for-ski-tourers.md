@@ -3,7 +3,7 @@ layout: post
 title: "ترنسیور بهمن: مراحل جست‌وجو برای کوهنورد با اسکی"
 lang: fa-IR
 dir_attr: rtl
-description: "ترنسیور بهمن چیست و جست‌وجو چگونه پیش می‌رود؟ چهار مرحلهٔ سیگنال تا نقطه‌یابی با میل سونداژ بهمن برای کوهنورد با اسکی؛ تمرین امداد و نجات همراهان."
+description: "ترنسیور بهمن چیست و جست‌وجو چطور پیش می‌رود؟ چهار مرحله از سیگنال تا نقطه‌یابی با میل سونداژ، برای کوهنورد با اسکی؛ با تأکید بر تمرین زمان‌دار."
 date: 2026-12-07
 tags: [Mountaineering, ترنسیور بهمن, کوهنورد با اسکی, اسکی کوهستان, میل سونداژ بهمن, امداد و نجات همراهان, بهمن‌شناسی, آموزش]
 translation_of:
@@ -32,7 +32,7 @@ related:
     url: /blog/2026-12-06-five-eaws-avalanche-problems-explained/
 image:
   path: /assets/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/avalanche-rescue-training.jpg
-  alt: "کوهنوردان با اسکی در حال تمرین جست‌وجو با ترنسیور بهمن و امداد و نجات همراهان روی شیب برفی کوهستان مرتفع."
+  alt: "چند کوهنورد با اسکی روی شیب برفی در حال تمرین جست‌وجو با ترنسیور بهمن."
   width: 1920
   height: 1280
   caption: 'تمرین جست‌وجو با ترنسیور بهمن و امداد و نجات همراهان در آلپ. عکس از <span dir="ltr" lang="de">Hp.Baumeler</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Ausbildung_zur_Suche_nach_Lawinenversch%C3%BCtteten.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
@@ -52,7 +52,11 @@ image:
 
 این متن یادداشت‌های کوتاه نجات در [مقدمه‌ای بر ایمنی بهمن](https://skimo.info/en/blog/introduction-to-avalanche-safety/) و معیار‌های انتخاب در راهنمای [سه‌گانهٔ ترنسیور بهمن، بیل و میل سونداژ](https://skimo.info/en/equipment/avalanche-rescue-trio/) را با جزئیات بیشتری شرح می‌دهد. جایگزین دورهٔ دارای گواهی ایمنی بهمن، تمرین زمان‌دار میدانی، یا [بولتن بهمن](https://skimo.info/en/glossary/avalanche-bulletin/) منطقه‌ای امروز نیست. تا بازبینی متخصص مستقل، برچسب انتظار بازبینی روی متن می‌ماند.
 
-## در دقیقهٔ اول چه کار کنید
+## ترنسیور بهمن چیست؟
+
+دستگاهی فرستنده‌گیرنده روی فرکانس ۴۵۷ کیلوهرتز: در حالت ارسال سیگنال شما را پخش می‌کند و در حالت جست‌وجو جهت و فاصلهٔ تقریبی هم‌تیمی مدفون را نشان می‌دهد. به‌تنهایی کسی را بیرون نمی‌کشد؛ فقط کنار بیل و میل سونداژ، و با تمرین زمان‌دار با همان هم‌تیمی‌ها، به درد امداد می‌خورد. پیش‌زمینهٔ خواندن خطر را در [پنج مشکل بهمن](/blog/2026-12-06-five-eaws-avalanche-problems-explained/) و اصطلاحات را در [واژه‌نامه](/blog/2026-12-04-skimo-technical-glossary/) ببینید.
+
+## در دقیقهٔ اول چه کار کنید؟
 
 وقتی بهمن می‌ایستد، هم‌تیمی‌هایی که مدفون نشده‌اند اولین امدادگرند. آموزش <span dir="ltr" lang="de">SLF</span>، <span dir="ltr" lang="en">Avalanche Canada</span> و برنامه‌های باشگاه‌های کوهنوردی و اسکی کوهستان روی همین گام‌های آغازین توافق دارند:
 
