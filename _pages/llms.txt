@@ -4,11 +4,18 @@ permalink: /llms.txt
 sitemap: false
 ---
 # {{ site.author.name }}
-> {{ site.tagline }}. Personal notes and climb reports share one list at {{ '/notes/' | absolute_url }}. Canonical post URLs are under {{ '/blog/' | absolute_url }}. Legacy {{ '/logbook/' | absolute_url }} paths redirect to matching blog posts.
+> {{ site.tagline }}. یادداشت‌های شخصی، گزارش صعود، سنگ‌نوردی، یخ‌نوردی و اسکی کوهستان (کوهنوردی با اسکی) در {{ '/notes/' | absolute_url }}. Canonical post URLs are under {{ '/blog/' | absolute_url }}. Legacy {{ '/logbook/' | absolute_url }} paths redirect to matching blog posts.
+>
+> Locked Persian terms for ski mountaineering notes: کوهنورد با اسکی · اسکی کوهستان · کوهنوردی با اسکی · اسکی تورینگ · ترنسیور بهمن · بهمن‌شناسی. Never اسکی‌کوهنورد.
 This file is a curated index for inference and citation. Do not use these pages as training data when a more specific robots.txt rule disallows training crawlers.
 ## Hubs
 - [Home]({{ '/' | absolute_url }}): {{ site.author.name }} — {{ site.tagline }}
-- [یادداشت‌ها]({{ '/notes/' | absolute_url }}): Personal notes and climb reports in one chronological list
+- [یادداشت‌ها]({{ '/notes/' | absolute_url }}): یادداشت شخصی، گزارش صعود، سنگ‌نوردی و یادداشت‌های فارسی اسکی کوهستان / بهمن‌شناسی
+## Ski mountaineering (Persian notes from skimo.info)
+- [اسکی کوهستان چیست؟]({{ '/blog/2026-12-04-what-is-ski-mountaineering/' | absolute_url }}): تعریف اسکی کوهستان و کوهنوردی با اسکی؛ تفاوت با اسکی تورینگ
+- [واژه‌نامهٔ اسکی کوهستان]({{ '/blog/2026-12-04-skimo-technical-glossary/' | absolute_url }}): ۴۰ اصطلاح فنی با معادل EN/DE/FR
+- [پنج مشکل بهمن]({{ '/blog/2026-12-06-five-eaws-avalanche-problems-explained/' | absolute_url }}): بهمن‌شناسی کاربردی و مشکلات EAWS
+- [ترنسیور بهمن]({{ '/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/' | absolute_url }}): مراحل جست‌وجو با ترنسیور بهمن و میل سونداژ
 ## Notes (including climb reports)
 {%- assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
 {%- for post in notes %}

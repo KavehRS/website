@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "قله خوراسان کوه"
+title: "گزارش صعود قله خوراسان‌کوه فشند"
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش صعود به قله خوراسان‌کوه فشم با باشگاه شقایق؛ مسیر فشند، شرایط برنامه و تصاویر."
+description: "گزارش صعود قله خوراسان‌کوه (خورسان‌کوه) نزدیک فشند با باشگاه شقایق؛ مسیر، شرایط برنامه و تصاویر."
 date: 2024-01-08
-tags: [Mountaineering]
+tags: [Mountaineering, گزارش صعود, خوراسان کوه, فشند, البرز, کوهنوردی]
 categories: [winter-ascent, hiking]
 image: /assets/mount/logbook/2024-01-08-khorasan-kouh-fashand-shaghaueghClimbingclub/1.jpg
 peak:

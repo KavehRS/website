@@ -1,16 +1,16 @@
 ---
 layout: home
 permalink: /
-title: Kaveh Rezaei Shiraz
+title: کاوه رضائی‌شیراز | مهندس نرم‌افزار و کوهنورد
 description: >-
-  Kaveh Rezaei Shiraz — software engineer in Tehran, mountaineer, rock climber,
-  and dry-tooling enthusiast sharing notes and climb reports.
+  کاوه رضائی‌شیراز — مهندس نرم‌افزار در تهران، کوهنورد، سنگ‌نورد و علاقه‌مند به
+  یخ‌نوردی و اسکی کوهستان؛ یادداشت‌های شخصی و گزارش‌های صعود.
 image:
   path: /assets/mount/logbook/2023-06-04-kholeno-peak/87117171Master.jpg
-  alt: Sunlit snow-covered ridges of Kholeno Peak in the Central Alborz mountains under a clear blue sky.
+  alt: یال‌های برف‌پوش قلهٔ خلهنو در البرز مرکزی زیر آسمان صاف.
 published: true
 lang: en
 locale: en_US
 dir_attr: ltr
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
