@@ -24,12 +24,12 @@ alternates:
   - lang: "x-default"
     href: "https://skimo.info/en/blog/avalanche-transceiver-search-for-ski-tourers/"
 related:
-  - title: "اسکی کوهستان چیست؟ کوهنوردی با اسکی و تفاوت با اسکی تورینگ"
-    url: /blog/2026-12-04-what-is-ski-mountaineering/
-  - title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
-    url: /blog/2026-12-04-skimo-technical-glossary/
+  - title: "خواندن بولتن بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
+    url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/
   - title: "پنج مشکل بهمن برای کوهنورد با اسکی؛ از بهمن‌شناسی تا انتخاب زمین"
     url: /blog/2026-12-06-five-eaws-avalanche-problems-explained/
+  - title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
+    url: /blog/2026-12-04-skimo-technical-glossary/
 image:
   path: /assets/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/avalanche-rescue-training.jpg
   alt: "چند کوهنورد با اسکی روی شیب برفی در حال تمرین جست‌وجو با ترنسیور بهمن."
