@@ -145,7 +145,8 @@ Distilled from the six-pass audit of the pilot article and 40-term technical glo
 - `نوار چسب پوست` (`skin glue tape`) → `چسب یدکی پوست اسکی`
 - `زمین شدید` (`extreme terrain`) → `زمین فوق‌دشوار / بسیار پرمخاطره`
 - `قضاوت کوهنوردی` (`mountaineering judgment`) → `تصمیم‌گیری درست در کوهستان`
-- `انتظارات بولتن` (`bulletin expectations`) → `پیش‌بینی‌های بولتن`
+- `بولتن بهمن` / `بولتن برف` → `پیش‌بینی خطر بهمن` (owner feedback 2026-12-08; never use بولتن in FA headings)
+- `انتظارات بولتن` (`bulletin expectations`) → `آنچه پیش‌بینی خطر بهمن می‌گوید`
 - `پاسخ کوتاه و خلاصه` / `کمک‌های اولیهٔ ابتدایی` → `پاسخ کوتاه` / `کمک‌های اولیه` (no tautologies)
 
 ---
