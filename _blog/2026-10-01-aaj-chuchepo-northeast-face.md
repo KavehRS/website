@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: تونگ های‌جون و وانگ یونگ‌پنگ اولین صعود چوچه‌پو را از رخ شمال‌شرقی گرفتند
+layout: post
+title: "تونگ های‌جون و وانگ یونگ‌پنگ اولین صعود چوچه‌پو را از رخ شمال‌شرقی گرفتند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در اوت ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ چوچه‌پو را از رخ شمال‌شرقی (۷۰۰ متر، D+ M4 AI3 ۷۵°) صعود کردند."
 date: 2026-10-01 08:01:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - تبت
 - چین
-region: تبت، چین
+region: "تبت، چین"
 aaj_slug: 2026-10-01-aaj-chuchepo-northeast-face
 aaj_id: '13201217321'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217321
-original_title: Chuchepo, First Ascent, via Northeast Face
+original_title: "Chuchepo, First Ascent, via Northeast Face"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/chuchepo-first-ascent-via-northeast-face/
   lang: en
-  title: Chuchepo, First Ascent, via Northeast Face
+  title: "Chuchepo, First Ascent, via Northeast Face"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217321-1760986743.jpg
-  alt: رخ شمال‌شرقی چوچه‌پو در سایه
+  alt: "رخ شمال‌شرقی چوچه‌پو در سایه"
   caption: "چوچه‌پو (۶٬۶۱۳ یا ۶٬۶۵۰ متر) با رخ شمال‌شرقی، صعودشده در اوت ۲۰۲۴، در سایه. عکس: <span dir=\"ltr\" lang=\"en\">Tong Haijun</span> / <span dir=\"ltr\" lang=\"en\">Wang Yongpeng</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-chuchepo-northeast-face/aaj-13201217321-1760986743.jpg
 ---

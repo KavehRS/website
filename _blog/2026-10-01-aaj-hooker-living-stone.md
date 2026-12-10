@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: جانی شافر و ویلسون کاتبرث Northwest Passage را آزاد کردند و The Living Stone را گشودند
+layout: post
+title: "جانی شافر و ویلسون کاتبرث Northwest Passage را آزاد کردند و The Living Stone را گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان ویلسون کاتبرث: با جانی شافر مسیر Northwest Passage را آزاد کردند و The Living Stone (۱۸۰۰ فوت، ۱۰ طول، 5.13 R) را روی رخ شمال‌شرقی هوکر گشودند."
 date: 2026-10-01 09:01:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - وایومینگ
 - ویند ریور
-region: وایومینگ، ویند ریور
+region: "وایومینگ، ویند ریور"
 aaj_slug: 2026-10-01-aaj-hooker-living-stone
 aaj_id: '13201217381'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217381
-original_title: 'Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent'
+original_title: "Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/
   lang: en
-  title: 'Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent'
+  title: "Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217381-1779654146.jpg
-  alt: ویلسون کاتبرث سرطناب طول پنج The Living Stone
+  alt: "ویلسون کاتبرث سرطناب طول پنج The Living Stone"
   caption: "ویلسون کاتبرث سرطناب طول پنج The Living Stone روی رخ شمال‌شرقی هوکر. سه سفر عمیق به رشته‌کوه ویند ریور (<span dir=\"ltr\" lang=\"en\">Wind River Range</span>) طول کشید تا مسیر ده‌طوله گشوده و آزاد شود. عکس: <span dir=\"ltr\" lang=\"en\">Leo Houlding</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-hooker-living-stone/aaj-13201217381-1779654146.jpg
 ---

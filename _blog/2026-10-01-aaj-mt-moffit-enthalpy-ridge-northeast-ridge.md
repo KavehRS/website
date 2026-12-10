@@ -1,26 +1,25 @@
 ---
-layout: aaj
-title: مافیت، <span dir="ltr" lang="en">Enthalpy Ridge</span> (یال شمال‌شرقی)
+layout: post
+title: "مافیت، <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span> (یال شمال‌شرقی)"
 lang: fa-IR
 dir_attr: rtl
 description: "گزارش AAJ از دین استیدمن: با کودی وینکلر در آوریل ۲۰۲۵ اولین صعود یال شمال‌شرقی مافیت — <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span> — حدود ۲۶۰۰ متر تا قلهٔ ۳۹۶۹ متری."
 date: 2026-10-01 09:08:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - آلاسکا
-region: آلاسکا، هیز
+region: "آلاسکا، هیز"
 aaj_slug: 2026-10-01-aaj-mt-moffit-enthalpy-ridge-northeast-ridge
 aaj_id: '13201217388'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217388
-original_title: Mt. Moffit, <span dir="ltr" lang="en">Enthalpy Ridge</span> (Northeast Ridge)
+original_title: "Mt. Moffit, <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span> (Northeast Ridge)"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/
   lang: en
-  title: Mt. Moffit, <span dir="ltr" lang="en">Enthalpy Ridge</span> (Northeast Ridge)
+  title: "Mt. Moffit, <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span> (Northeast Ridge)"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217388-01.jpg
   alt: "کودی وینکلر فرود برج سنگی بخش کراکس <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span>"

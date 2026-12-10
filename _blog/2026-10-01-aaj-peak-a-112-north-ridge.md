@@ -1,27 +1,26 @@
 ---
-layout: aaj
-title: قلهٔ <span dir="ltr">A-112</span>، یال شمالی
+layout: post
+title: "قلهٔ <span dir=\"ltr\">A-112</span>، یال شمالی"
 lang: fa-IR
 dir_attr: rtl
 description: "گزارش AAJ از بنجامین لیبر: با دوین ویلسون در ۳ سپتامبر ۲۰۲۴ اولین صعود یال شمالی قلهٔ <span dir=\"ltr\">A-112</span> (۱۰۵۱۵ فوت) در رشته‌کوه هیز."
 date: 2026-10-01 09:11:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - آلاسکا
 - هیز
-region: آلاسکا، هیز
+region: "آلاسکا، هیز"
 aaj_slug: 2026-10-01-aaj-peak-a-112-north-ridge
 aaj_id: '13201217391'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217391
-original_title: Peak A-112, North Ridge
+original_title: "Peak A-112, North Ridge"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/peak-a-112-north-ridge/
   lang: en
-  title: Peak A-112, North Ridge
+  title: "Peak A-112, North Ridge"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217391-01.jpg
   alt: "بنجامین لیبر روی قلهٔ <span dir=\"ltr\">A-112</span>"

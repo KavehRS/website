@@ -1,27 +1,26 @@
 ---
-layout: aaj
-title: لیتل‌پوجو و مک‌آلپاین، اولین صعودها
+layout: post
+title: "لیتل‌پوجو و مک‌آلپاین، اولین صعودها"
 lang: fa-IR
 dir_attr: rtl
 description: "گزارش AAJ از جودا هنکینز: با تراویس پاول در ژوئن ۲۰۲۵ اولین صعود شناخته‌شدهٔ لیتل‌پوجو، تکرار <span dir=\"ltr\" lang=\"en\">Big Ramp</span>، و اولین صعود <span dir=\"ltr\" lang=\"en\">Peak</span> ۶۶۵۰ فوت که مک‌آلپاین نامیدند."
 date: 2026-10-01 09:10:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - آلاسکا
 - چوگاچ
-region: آلاسکا، چوگاچ
+region: "آلاسکا، چوگاچ"
 aaj_slug: 2026-10-01-aaj-little-podju-and-mcalpine-peak-first-ascents
 aaj_id: '13201217390'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217390
-original_title: Little Podju and McAlpine Peak, First Ascents
+original_title: "Little Podju and McAlpine Peak, First Ascents"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/little-podju-and-mcalpine-peak-first-ascents/
   lang: en
-  title: Little Podju and McAlpine Peak, First Ascents
+  title: "Little Podju and McAlpine Peak, First Ascents"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217390-01.jpg
   alt: "رخ غربی لیتل‌پوجو از <span dir=\"ltr\" lang=\"en\">Big Ramp</span>"

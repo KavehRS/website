@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: لیو جون‌فو و وانگ شوای دومین صعود مانامچو را از رخ و یال جنوب‌غربی گرفتند
+layout: post
+title: "لیو جون‌فو و وانگ شوای دومین صعود مانامچو را از رخ و یال جنوب‌غربی گرفتند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ لیو جون‌فو و وانگ شوای مسیر ۷۰۰ متری M5 AI2 را روی رخ و یال جنوب‌غربی مانامچو گشودند."
 date: 2026-10-01 08:03:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - تبت
 - چین
-region: تبت، چین
+region: "تبت، چین"
 aaj_slug: 2026-10-01-aaj-manamcho-southwest-ridge
 aaj_id: '13201217323'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217323
-original_title: Manamcho, Southwest Ridge and Face
+original_title: "Manamcho, Southwest Ridge and Face"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/manamcho-southwest-ridge-and-face/
   lang: en
-  title: Manamcho, Southwest Ridge and Face
+  title: "Manamcho, Southwest Ridge and Face"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217323-1760988454.jpg
-  alt: کاجاچیاو و مانامچو از شمال‌غرب روی درهٔ مانام
+  alt: "کاجاچیاو و مانامچو از شمال‌غرب روی درهٔ مانام"
   caption: "کاجاچیاو (چپ) و مانامچو از شمال‌غرب روی درهٔ مانام. مسیر اولین صعود مانامچو (<span dir=\"ltr\" lang=\"en\">Fowler-Ramsden</span>، ۲۰۰۷) روبه‌دوربین است. مسیر ۲۰۲۴ رخ و یال جنوب‌غربی نزدیک خط افق راست است. عکس: <span dir=\"ltr\" lang=\"en\">Lai Xingzhu</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-manamcho-southwest-ridge/aaj-13201217323-1760988454.jpg
 ---

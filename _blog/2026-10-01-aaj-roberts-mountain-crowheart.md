@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: لوئیس ادن و هیث رولند Crowheart را روی رخ شمال‌شرقی رابرتس آزاد کردند
+layout: post
+title: "لوئیس ادن و هیث رولند Crowheart را روی رخ شمال‌شرقی رابرتس آزاد کردند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان هیث رولند: در اوت ۲۰۲۵ لوئیس ادن و هیث رولند مسیر ۱۳۰۰ فوتی Crowheart (IV 5.12) را روی رخ شمال‌شرقی رابرتس آزاد کردند."
 date: 2026-10-01 09:00:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - وایومینگ
 - ویند ریور
-region: وایومینگ، ویند ریور
+region: "وایومینگ، ویند ریور"
 aaj_slug: 2026-10-01-aaj-roberts-mountain-crowheart
 aaj_id: '13201217380'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217380
-original_title: Roberts Mountain, Northeast Face, Crowheart
+original_title: "Roberts Mountain, Northeast Face, Crowheart"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/roberts-mountain-northeast-face-crowheart/
   lang: en
-  title: Roberts Mountain, Northeast Face, Crowheart
+  title: "Roberts Mountain, Northeast Face, Crowheart"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217380-1779644304.jpg
-  alt: خط ۱۳۰۰ فوتی Crowheart روی رابرتس
+  alt: "خط ۱۳۰۰ فوتی Crowheart روی رابرتس"
   caption: "خط ۱٬۳۰۰ فوتی Crowheart (IV 5.12) روی رخ شمال‌شرقی رابرتس. عکس: <span dir=\"ltr\" lang=\"en\">Heath Rowland</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-roberts-mountain-crowheart/aaj-13201217380-1779644304.jpg
 ---

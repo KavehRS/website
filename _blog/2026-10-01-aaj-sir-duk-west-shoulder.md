@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: فن یوپنگ، تونگ جانگهاو و شو هونگ تا شانهٔ غربی سیر دوک رسیدند و برگشتند
+layout: post
+title: "فن یوپنگ، تونگ جانگهاو و شو هونگ تا شانهٔ غربی سیر دوک رسیدند و برگشتند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در نوامبر ۲۰۲۴ سه نفر از یال جنوب‌غربی سیر دوک (۶۶۱۴ متر) تا شانهٔ غربی (۶۵۹۱ متر، TD M5) رفتند و به‌خاطر برف پودری قله را نگرفتند."
 date: 2026-10-01 08:00:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - تبت
 - چین
-region: تبت، چین
+region: "تبت، چین"
 aaj_slug: 2026-10-01-aaj-sir-duk-west-shoulder
 aaj_id: '13201217320'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217320
-original_title: Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder
+original_title: "Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/sir-duk-golden-dragon-southwest-ridge-to-west-shoulder/
   lang: en
-  title: Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder
+  title: "Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217320-1760729454.jpg
-  alt: سیر دوک از جنوب‌شرق؛ مسیرهای ۲۰۰۰ و ۲۰۲۴
+  alt: "سیر دوک از جنوب‌شرق؛ مسیرهای ۲۰۰۰ و ۲۰۲۴"
   caption: "سیر دوک از جنوب‌شرق. (۱) صعود ۲۰۲۴ تا شانهٔ غربی. (۲) صعود ۲۰۰۰ از یال جنوبی، اولین صعود کوه ۶٬۶۱۴ متری. مسیر قلهٔ ۲۰۰۹ از رخ جنوب‌جنوب‌غربی پشت مسیر ۲ پنهان است. عکس: <span dir=\"ltr\" lang=\"en\">Fan Rui</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-sir-duk-west-shoulder/aaj-13201217320-1760729454.jpg
 ---

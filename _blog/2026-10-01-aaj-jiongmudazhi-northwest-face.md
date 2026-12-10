@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی گشودند
+layout: post
+title: "تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی (۸۰۰ متر، D+ M3 AI3 ۷۵°) صعود کردند."
 date: 2026-10-01 08:02:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - تبت
 - چین
-region: تبت، چین
+region: "تبت، چین"
 aaj_slug: 2026-10-01-aaj-jiongmudazhi-northwest-face
 aaj_id: '13201217322'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217322
-original_title: Jiongmudazhi, First Ascent, via Northwest Face
+original_title: "Jiongmudazhi, First Ascent, via Northwest Face"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/jiongmudazhi-first-ascent-via-northwest-face/
   lang: en
-  title: Jiongmudazhi, First Ascent, via Northwest Face
+  title: "Jiongmudazhi, First Ascent, via Northwest Face"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217322-1760987921.jpg
-  alt: رخ شمال‌غربی جیونگموداژی و خط اولین صعود
+  alt: "رخ شمال‌غربی جیونگموداژی و خط اولین صعود"
   caption: "رخ شمال‌غربی جیونگموداژی (۶٬۵۹۰ متر) و خط اولین صعود در سپتامبر ۲۰۲۴. عکس: <span dir=\"ltr\" lang=\"en\">Tong Haijun</span> / <span dir=\"ltr\" lang=\"en\">Wang Yongpeng</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-jiongmudazhi-northwest-face/aaj-13201217322-1760987921.jpg
 ---

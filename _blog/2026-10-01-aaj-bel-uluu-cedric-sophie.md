@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: هنری بیزو و گابریل فاوا نقطهٔ سدریک و سوفی را بالای یخچال بل‌اولو گرفتند
+layout: post
+title: "هنری بیزو و گابریل فاوا نقطهٔ سدریک و سوفی را بالای یخچال بل‌اولو گرفتند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان هنری بیزو: در اوت ۲۰۲۵ هنری بیزو و گابریل فاوا رخ شرقی یخی ۲۵۰ متری را تا سدریک و سوفی (نقطهٔ ۵۰۹۰ متر، D+) در درهٔ بل‌اولو صعود کردند."
 date: 2026-10-01 08:45:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - قرقیزستان
 - پامیر
-region: قرقیزستان، پامیر
+region: "قرقیزستان، پامیر"
 aaj_slug: 2026-10-01-aaj-bel-uluu-cedric-sophie
 aaj_id: '13201217365'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217365
-original_title: Bel Uluu Valley, Cédric and Sophie (Point 5,090)
+original_title: "Bel Uluu Valley, Cédric and Sophie (Point 5,090)"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/bel-uluu-valley-cedric-and-sophie-point-5090/
   lang: en
-  title: Bel Uluu Valley, Cédric and Sophie (Point 5,090)
+  title: "Bel Uluu Valley, Cédric and Sophie (Point 5,090)"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217365-1762607599.jpg
-  alt: هنری بیزو روی سدریک و سوفی رو به تاجیکستان
+  alt: "هنری بیزو روی سدریک و سوفی رو به تاجیکستان"
   caption: "هنری بیزو روی سدریک و سوفی (<span dir=\"ltr\" lang=\"fr\">Cédric and Sophie</span>، نقطهٔ ۵٬۰۹۰ متر)، نگاه به غرب به تاجیکستان. قلهٔ بلند راست کورژنفسکایا (<span dir=\"ltr\" lang=\"en\">Korzhenevskaya</span>، ۷٬۱۰۵ متر) است، سومین قلهٔ بلند پامیر. عکس: <span dir=\"ltr\" lang=\"en\">Gabriel Fava</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-bel-uluu-cedric-sophie/aaj-13201217365-1762607599.jpg
 ---

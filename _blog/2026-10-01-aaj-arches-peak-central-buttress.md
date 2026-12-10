@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: رولف لارسون و اریک وهرلی پشت‌بند مرکزی را روی رخ شمالی آرچز پیک گشودند
+layout: post
+title: "رولف لارسون و اریک وهرلی پشت‌بند مرکزی را روی رخ شمالی آرچز پیک گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان اریک وهرلی: در اوت ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر ۱۶۰۰ فوتی Central Buttress (III 5.7) را روی رخ شمالی آرچز پیک در North Cascades گشودند."
 date: 2026-10-01 08:58:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - واشنگتن
 - کسکیدز
-region: واشنگتن، کسکیدز شمالی
+region: "واشنگتن، کسکیدز شمالی"
 aaj_slug: 2026-10-01-aaj-arches-peak-central-buttress
 aaj_id: '13201217378'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217378
-original_title: Arches Peak, North Face, Central Buttress
+original_title: "Arches Peak, North Face, Central Buttress"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/arches-peak-north-face-central-buttress/
   lang: en
-  title: Arches Peak, North Face, Central Buttress
+  title: "Arches Peak, North Face, Central Buttress"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217378-1779548463.jpg
-  alt: پشت‌بند مرکزی روی رخ شمالی آرچز پیک
+  alt: "پشت‌بند مرکزی روی رخ شمالی آرچز پیک"
   caption: "Central Buttress (۱٬۶۰۰ فوت، III 5.7) روی آرچز پیک، معروف به Little J-Berg به‌خاطر شباهت به Johannesburg Mountain، تقریباً خط افق چپ این عکس است. عکس: <span dir=\"ltr\" lang=\"en\">Jason Griffith</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-arches-peak-central-buttress/aaj-13201217378-1779548463.jpg
 ---
