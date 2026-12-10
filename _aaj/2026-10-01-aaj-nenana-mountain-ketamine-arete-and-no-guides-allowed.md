@@ -3,7 +3,7 @@ layout: aaj
 title: ننانا، <span dir="ltr" lang="en">Ketamine Arête</span> و <span dir="ltr" lang="en">No Guides Allowed</span>
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از ایتن برکلند: گشودن <span dir="ltr" lang="en">Ketamine Arête</span> (۱۳۰۰ فوت، IV 5.10c) و <span dir="ltr" lang="en">No Guides Allowed</span> روی ننانا در هیز، تابستان ۲۰۲۵، با بالین میلر، تریستان اودونوهیو و جولی کاستا.'
+description: "گزارش AAJ از ایتن برکلند: گشودن <span dir=\"ltr\" lang=\"en\">Ketamine Arête</span> (۱۳۰۰ فوت، IV 5.10c) و <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span> روی ننانا در هیز، تابستان ۲۰۲۵، با بالین میلر، تریستان اودونوهیو و جولی کاستا."
 date: 2026-10-01 09:09:00 +0330
 tags:
 - aaj
@@ -25,8 +25,8 @@ translation_of:
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217389-01.jpg
-  alt: خط مسیر <span dir="ltr" lang="en">No Guides Allowed</span> روی <span dir="ltr" lang="en">Relaxation Spire</span>
-  caption: 'خط مسیر <span dir="ltr" lang="en">No Guides Allowed</span> روی <span dir="ltr" lang="en">Relaxation Spire</span>. عکس: <span dir="ltr" lang="en">Ethan Berkeland.'</span>
+  alt: "خط مسیر <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span> روی <span dir=\"ltr\" lang=\"en\">Relaxation Spire</span>"
+  caption: "خط مسیر <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span> روی <span dir=\"ltr\" lang=\"en\">Relaxation Spire</span>. عکس: <span dir=\"ltr\" lang=\"en\">Ethan Berkeland</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-nenana-mountain-ketamine-arete-and-no-guides-allowed/aaj-13201217389-01.jpg
 ---
 

@@ -3,7 +3,7 @@ layout: aaj
 title: مافیت، <span dir="ltr" lang="en">Enthalpy Ridge</span> (یال شمال‌شرقی)
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از دین استیدمن: با کودی وینکلر در آوریل ۲۰۲۵ اولین صعود یال شمال‌شرقی مافیت — <span dir="ltr" lang="en">Enthalpy Ridge</span> — حدود ۲۶۰۰ متر تا قلهٔ ۳۹۶۹ متری.'
+description: "گزارش AAJ از دین استیدمن: با کودی وینکلر در آوریل ۲۰۲۵ اولین صعود یال شمال‌شرقی مافیت — <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span> — حدود ۲۶۰۰ متر تا قلهٔ ۳۹۶۹ متری."
 date: 2026-10-01 09:08:00 +0330
 tags:
 - aaj
@@ -23,8 +23,8 @@ translation_of:
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217388-01.jpg
-  alt: کودی وینکلر فرود برج سنگی بخش کراکس <span dir="ltr" lang="en">Enthalpy Ridge</span>
-  caption: 'کودی وینکلر فرود برج سنگی بخش کراکس <span dir="ltr" lang="en">Enthalpy Ridge</span>. عکس: <span dir="ltr" lang="en">Dane Steadman.'</span>
+  alt: "کودی وینکلر فرود برج سنگی بخش کراکس <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span>"
+  caption: "کودی وینکلر فرود برج سنگی بخش کراکس <span dir=\"ltr\" lang=\"en\">Enthalpy Ridge</span>. عکس: <span dir=\"ltr\" lang=\"en\">Dane Steadman</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-moffit-enthalpy-ridge-northeast-ridge/aaj-13201217388-01.jpg
 ---
 

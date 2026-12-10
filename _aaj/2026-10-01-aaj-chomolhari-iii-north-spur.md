@@ -3,7 +3,7 @@ layout: aaj
 title: هی لانگ، لیو یانگ و سونگ یوان‌چنگ اولین صعود چومولاری ۳ را از اسپور شمالی گرفتند
 lang: fa-IR
 dir_attr: rtl
-description: '<span dir="ltr" lang="en">AAJ</span> ۲۰۲۶ از زبان هی لانگ: در ژوئیهٔ ۲۰۲۵ هی لانگ، لیو یانگ و سونگ یوان‌چنگ مسیر ۱۴۰۰ متری The Shining Wall (AI2 M5 برف ۷۰°) را روی اسپور شمالی چومولاری ۳ گشودند.'
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان هی لانگ: در ژوئیهٔ ۲۰۲۵ هی لانگ، لیو یانگ و سونگ یوان‌چنگ مسیر ۱۴۰۰ متری The Shining Wall (AI2 M5 برف ۷۰°) را روی اسپور شمالی چومولاری ۳ گشودند."
 date: 2026-10-01 08:44:00 +0330
 tags:
 - aaj
@@ -26,7 +26,7 @@ translation_of:
 image:
   file: aaj-13201217364-1762447277.jpg
   alt: نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳
-  caption: 'نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳. این پلهٔ پایانی را از برف تقریباً قائم سمت راست دور زدند. عکس: <span dir="ltr" lang="en">Zhang Chengxin.'</span>
+  caption: "نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳. این پلهٔ پایانی را از برف تقریباً قائم سمت راست دور زدند. عکس: <span dir=\"ltr\" lang=\"en\">Zhang Chengxin</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-chomolhari-iii-north-spur/aaj-13201217364-1762447277.jpg
 ---
 

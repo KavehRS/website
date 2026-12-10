@@ -3,7 +3,7 @@ layout: aaj
 title: بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، رخ جنوب‌شرقی و صعودهای دیگر
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از روبز پریش: با ایلای استورم در مه ۲۰۲۵ رخ جنوب‌شرقی قلهٔ ۹۰۲۰ فوتی را رفتند و بت‌وینگ نامیدند؛ The Handicapped Ramp روی بالچن ناتمام ماند.'
+description: "گزارش AAJ از روبز پریش: با ایلای استورم در مه ۲۰۲۵ رخ جنوب‌شرقی قلهٔ ۹۰۲۰ فوتی را رفتند و بت‌وینگ نامیدند؛ The Handicapped Ramp روی بالچن ناتمام ماند."
 date: 2026-10-01 09:04:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217384-1779826364.jpg
   alt: ایلای استورم روی یال قلهٔ بت‌وینگ
-  caption: 'ایلای استورم روی یال قلهٔ بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، بعد از صعود رخ جنوب‌شرقی. عکس: <span dir="ltr" lang="en">Robes Parrish.'</span>
+  caption: "ایلای استورم روی یال قلهٔ بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، بعد از صعود رخ جنوب‌شرقی. عکس: <span dir=\"ltr\" lang=\"en\">Robes Parrish</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-batwing-southeast-face/aaj-13201217384-1779826364.jpg
 ---
 
