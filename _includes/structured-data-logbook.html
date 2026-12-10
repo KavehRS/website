@@ -1,8 +1,18 @@
 {% assign default_img = site.logo | default: '/assets/images/logos/1/kavehrs.jpg' %}
 {% if page.image.path %}
   {% assign page_img = page.image.path %}
-{% else %}
+{% elsif page.image.file and page.aaj_slug %}
+  {% assign aaj_host = site.data.aaj_media_host.base_url | default: "https://alpinschool.github.io/aaj-media" | strip %}
+  {% assign aaj_host_len = aaj_host | size | minus: 1 %}
+  {% assign aaj_host_last = aaj_host | slice: aaj_host_len, 1 %}
+  {% if aaj_host_last == "/" %}
+    {% assign aaj_host = aaj_host | slice: 0, aaj_host_len %}
+  {% endif %}
+  {% assign page_img = aaj_host | append: "/" | append: page.aaj_slug | append: "/" | append: page.image.file %}
+{% elsif page.image contains "://" or page.image contains "/assets/" %}
   {% assign page_img = page.image %}
+{% else %}
+  {% assign page_img = nil %}
 {% endif %}
 {% if page_img and page_img != empty and page_img != default_img %}
   {% assign article_image = page_img %}

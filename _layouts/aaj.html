@@ -1,0 +1,63 @@
+---
+layout: default
+---
+{% assign aaj_host = site.data.aaj_media_host.base_url | default: "https://alpinschool.github.io/aaj-media" | strip %}
+{% assign aaj_host_len = aaj_host | size | minus: 1 %}
+{% assign aaj_host_last = aaj_host | slice: aaj_host_len, 1 %}
+{% if aaj_host_last == "/" %}
+  {% assign aaj_host = aaj_host | slice: 0, aaj_host_len %}
+{% endif %}
+{% assign aaj_slug = page.aaj_slug | default: page.path | split: '/' | last | replace: '.md', '' | replace: '.markdown', '' %}
+
+<nav class="crumbs" aria-label="مسیر صفحه" style="margin-bottom: 0.75rem;">
+  <small>
+    <a href="{{ '/' | relative_url }}">خانه</a>
+    · <a href="{{ '/aaj/' | relative_url }}">آمریکن آلپاین ژورنال</a>
+  </small>
+</nav>
+
+<h1 class="post-headline">{{ page.title }}</h1>
+{% if page.date %}
+<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}"><small>{% include jalali-date.html date=page.date %}</small></time></p>
+{% endif %}
+
+{% assign orig_url = page.translation_of.url | default: page.source_url %}
+{% assign orig_title = page.translation_of.title | default: page.original_title %}
+<p class="translation-notice">
+  این مطلب ترجمهٔ فارسیِ گزارش منتشرشده در <a href="{{ orig_url | escape }}" rel="noopener"><span dir="ltr" lang="en">American Alpine Journal</span></a>{% if orig_title %} با عنوان «<span lang="en" dir="ltr">{{ orig_title | escape }}</span>»{% endif %} است.
+  متن و عکس‌های اصلی © <span dir="ltr" lang="en">American Alpine Club</span> / نویسندگان مربوط؛ ترجمه با اجازهٔ دارندگان حقوق، بنا بر اعلام مالک سایت، منتشر شده است. هیچ مجوزی فراتر از آن ادعا نشده است.
+</p>
+
+{% assign default_img = site.logo | default: '/assets/images/logos/1/kavehrs.jpg' %}
+{% if page.image.file %}
+  {% assign cover_src = aaj_host | append: '/' | append: aaj_slug | append: '/' | append: page.image.file %}
+  {% assign cover_alt = page.image.alt | default: page.title %}
+  {% assign cover_cap = page.image.caption %}
+  {% assign cover_w = page.image.width %}
+  {% assign cover_h = page.image.height %}
+{% elsif page.image.path %}
+  {% assign cover_path = page.image.path %}
+  {% if cover_path contains '://' %}
+    {% assign cover_src = cover_path %}
+  {% elsif cover_path contains '/assets/aaj/' or cover_path contains 'assets/aaj/' %}
+    {% assign cover_src = cover_path %}
+  {% else %}
+    {% assign cover_file = cover_path | split: '/' | last %}
+    {% assign cover_src = aaj_host | append: '/' | append: aaj_slug | append: '/' | append: cover_file %}
+  {% endif %}
+  {% assign cover_alt = page.image.alt | default: page.title %}
+  {% assign cover_cap = page.image.caption %}
+  {% assign cover_w = page.image.width %}
+  {% assign cover_h = page.image.height %}
+{% endif %}
+{% if cover_src and cover_src != empty and cover_src != default_img %}
+<figure class="post-cover-fig">
+<img class="post-cover" src="{{ cover_src }}" alt="{{ cover_alt | escape }}"{% if cover_w %} width="{{ cover_w }}"{% endif %}{% if cover_h %} height="{{ cover_h }}"{% endif %} fetchpriority="high" decoding="async">
+{% if cover_cap %}<figcaption>{{ cover_cap }}</figcaption>{% endif %}
+</figure>
+{% endif %}
+
+{{ content }}
+
+<p class="meta post-byline-end"><small>ترجمه و انتشار: <a href="{{ '/' | relative_url }}">کاوه رضائی‌شیراز</a>
+ · اصل: <a href="{{ page.source_url | default: orig_url | escape }}" rel="noopener"><span dir="ltr" lang="en">American Alpine Journal</span></a>{% if page.aaj_id %} (<span dir="ltr">{{ page.aaj_id }}</span>){% endif %}</small></p>

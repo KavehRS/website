@@ -76,6 +76,10 @@ collections:
   logbook:
     output: true
     permalink: /logbook/:path/
+  # AAJ Persian translations — hub at /aaj/; kept out of /notes/, Atom feed, and homepage latest
+  aaj:
+    output: true
+    permalink: /aaj/:path/
 
 defaults:
   - scope:
@@ -105,6 +109,13 @@ defaults:
     values:
       sitemap: false
       noindex: true
+  - scope:
+      path: ""
+      type: aaj
+    values:
+      layout: aaj
+      lang: fa-IR
+      dir_attr: rtl
 
 sass:
   sass_dir: /assets/css/_sass
