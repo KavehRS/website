@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "انی گری‌اسمیت و پل بریش احتمالاً اولین صعود Peak 5,710′ را با White Whale گرفتند"
+title: "انی گری‌اسمیت و پل بریش احتمالاً اولین صعود قلهٔ ۵۷۱۰ فوت را با مسیر وایت ویل گرفتند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان انی گری‌اسمیت: ۲۸ مارس ۲۰۲۵ با پل بریش مسیر White Whale (III 5.7 A3+ X) را روی Peak 5,710′ در Black Ridge Canyons Wilderness تمام کردند."

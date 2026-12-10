@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "آندرس مارین، تاد مک‌کریا و آنا پفاف Journey Through the Castle of Providence را روی رخ جنوبی پروویدنس گشودند"
+title: "آندرس مارین، تاد مک‌کریا و آنا پفاف مسیر جدید رخ جنوبی کوه پروویدنس را گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان آندرس مارین: ۲۵ تا ۲۷ آوریل ۲۰۲۵ با تاد مک‌کریا و آنا پفاف مسیر Journey Through the Castle of Providence (۱۰۰۰ متر، WI4 M5 5.10) را روی رخ جنوبی Mt. Providence تمام کردند."

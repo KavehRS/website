@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "داکوتا والتز Unikkiga Akłunaaq را روی Mosquito Pass Wall سولو گشود"
+title: "داکوتا والتز مسیر اونیکیگا آکلوناک را روی دیوارهٔ موسکیتو پس سولو گشود"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان داکوتا والتز: ۱۹ ژوئن ۲۰۲۵ مسیر Unikkiga Akłunaaq (۲۶۰ متر، 5.8) را روی Mosquito Pass Wall در کیگلوآیک، شبه‌جزیرهٔ سوارد، اولین صعود سنگی شناخته‌شدهٔ دیواره گشود."

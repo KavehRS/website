@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "وایت جوب و رافائل آلفارو Blood and Sand را روی South Mile High Peak گشودند و با اسپلیت‌بورد پایین آمدند"
+title: "وایت جوب و رافائل آلفارو مسیر بلاد اند سند را روی قلهٔ سوث مایل‌های گشودند و با اسپلیت‌بورد پایین آمدند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان وایت جوب: ۱۱ فوریهٔ ۲۰۲۵ با رافائل آلفارو مسیر Blood and Sand (۱۸۰۰ فوت، AI5 M4) را روی رخ شرقی South Mile High Peak گشودند و رخ جنوبی را با اسپلیت‌بورد پایین آمدند."

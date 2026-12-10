@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "بالین میلر French Connection را روی بگگویا سولو کرد و بعد Slovak Direct را روی دنالی"
+title: "بالین میلر مسیر فرنچ کانکشن را روی بگگویا سولو کرد و بعد اسلوواک دایرکت را روی دنالی"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان بالین میلر: مه ۲۰۲۵ پیوند French Connection را روی پشت‌بند شمالی بگگویا سولو کرد و ژوئن اولین سولوی Slovak Direct را روی رخ جنوبی دنالی تمام کرد."
