@@ -1,0 +1,4 @@
+# Public base URL for Alpinschool/msfi-library GitHub Pages.
+# Change this single value if Pages serves from another host/path.
+# No trailing slash.
+base_url: "https://alpinschool.github.io/msfi-library"
