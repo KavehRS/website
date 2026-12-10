@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "تال وانیاش Ends of a Dream را روی رخ شمالی Baby Helen’s Dome گشود؛ لینک‌آپ‌های بزرگ شییپ‌راک"
+title: "تال وانیاش مسیر اندز آو اِ دریم را روی رخ شمالی بیبی هلنز دوم گشود؛ لینک‌آپ‌های بزرگ شییپ‌راک"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶: تال وانیاش با شرکای مختلف Ends of a Dream (۸ طول، 5.12) را روی رخ شمالی Baby Helen’s Dome در ساوت پلات تمام کرد؛ لینک‌آپ‌های ۱۵ تا ۱۸ طولی تودهٔ شییپ‌راک ممکن شد."

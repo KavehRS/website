@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "مت کلیگرمن و زک کلنتون The Raven-Wolf Route را روی The Trickster گشودند"
+title: "مت کلیگرمن و زک کلنتون مسیر ریون‌ولف را روی تریکستر گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان مت کلیگرمن: ژوئیهٔ ۲۰۲۵ با زک کلنتون مسیر The Raven-Wolf Route (5.10 C2) را روی یال شرقی The Trickster نزدیک هینز، آلاسکا، تمام کردند."
