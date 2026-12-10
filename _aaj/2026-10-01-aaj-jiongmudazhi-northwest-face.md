@@ -3,7 +3,7 @@ layout: aaj
 title: تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی گشودند
 lang: fa-IR
 dir_attr: rtl
-description: '<span dir="ltr" lang="en">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی (۸۰۰ متر، D+ M3 AI3 ۷۵°) صعود کردند.'
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی (۸۰۰ متر، D+ M3 AI3 ۷۵°) صعود کردند."
 date: 2026-10-01 08:02:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217322-1760987921.jpg
   alt: رخ شمال‌غربی جیونگموداژی و خط اولین صعود
-  caption: 'رخ شمال‌غربی جیونگموداژی (۶٬۵۹۰ متر) و خط اولین صعود در سپتامبر ۲۰۲۴. عکس: <span dir="ltr" lang="en">Tong Haijun</span> / <span dir="ltr" lang="en">Wang Yongpeng.'</span>
+  caption: "رخ شمال‌غربی جیونگموداژی (۶٬۵۹۰ متر) و خط اولین صعود در سپتامبر ۲۰۲۴. عکس: <span dir=\"ltr\" lang=\"en\">Tong Haijun</span> / <span dir=\"ltr\" lang=\"en\">Wang Yongpeng</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-jiongmudazhi-northwest-face/aaj-13201217322-1760987921.jpg
 ---
 

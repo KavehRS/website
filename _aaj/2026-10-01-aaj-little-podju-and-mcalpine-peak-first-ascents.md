@@ -3,7 +3,7 @@ layout: aaj
 title: لیتل‌پوجو و مک‌آلپاین، اولین صعودها
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از جودا هنکینز: با تراویس پاول در ژوئن ۲۰۲۵ اولین صعود شناخته‌شدهٔ لیتل‌پوجو، تکرار <span dir="ltr" lang="en">Big Ramp</span>، و اولین صعود <span dir="ltr" lang="en">Peak</span> ۶۶۵۰ فوت که مک‌آلپاین نامیدند.'
+description: "گزارش AAJ از جودا هنکینز: با تراویس پاول در ژوئن ۲۰۲۵ اولین صعود شناخته‌شدهٔ لیتل‌پوجو، تکرار <span dir=\"ltr\" lang=\"en\">Big Ramp</span>، و اولین صعود <span dir=\"ltr\" lang=\"en\">Peak</span> ۶۶۵۰ فوت که مک‌آلپاین نامیدند."
 date: 2026-10-01 09:10:00 +0330
 tags:
 - aaj
@@ -24,8 +24,8 @@ translation_of:
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217390-01.jpg
-  alt: رخ غربی لیتل‌پوجو از <span dir="ltr" lang="en">Big Ramp</span>
-  caption: 'رخ غربی لیتل‌پوجو از <span dir="ltr" lang="en">Big Ramp</span>. عکس: <span dir="ltr" lang="en">Joda Hankins.'</span>
+  alt: "رخ غربی لیتل‌پوجو از <span dir=\"ltr\" lang=\"en\">Big Ramp</span>"
+  caption: "رخ غربی لیتل‌پوجو از <span dir=\"ltr\" lang=\"en\">Big Ramp</span>. عکس: <span dir=\"ltr\" lang=\"en\">Joda Hankins</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-little-podju-and-mcalpine-peak-first-ascents/aaj-13201217390-01.jpg
 ---
 

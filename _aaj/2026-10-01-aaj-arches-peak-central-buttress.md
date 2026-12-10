@@ -3,7 +3,7 @@ layout: aaj
 title: رولف لارسون و اریک وهرلی پشت‌بند مرکزی را روی رخ شمالی آرچز پیک گشودند
 lang: fa-IR
 dir_attr: rtl
-description: '<span dir="ltr" lang="en">AAJ</span> ۲۰۲۶ از زبان اریک وهرلی: در اوت ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر ۱۶۰۰ فوتی Central Buttress (III 5.7) را روی رخ شمالی آرچز پیک در North Cascades گشودند.'
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان اریک وهرلی: در اوت ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر ۱۶۰۰ فوتی Central Buttress (III 5.7) را روی رخ شمالی آرچز پیک در North Cascades گشودند."
 date: 2026-10-01 08:58:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217378-1779548463.jpg
   alt: پشت‌بند مرکزی روی رخ شمالی آرچز پیک
-  caption: 'Central Buttress (۱٬۶۰۰ فوت، III 5.7) روی آرچز پیک، معروف به Little J-Berg به‌خاطر شباهت به Johannesburg Mountain، تقریباً خط افق چپ این عکس است. عکس: <span dir="ltr" lang="en">Jason Griffith.'</span>
+  caption: "Central Buttress (۱٬۶۰۰ فوت، III 5.7) روی آرچز پیک، معروف به Little J-Berg به‌خاطر شباهت به Johannesburg Mountain، تقریباً خط افق چپ این عکس است. عکس: <span dir=\"ltr\" lang=\"en\">Jason Griffith</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-arches-peak-central-buttress/aaj-13201217378-1779548463.jpg
 ---
 

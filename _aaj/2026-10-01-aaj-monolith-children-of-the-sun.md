@@ -3,7 +3,7 @@ layout: aaj
 title: مونولیت، رخ شمال‌شرقی، Children of the Sun
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از ماکسیمیلیان بارلرین: گشودن مسیر ۱۹۸۸ با کیکو تاناکا و آزاد کردن Children of the Sun (۱۴ طول، VI 5.13-) روی مونولیت در رشته‌کوه ویند ریور.'
+description: "گزارش AAJ از ماکسیمیلیان بارلرین: گشودن مسیر ۱۹۸۸ با کیکو تاناکا و آزاد کردن Children of the Sun (۱۴ طول، VI 5.13-) روی مونولیت در رشته‌کوه ویند ریور."
 date: 2026-10-01 09:03:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217383-1779797954.jpg
   alt: خط Children of the Sun روی رخ شمال‌شرقی مونولیت
-  caption: 'خط Children of the Sun (۱۴ طول، VI 5.13-) روی رخ شمال‌شرقی مونولیت. مسیر سال ۲۰۲۲ کمک‌ابزاری گشوده شد و دو سال بعد همهٔ طول‌ها آزاد شد. عکس: <span dir="ltr" lang="en">Maximilian Barlerin.'</span>
+  caption: "خط Children of the Sun (۱۴ طول، VI 5.13-) روی رخ شمال‌شرقی مونولیت. مسیر سال ۲۰۲۲ کمک‌ابزاری گشوده شد و دو سال بعد همهٔ طول‌ها آزاد شد. عکس: <span dir=\"ltr\" lang=\"en\">Maximilian Barlerin</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-monolith-children-of-the-sun/aaj-13201217383-1779797954.jpg
 ---
 

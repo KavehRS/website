@@ -3,7 +3,7 @@ layout: aaj
 title: سیتادل، پشت‌بند شرقی، Babies’ First Big Wall
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از کامرون جاردل: با ونسان لاپوآنت در ژوئن ۲۰۲۵ مسیر Babies’ First Big Wall (۶۰۰ متر، 5.10 A2) را روی پشت‌بند شرقی سیتادل در کیچاتنا گشودند.'
+description: "گزارش AAJ از کامرون جاردل: با ونسان لاپوآنت در ژوئن ۲۰۲۵ مسیر Babies’ First Big Wall (۶۰۰ متر، 5.10 A2) را روی پشت‌بند شرقی سیتادل در کیچاتنا گشودند."
 date: 2026-10-01 09:05:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217385-1779893351.jpg
   alt: پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall
-  caption: 'پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall (۶۰۰ متر، 5.10 A2). ونسان لاپوآنت و کامرون جاردل مسیر جدید را از ۱۲ ژوئن ۲۰۲۵ تا اتصال به مسیر پشت‌بند شرقی (<span dir="ltr" lang="en">Black-Embick-Graber-Long</span>، ۱۹۷۶) رفتند. عکس: <span dir="ltr" lang="en">Cameron Jardell.'</span>
+  caption: "پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall (۶۰۰ متر، 5.10 A2). ونسان لاپوآنت و کامرون جاردل مسیر جدید را از ۱۲ ژوئن ۲۰۲۵ تا اتصال به مسیر پشت‌بند شرقی (<span dir=\"ltr\" lang=\"en\">Black-Embick-Graber-Long</span>، ۱۹۷۶) رفتند. عکس: <span dir=\"ltr\" lang=\"en\">Cameron Jardell</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-citadel-babies-first-big-wall/aaj-13201217385-1779893351.jpg
 ---
 

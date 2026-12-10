@@ -1,6 +1,7 @@
 {% comment %}
 Build an absolute AAJ media URL from site.data.aaj_media_host.base_url.
 Inputs: include.path = "<date>-<slug>/<file>" OR include.slug + include.file
+Falls back to page.aaj_slug / page path when include.slug is empty (Jekyll include quirk).
 {% endcomment %}
 {% assign aaj_host = site.data.aaj_media_host.base_url | default: "https://alpinschool.github.io/aaj-media" | strip %}
 {% assign aaj_host_len = aaj_host | size | minus: 1 %}
@@ -8,9 +9,11 @@ Inputs: include.path = "<date>-<slug>/<file>" OR include.slug + include.file
 {% if aaj_host_last == "/" %}
   {% assign aaj_host = aaj_host | slice: 0, aaj_host_len %}
 {% endif %}
-{% if include.path %}
+{% if include.path and include.path != empty %}
   {% assign aaj_rel = include.path | strip | replace_first: "/", "" %}
 {% else %}
-  {% assign aaj_rel = include.slug | append: "/" | append: include.file %}
+  {% assign aaj_slug_part = include.slug | default: page.aaj_slug | default: page.path | split: '/' | last | replace: '.md', '' | replace: '.markdown', '' %}
+  {% assign aaj_file_part = include.file | strip %}
+  {% assign aaj_rel = aaj_slug_part | append: "/" | append: aaj_file_part %}
 {% endif %}
 {{ aaj_host }}/{{ aaj_rel }}

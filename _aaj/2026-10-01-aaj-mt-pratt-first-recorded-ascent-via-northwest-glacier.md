@@ -3,7 +3,7 @@ layout: aaj
 title: پرات، اولین صعود ثبت‌شده از <span dir="ltr" lang="en">Northwest Glacier</span>؛ کسل‌مانتین، رخ شمالی
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از تورین هوگ: اولین صعود ثبت‌شدهٔ پرات از <span dir="ltr" lang="en">Northwest Glacier</span> و دومین صعود کسل‌مانتین از رخ شمالی، مه ۲۰۲۵ روی کلاهک یخی استیکین.'
+description: "گزارش AAJ از تورین هوگ: اولین صعود ثبت‌شدهٔ پرات از <span dir=\"ltr\" lang=\"en\">Northwest Glacier</span> و دومین صعود کسل‌مانتین از رخ شمالی، مه ۲۰۲۵ روی کلاهک یخی استیکین."
 date: 2026-10-01 09:12:00 +0330
 tags:
 - aaj
@@ -24,7 +24,7 @@ translation_of:
 image:
   file: aaj-13201217392-01.jpg
   alt: کسل‌مانتین از شرق
-  caption: 'کسل‌مانتین (حدود ۷۳۳۳ فوت) از شرق. عکس: <span dir="ltr" lang="en">John Scurlock.'</span>
+  caption: "کسل‌مانتین (حدود ۷۳۳۳ فوت) از شرق. عکس: <span dir=\"ltr\" lang=\"en\">John Scurlock</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-pratt-first-recorded-ascent-via-northwest-glacier/aaj-13201217392-01.jpg
 ---
 

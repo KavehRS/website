@@ -3,7 +3,7 @@ layout: aaj
 title: قلهٔ <span dir="ltr">A-112</span>، یال شمالی
 lang: fa-IR
 dir_attr: rtl
-description: 'گزارش AAJ از بنجامین لیبر: با دوین ویلسون در ۳ سپتامبر ۲۰۲۴ اولین صعود یال شمالی قلهٔ <span dir="ltr">A-112</span> (۱۰۵۱۵ فوت) در رشته‌کوه هیز.'
+description: "گزارش AAJ از بنجامین لیبر: با دوین ویلسون در ۳ سپتامبر ۲۰۲۴ اولین صعود یال شمالی قلهٔ <span dir=\"ltr\">A-112</span> (۱۰۵۱۵ فوت) در رشته‌کوه هیز."
 date: 2026-10-01 09:11:00 +0330
 tags:
 - aaj
@@ -24,8 +24,8 @@ translation_of:
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217391-01.jpg
-  alt: بنجامین لیبر روی قلهٔ <span dir="ltr">A-112</span>
-  caption: 'بنجامین لیبر روی قلهٔ <span dir="ltr">A-112</span>. پشت، یال جنوب‌غرب به هیز (<span dir="ltr" lang="en">Mt. Hayes</span>) می‌رود. عکس: <span dir="ltr" lang="en">Devin Wilson.'</span>
+  alt: "بنجامین لیبر روی قلهٔ <span dir=\"ltr\">A-112</span>"
+  caption: "بنجامین لیبر روی قلهٔ <span dir=\"ltr\">A-112</span>. پشت، یال جنوب‌غرب به هیز (<span dir=\"ltr\" lang=\"en\">Mt. Hayes</span>) می‌رود. عکس: <span dir=\"ltr\" lang=\"en\">Devin Wilson</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-peak-a-112-north-ridge/aaj-13201217391-01.jpg
 ---
 

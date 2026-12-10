@@ -3,7 +3,7 @@ layout: aaj
 title: جانی شافر و ویلسون کاتبرث Northwest Passage را آزاد کردند و The Living Stone را گشودند
 lang: fa-IR
 dir_attr: rtl
-description: '<span dir="ltr" lang="en">AAJ</span> ۲۰۲۶ از زبان ویلسون کاتبرث: با جانی شافر مسیر Northwest Passage را آزاد کردند و The Living Stone (۱۸۰۰ فوت، ۱۰ طول، 5.13 R) را روی رخ شمال‌شرقی هوکر گشودند.'
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان ویلسون کاتبرث: با جانی شافر مسیر Northwest Passage را آزاد کردند و The Living Stone (۱۸۰۰ فوت، ۱۰ طول، 5.13 R) را روی رخ شمال‌شرقی هوکر گشودند."
 date: 2026-10-01 09:01:00 +0330
 tags:
 - aaj
@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217381-1779654146.jpg
   alt: ویلسون کاتبرث سرطناب طول پنج The Living Stone
-  caption: 'ویلسون کاتبرث سرطناب طول پنج The Living Stone روی رخ شمال‌شرقی هوکر. سه سفر عمیق به رشته‌کوه ویند ریور (<span dir="ltr" lang="en">Wind River Range</span>) طول کشید تا مسیر ده‌طوله گشوده و آزاد شود. عکس: <span dir="ltr" lang="en">Leo Houlding.'</span>
+  caption: "ویلسون کاتبرث سرطناب طول پنج The Living Stone روی رخ شمال‌شرقی هوکر. سه سفر عمیق به رشته‌کوه ویند ریور (<span dir=\"ltr\" lang=\"en\">Wind River Range</span>) طول کشید تا مسیر ده‌طوله گشوده و آزاد شود. عکس: <span dir=\"ltr\" lang=\"en\">Leo Houlding</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-hooker-living-stone/aaj-13201217381-1779654146.jpg
 ---
 
