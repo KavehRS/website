@@ -1,30 +1,29 @@
 ---
-layout: aaj
-title: رولف لارسون و اریک وهرلی رخ جنوبی دیپ‌تاپ را گشودند
+layout: post
+title: "رولف لارسون و اریک وهرلی رخ جنوبی دیپ‌تاپ را گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان اریک وهرلی: در سپتامبر ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر South Face/Rib (III 5.8) را روی رخ جنوبی ۱۲۰۰ فوتی دیپ‌تاپ گشودند."
 date: 2026-10-01 08:59:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - واشنگتن
 - کسکیدز
-region: واشنگتن، کسکیدز
+region: "واشنگتن، کسکیدز"
 aaj_slug: 2026-10-01-aaj-dip-top-south-face
 aaj_id: '13201217379'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217379
-original_title: Dip Top Peak, South Face
+original_title: "Dip Top Peak, South Face"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/dip-top-peak-south-face/
   lang: en
-  title: Dip Top Peak, South Face
+  title: "Dip Top Peak, South Face"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217379-1779549132.jpg
-  alt: مسیر South Face/Rib روی رخ جنوبی دیپ‌تاپ
+  alt: "مسیر South Face/Rib روی رخ جنوبی دیپ‌تاپ"
   caption: "South Face/Rib Route (III 5.8) اولین مسیر ثبت‌شدهٔ رخ جنوبی دیپ‌تاپ در Alpine Lakes Wilderness است. عکس: <span dir=\"ltr\" lang=\"en\">Martin Bravenboer</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-dip-top-south-face/aaj-13201217379-1779549132.jpg
 ---

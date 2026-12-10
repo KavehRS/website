@@ -122,7 +122,7 @@
   }
 
   function normalizeKind(value) {
-    if (value === 'personal' || value === 'mountaineering') return value;
+    if (value === 'personal' || value === 'mountaineering' || value === 'american-alpine-journal') return value;
     return KIND_ALL;
   }
 

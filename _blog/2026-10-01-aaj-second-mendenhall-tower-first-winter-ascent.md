@@ -1,27 +1,26 @@
 ---
-layout: aaj
-title: دومین برج مندنهال، اولین صعود زمستانی
+layout: post
+title: "دومین برج مندنهال، اولین صعود زمستانی"
 lang: fa-IR
 dir_attr: rtl
 description: "گزارش AAJ از دیلن میلر: اولین صعود زمستانی دومین برج مندنهال (<span dir=\"ltr\" lang=\"en\">Midget</span>، WI2 M2) در فوریهٔ ۲۰۲۵، و تکرار <span dir=\"ltr\" lang=\"en\">Butter Snickers</span> روی برج ششم."
 date: 2026-10-01 09:07:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - یخ‌نوردی
 - آلاسکا
-region: آلاسکا، کوه‌های ساحلی
+region: "آلاسکا، کوه‌های ساحلی"
 aaj_slug: 2026-10-01-aaj-second-mendenhall-tower-first-winter-ascent
 aaj_id: '13201217387'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217387
-original_title: <span dir="ltr" lang="en">Second Mendenhall Tower</span>, First Winter Ascent
+original_title: "<span dir=\"ltr\" lang=\"en\">Second Mendenhall Tower</span>, First Winter Ascent"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/second-mendenhall-tower-first-winter-ascent/
   lang: en
-  title: <span dir="ltr" lang="en">Second Mendenhall Tower</span>, First Winter Ascent
+  title: "<span dir=\"ltr\" lang=\"en\">Second Mendenhall Tower</span>, First Winter Ascent"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217387-01.jpg
   alt: "دومین برج مندنهال معروف به <span dir=\"ltr\" lang=\"en\">Midget</span>"

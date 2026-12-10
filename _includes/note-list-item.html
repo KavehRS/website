@@ -3,14 +3,20 @@ One note row: label + Jalali date, title link, optional description.
 Pass: post=<document>
 {% endcomment %}
 {% include note-label.html post=include.post %}
-{% if note_label == "Mountaineering" %}
+{% if note_label == "American Alpine Journal" %}
+  {% assign note_kind_attr = "american-alpine-journal" %}
+{% elsif note_label == "Mountaineering" %}
   {% assign note_kind_attr = "mountaineering" %}
 {% else %}
   {% assign note_kind_attr = "personal" %}
 {% endif %}
 <li data-note-kind="{{ note_kind_attr }}">
   <div class="note-meta">
+    {% if note_label == "American Alpine Journal" or note_label == "Mountaineering" or note_label == "Personal note" %}
+    <span dir="ltr" lang="en">{{ note_label }}</span>
+    {% else %}
     <span>{{ note_label }}</span>
+    {% endif %}
     {% if include.post.date %}
     <time datetime="{{ include.post.date | date_to_xmlschema }}">{% include jalali-date.html date=include.post.date %}</time>
     {% endif %}

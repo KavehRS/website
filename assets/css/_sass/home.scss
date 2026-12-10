@@ -390,8 +390,7 @@ html[data-theme="dark"] .theme-icon-moon { display: none; }
   font-weight: 600;
 }
 
-.library-attribution,
-.aaj-rights {
+.library-attribution {
   margin: 1rem 0 1.5rem;
   padding: 0.85rem 1rem;
   border: 1px solid var(--line);
@@ -399,19 +398,6 @@ html[data-theme="dark"] .theme-icon-moon { display: none; }
   background: var(--bg-alt);
   font-size: 0.92rem;
   line-height: 1.75;
-}
-
-.aaj-hub-count {
-  color: var(--muted, #666);
-  font-size: 0.95rem;
-}
-
-.aaj-list .aaj-region,
-.aaj-list .aaj-tag {
-  display: inline-block;
-  margin-inline-start: 0.35rem;
-  font-size: 0.85rem;
-  color: var(--muted, #666);
 }
 
 /* Notes hub filter */

@@ -1,28 +1,27 @@
 ---
-layout: aaj
-title: ننانا، <span dir="ltr" lang="en">Ketamine Arête</span> و <span dir="ltr" lang="en">No Guides Allowed</span>
+layout: post
+title: "ننانا، <span dir=\"ltr\" lang=\"en\">Ketamine Arête</span> و <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span>"
 lang: fa-IR
 dir_attr: rtl
 description: "گزارش AAJ از ایتن برکلند: گشودن <span dir=\"ltr\" lang=\"en\">Ketamine Arête</span> (۱۳۰۰ فوت، IV 5.10c) و <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span> روی ننانا در هیز، تابستان ۲۰۲۵، با بالین میلر، تریستان اودونوهیو و جولی کاستا."
 date: 2026-10-01 09:09:00 +0330
 tags:
-- aaj
-- آلپینیسم
+- "American Alpine Journal"
 - سنگ‌نوردی
 - آلاسکا
 - هیز
-region: آلاسکا، هیز
+region: "آلاسکا، هیز"
 aaj_slug: 2026-10-01-aaj-nenana-mountain-ketamine-arete-and-no-guides-allowed
 aaj_id: '13201217389'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217389
-original_title: Nenana Mountain, <span dir="ltr" lang="en">Ketamine Arête</span> and <span dir="ltr" lang="en">No Guides Allowed</span>
+original_title: "Nenana Mountain, <span dir=\"ltr\" lang=\"en\">Ketamine Arête</span> and <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span>"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/nenana-mountain-ketamine-arete-and-no-guides-allowed/
   lang: en
-  title: Nenana Mountain, <span dir="ltr" lang="en">Ketamine Arête</span> and <span dir="ltr" lang="en">No Guides Allowed</span>
+  title: "Nenana Mountain, <span dir=\"ltr\" lang=\"en\">Ketamine Arête</span> and <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span>"
   site: American Alpine Journal
-  kind: گزارش American Alpine Journal
+  kind: "گزارش American Alpine Journal"
 image:
   file: aaj-13201217389-01.jpg
   alt: "خط مسیر <span dir=\"ltr\" lang=\"en\">No Guides Allowed</span> روی <span dir=\"ltr\" lang=\"en\">Relaxation Spire</span>"
