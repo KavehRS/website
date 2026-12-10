@@ -1,0 +1,11 @@
+# Public base URL for Alpinschool/aaj-media GitHub Pages (AAJ article photographs).
+# Change this single value if the repo name or Pages host/path changes.
+# No trailing slash.
+# Intended default once the owner creates and enables the repo:
+base_url: "https://alpinschool.github.io/aaj-media"
+
+# Path layout under that base (do not change without migrating the media repo):
+#   {{ base_url }}/<date>-<slug>/<filename>
+# Example:
+#   https://alpinschool.github.io/aaj-media/2026-10-01-aaj-sir-duk-west-shoulder/aaj-13201217320-1760729454.jpg
+repo: "Alpinschool/aaj-media"

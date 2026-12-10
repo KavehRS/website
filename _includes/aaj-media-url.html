@@ -1,0 +1,16 @@
+{% comment %}
+Build an absolute AAJ media URL from site.data.aaj_media_host.base_url.
+Inputs: include.path = "<date>-<slug>/<file>" OR include.slug + include.file
+{% endcomment %}
+{% assign aaj_host = site.data.aaj_media_host.base_url | default: "https://alpinschool.github.io/aaj-media" | strip %}
+{% assign aaj_host_len = aaj_host | size | minus: 1 %}
+{% assign aaj_host_last = aaj_host | slice: aaj_host_len, 1 %}
+{% if aaj_host_last == "/" %}
+  {% assign aaj_host = aaj_host | slice: 0, aaj_host_len %}
+{% endif %}
+{% if include.path %}
+  {% assign aaj_rel = include.path | strip | replace_first: "/", "" %}
+{% else %}
+  {% assign aaj_rel = include.slug | append: "/" | append: include.file %}
+{% endif %}
+{{ aaj_host }}/{{ aaj_rel }}

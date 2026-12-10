@@ -11,6 +11,7 @@ last_modified_at: 2026-12-07
 
 <h1>یادداشت‌ها</h1>
 <p>یادداشت‌های شخصی، گزارش‌های صعود، سنگ‌نوردی و یخ‌نوردی، و یادداشت‌های فارسی اسکی کوهستان (کوهنوردی با اسکی) و بهمن‌شناسی اینجا در یک فهرست هستند.</p>
+<p>ترجمه‌های فارسی گزارش‌های <span dir="ltr" lang="en">American Alpine Journal</span> در فهرستی جدا آمده‌اند: <a href="{{ '/aaj/' | relative_url }}">آمریکن آلپاین ژورنال</a>.</p>
 {% include hub-filter.html toolname="filter_notes" tooldescription="Filter notes and climb reports listed on this page by title or summary text." %}
 <p id="notes-period-heading" class="notes-period-heading" aria-live="polite"></p>
 <ol class="note-list" data-hub-list data-notes-periods>
