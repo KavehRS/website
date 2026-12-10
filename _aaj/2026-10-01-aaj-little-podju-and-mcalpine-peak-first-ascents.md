@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "لیتل‌پوجو و مک‌آلپاین، اولین صعودها"
+title: لیتل‌پوجو و مک‌آلپاین، اولین صعودها
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از جودا هنکینز: با تراویس پاول در ژوئن ۲۰۲۵ اولین صعود شناخت‌شدهٔ لیتل‌پوجو، تکرار Big Ramp، و اولین صعود Peak ۶۶۵۰ فوت که مک‌آلپاین نامیدند."
+description: 'گزارش AAJ از جودا هنکینز: با تراویس پاول در ژوئن ۲۰۲۵ اولین صعود شناخت‌شدهٔ لیتل‌پوجو، تکرار Big Ramp، و اولین صعود Peak ۶۶۵۰ فوت که مک‌آلپاین نامیدند.'
 date: 2026-10-01 09:10:00 +0330
-tags: [aaj, آلپینیسم, آلاسکا, چوگاچ]
-region: "آلاسکا، چوگاچ"
-aaj_slug: "2026-10-01-aaj-little-podju-and-mcalpine-peak-first-ascents"
-aaj_id: "13201217390"
+tags:
+- aaj
+- آلپینیسم
+- آلاسکا
+- چوگاچ
+region: آلاسکا، چوگاچ
+aaj_slug: 2026-10-01-aaj-little-podju-and-mcalpine-peak-first-ascents
+aaj_id: '13201217390'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217390"
-original_title: "Little Podju and McAlpine Peak, First Ascents"
+source_url: https://publications.americanalpineclub.org/articles/13201217390
+original_title: Little Podju and McAlpine Peak, First Ascents
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/little-podju-and-mcalpine-peak-first-ascents/"
+  url: https://americanalpineclub.org/publications/aaj/little-podju-and-mcalpine-peak-first-ascents/
   lang: en
-  title: "Little Podju and McAlpine Peak, First Ascents"
+  title: Little Podju and McAlpine Peak, First Ascents
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217390-01.jpg"
-  alt: "رخ غربی لیتل‌پوجو از Big Ramp"
-  caption: "رخ غربی لیتل‌پوجو از Big Ramp. عکس: Joda Hankins."
+  file: aaj-13201217390-01.jpg
+  alt: رخ غربی لیتل‌پوجو از Big Ramp
+  caption: 'رخ غربی لیتل‌پوجو از Big Ramp. عکس: Joda Hankins.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-little-podju-and-mcalpine-peak-first-ascents/aaj-13201217390-01.jpg
 ---
 
 آلاسکا، کوه‌های چوگاچ (<span dir="ltr" lang="en">Chugach Mountains</span>) · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

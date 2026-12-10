@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "رولف لارسون و اریک وهرلی پشت‌بند مرکزی را روی رخ شمالی آرچز پیک گشودند"
+title: رولف لارسون و اریک وهرلی پشت‌بند مرکزی را روی رخ شمالی آرچز پیک گشودند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان اریک وهرلی: در اوت ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر ۱۶۰۰ فوتی Central Buttress (III 5.7) را روی رخ شمالی آرچز پیک در North Cascades گشودند."
+description: 'AAJ ۲۰۲۶ از زبان اریک وهرلی: در اوت ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر ۱۶۰۰ فوتی Central Buttress (III 5.7) را روی رخ شمالی آرچز پیک در North Cascades گشودند.'
 date: 2026-10-01 08:58:00 +0330
-tags: [aaj, آلپینیسم, واشنگتن, کسکیدز]
-region: "واشنگتن، کسکیدز شمالی"
-aaj_slug: "2026-10-01-aaj-arches-peak-central-buttress"
-aaj_id: "13201217378"
+tags:
+- aaj
+- آلپینیسم
+- واشنگتن
+- کسکیدز
+region: واشنگتن، کسکیدز شمالی
+aaj_slug: 2026-10-01-aaj-arches-peak-central-buttress
+aaj_id: '13201217378'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217378"
-original_title: "Arches Peak, North Face, Central Buttress"
+source_url: https://publications.americanalpineclub.org/articles/13201217378
+original_title: Arches Peak, North Face, Central Buttress
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/arches-peak-north-face-central-buttress/"
+  url: https://americanalpineclub.org/publications/aaj/arches-peak-north-face-central-buttress/
   lang: en
-  title: "Arches Peak, North Face, Central Buttress"
+  title: Arches Peak, North Face, Central Buttress
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217378-1779548463.jpg"
-  alt: "پشت‌بند مرکزی روی رخ شمالی آرچز پیک"
-  caption: "Central Buttress (۱٬۶۰۰ فوت، III 5.7) روی آرچز پیک، معروف به Little J-Berg به‌خاطر شباهت به Johannesburg Mountain، تقریباً خط افق چپ این عکس است. عکس: Jason Griffith."
+  file: aaj-13201217378-1779548463.jpg
+  alt: پشت‌بند مرکزی روی رخ شمالی آرچز پیک
+  caption: 'Central Buttress (۱٬۶۰۰ فوت، III 5.7) روی آرچز پیک، معروف به Little J-Berg به‌خاطر شباهت به Johannesburg Mountain، تقریباً خط افق چپ این عکس است. عکس: Jason Griffith.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-arches-peak-central-buttress/aaj-13201217378-1779548463.jpg
 ---
 
 برای هرکس که از ایزی‌پس (<span dir="ltr" lang="en">Easy Pass</span>) بالا بیاید، رخ شمالی چشمگیر آرچز پیک (<span dir="ltr" lang="en">Arches Peak</span>، ۷٬۹۴۵ فوت، <span dir="ltr">۴۸.۵۵۹۵۴۵، −۱۲۰.۸۵۳۴۲۵</span>)—که به‌خاطر شباهت ساختاری به یوهانسبورگ‌مانتین (<span dir="ltr" lang="en">Johannesburg Mountain</span>) ۱۲ مایلی جنوب‌غرب، با مهر <span dir="ltr" lang="en">Little J-Berg</span> صدا می‌شود—سه پشت‌بند اصلی دارد که جلب توجه می‌کند. ۳ اوت، رولف لارسون (<span dir="ltr" lang="en">Rolf Larson</span>) و من آنچه را که احتمالاً اولین مسیر روی پشت‌بند مرکزی و برجسته‌ترین است گشودیم.

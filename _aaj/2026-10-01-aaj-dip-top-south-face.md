@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "رولف لارسون و اریک وهرلی رخ جنوبی دیپ‌تاپ را گشودند"
+title: رولف لارسون و اریک وهرلی رخ جنوبی دیپ‌تاپ را گشودند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان اریک وهرلی: در سپتامبر ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر South Face/Rib (III 5.8) را روی رخ جنوبی ۱۲۰۰ فوتی دیپ‌تاپ گشودند."
+description: 'AAJ ۲۰۲۶ از زبان اریک وهرلی: در سپتامبر ۲۰۲۵ رولف لارسون و اریک وهرلی مسیر South Face/Rib (III 5.8) را روی رخ جنوبی ۱۲۰۰ فوتی دیپ‌تاپ گشودند.'
 date: 2026-10-01 08:59:00 +0330
-tags: [aaj, آلپینیسم, واشنگتن, کسکیدز]
-region: "واشنگتن، کسکیدز"
-aaj_slug: "2026-10-01-aaj-dip-top-south-face"
-aaj_id: "13201217379"
+tags:
+- aaj
+- آلپینیسم
+- واشنگتن
+- کسکیدز
+region: واشنگتن، کسکیدز
+aaj_slug: 2026-10-01-aaj-dip-top-south-face
+aaj_id: '13201217379'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217379"
-original_title: "Dip Top Peak, South Face"
+source_url: https://publications.americanalpineclub.org/articles/13201217379
+original_title: Dip Top Peak, South Face
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/dip-top-peak-south-face/"
+  url: https://americanalpineclub.org/publications/aaj/dip-top-peak-south-face/
   lang: en
-  title: "Dip Top Peak, South Face"
+  title: Dip Top Peak, South Face
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217379-1779549132.jpg"
-  alt: "مسیر South Face/Rib روی رخ جنوبی دیپ‌تاپ"
-  caption: "South Face/Rib Route (III 5.8) اولین مسیر ثبت‌شدهٔ رخ جنوبی دیپ‌تاپ در Alpine Lakes Wilderness است. عکس: Martin Bravenboer."
+  file: aaj-13201217379-1779549132.jpg
+  alt: مسیر South Face/Rib روی رخ جنوبی دیپ‌تاپ
+  caption: 'South Face/Rib Route (III 5.8) اولین مسیر ثبت‌شدهٔ رخ جنوبی دیپ‌تاپ در Alpine Lakes Wilderness است. عکس: Martin Bravenboer.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-dip-top-south-face/aaj-13201217379-1779549132.jpg
 ---
 
 دیپ‌تاپ (<span dir="ltr" lang="en">Dip Top Peak</span>، ۷٬۲۹۱ فوت، <span dir="ltr">۴۷.۵۸۲۹۲، −۱۲۱.۱۸۲۷۹</span>) روی خط‌الرأس ناهموار میان حوضه‌های <span dir="ltr" lang="en">Deception Creek</span> و <span dir="ltr" lang="en">Foss River</span> نشسته (شمال قلهٔ برج‌مانند <span dir="ltr" lang="en">Mt. Daniel</span>، جنوب دریاچهٔ اینستاگرامی‌شدهٔ <span dir="ltr" lang="en">Jade Lake</span>) و جنبهٔ جنوبی پیچیده‌ای دارد که دیر از چشم آلپینیست‌ها دور مانده بود. ۲۷ سپتامبر رولف لارسون (<span dir="ltr" lang="en">Rolf Larson</span>) و من از برش <span dir="ltr" lang="en">Tonga Ridge–Deception Creek</span> به این رخ بکر نزدیک شدیم؛ تمرین کلاسیک کسکیدزی در بوته‌زنی و جهت‌یابی سخت.

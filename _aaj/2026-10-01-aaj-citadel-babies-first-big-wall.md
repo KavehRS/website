@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "سیتادل، پشت‌بند شرقی، Babies’ First Big Wall"
+title: سیتادل، پشت‌بند شرقی، Babies’ First Big Wall
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از کامرون جاردل: با ونسان لاپوآنت در ژوئن ۲۰۲۵ مسیر Babies’ First Big Wall (۶۰۰ متر، 5.10 A2) را روی پشت‌بند شرقی سیتادل در کیچاتنا گشودند."
+description: 'گزارش AAJ از کامرون جاردل: با ونسان لاپوآنت در ژوئن ۲۰۲۵ مسیر Babies’ First Big Wall (۶۰۰ متر، 5.10 A2) را روی پشت‌بند شرقی سیتادل در کیچاتنا گشودند.'
 date: 2026-10-01 09:05:00 +0330
-tags: [aaj, آلپینیسم, آلاسکا, کیچاتنا]
-region: "آلاسکا، کیچاتنا"
-aaj_slug: "2026-10-01-aaj-citadel-babies-first-big-wall"
-aaj_id: "13201217385"
+tags:
+- aaj
+- آلپینیسم
+- آلاسکا
+- کیچاتنا
+region: آلاسکا، کیچاتنا
+aaj_slug: 2026-10-01-aaj-citadel-babies-first-big-wall
+aaj_id: '13201217385'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217385"
-original_title: "The Citadel, East Buttress, Babies’ First Big Wall"
+source_url: https://publications.americanalpineclub.org/articles/13201217385
+original_title: The Citadel, East Buttress, Babies’ First Big Wall
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/the-citadel-east-buttress-babies-first-big-wall/"
+  url: https://americanalpineclub.org/publications/aaj/the-citadel-east-buttress-babies-first-big-wall/
   lang: en
-  title: "The Citadel, East Buttress, Babies’ First Big Wall"
+  title: The Citadel, East Buttress, Babies’ First Big Wall
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217385-1779893351.jpg"
-  alt: "پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall"
-  caption: "پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall (۶۰۰ متر، 5.10 A2). ونسان لاپوآنت و کامرون جاردل مسیر جدید را از ۱۲ تا ۱۶ ژوئن ۲۰۲۵ تا اتصال به مسیر پشت‌بند شرقی (Black-Embick-Graber-Long، ۱۹۷۶) رفتند. عکس: Cameron Jardell."
+  file: aaj-13201217385-1779893351.jpg
+  alt: پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall
+  caption: 'پشت‌بند شرقی سیتادل با خط Babies’ First Big Wall (۶۰۰ متر، 5.10 A2). ونسان لاپوآنت و کامرون جاردل مسیر جدید را از ۱۲ تا ۱۶ ژوئن ۲۰۲۵ تا اتصال به مسیر پشت‌بند شرقی (Black-Embick-Graber-Long، ۱۹۷۶) رفتند. عکس: Cameron Jardell.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-citadel-babies-first-big-wall/aaj-13201217385-1779893351.jpg
 ---
 
 آلاسکا، آلاسکا رنج، کوه‌های کیچاتنا (<span dir="ltr" lang="en">Kichatna Mountains</span>) · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

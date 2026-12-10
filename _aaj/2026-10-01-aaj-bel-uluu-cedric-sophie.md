@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "هنری بیزو و گابریل فاوا نقطهٔ سدریک و سوفی را بالای یخچال بل‌اولو گرفتند"
+title: هنری بیزو و گابریل فاوا نقطهٔ سدریک و سوفی را بالای یخچال بل‌اولو گرفتند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان هنری بیزو: در اوت ۲۰۲۵ هنری بیزو و گابریل فاوا رخ شرقی یخی ۲۵۰ متری را تا سدریک و سوفی (نقطهٔ ۵۰۹۰ متر، D+) در درهٔ بل‌اولو صعود کردند."
+description: 'AAJ ۲۰۲۶ از زبان هنری بیزو: در اوت ۲۰۲۵ هنری بیزو و گابریل فاوا رخ شرقی یخی ۲۵۰ متری را تا سدریک و سوفی (نقطهٔ ۵۰۹۰ متر، D+) در درهٔ بل‌اولو صعود کردند.'
 date: 2026-10-01 08:45:00 +0330
-tags: [aaj, آلپینیسم, قرقیزستان, پامیر]
-region: "قرقیزستان، پامیر"
-aaj_slug: "2026-10-01-aaj-bel-uluu-cedric-sophie"
-aaj_id: "13201217365"
+tags:
+- aaj
+- آلپینیسم
+- قرقیزستان
+- پامیر
+region: قرقیزستان، پامیر
+aaj_slug: 2026-10-01-aaj-bel-uluu-cedric-sophie
+aaj_id: '13201217365'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217365"
-original_title: "Bel Uluu Valley, Cédric and Sophie (Point 5,090)"
+source_url: https://publications.americanalpineclub.org/articles/13201217365
+original_title: Bel Uluu Valley, Cédric and Sophie (Point 5,090)
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/bel-uluu-valley-cedric-and-sophie-point-5090/"
+  url: https://americanalpineclub.org/publications/aaj/bel-uluu-valley-cedric-and-sophie-point-5090/
   lang: en
-  title: "Bel Uluu Valley, Cédric and Sophie (Point 5,090)"
+  title: Bel Uluu Valley, Cédric and Sophie (Point 5,090)
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217365-1762607599.jpg"
-  alt: "هنری بیزو روی سدریک و سوفی رو به تاجیکستان"
-  caption: "هنری بیزو روی سدریک و سوفی (نقطهٔ ۵٬۰۹۰ متر)، نگاه به غرب به تاجیکستان. قلهٔ بلند راست کورژنفسکایا (۷٬۱۰۵ متر) است، سومین قلهٔ بلند پامیر. عکس: Gabriel Fava."
+  file: aaj-13201217365-1762607599.jpg
+  alt: هنری بیزو روی سدریک و سوفی رو به تاجیکستان
+  caption: 'هنری بیزو روی سدریک و سوفی (نقطهٔ ۵٬۰۹۰ متر)، نگاه به غرب به تاجیکستان. قلهٔ بلند راست کورژنفسکایا (۷٬۱۰۵ متر) است، سومین قلهٔ بلند پامیر. عکس: Gabriel Fava.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-bel-uluu-cedric-sophie/aaj-13201217365-1762607599.jpg
 ---
 
 از ۵ تا ۲۰ اوت، همراه گابریل فاوا (<span dir="ltr" lang="en">Gabriel Fava</span>)—دوست و راهنمایی از آرژانتین—به یخچال بل‌اولو (<span dir="ltr" lang="en">Bel Uluu</span>) در بخش غربی ترنس‌آلای، غرب قلهٔ لنین برگشتم. سال ۲۰۱۹ با نیکولای توت‌میانین (<span dir="ltr" lang="en">Nikolay Totmyanin</span>، روسیه) اولین صعود شناخته‌شده بالای این یخچال را گرفتیم؛ مسیری که <span dir="ltr" lang="fr">Espérance</span> نامیدیم (نگاه کنید به <span dir="ltr" lang="en">AAJ 2020</span>). این اکسپدیشن ۲۰۲۵ را با گابریل برای یکی از چهار قلهٔ بالای ۵٬۰۰۰ متر که بر یخچال بل‌اولو مسلط‌اند سازمان دادم.

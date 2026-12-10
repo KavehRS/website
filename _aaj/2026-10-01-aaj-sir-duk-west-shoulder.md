@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "فن یوپنگ، تونگ جانگهاو و شو هونگ تا شانهٔ غربی سیر دوک رسیدند و برگشتند"
+title: فن یوپنگ، تونگ جانگهاو و شو هونگ تا شانهٔ غربی سیر دوک رسیدند و برگشتند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در نوامبر ۲۰۲۴ سه نفر از یال جنوب‌غربی سیر دوک (۶۶۱۴ متر) تا شانهٔ غربی (۶۵۹۱ متر، TD M5) رفتند و به‌خاطر برف پودری قله را نگرفتند."
+description: 'AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در نوامبر ۲۰۲۴ سه نفر از یال جنوب‌غربی سیر دوک (۶۶۱۴ متر) تا شانهٔ غربی (۶۵۹۱ متر، TD M5) رفتند و به‌خاطر برف پودری قله را نگرفتند.'
 date: 2026-10-01 08:00:00 +0330
-tags: [aaj, آلپینیسم, تبت, چین]
-region: "تبت، چین"
-aaj_slug: "2026-10-01-aaj-sir-duk-west-shoulder"
-aaj_id: "13201217320"
+tags:
+- aaj
+- آلپینیسم
+- تبت
+- چین
+region: تبت، چین
+aaj_slug: 2026-10-01-aaj-sir-duk-west-shoulder
+aaj_id: '13201217320'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217320"
-original_title: "Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder"
+source_url: https://publications.americanalpineclub.org/articles/13201217320
+original_title: Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/sir-duk-golden-dragon-southwest-ridge-to-west-shoulder/"
+  url: https://americanalpineclub.org/publications/aaj/sir-duk-golden-dragon-southwest-ridge-to-west-shoulder/
   lang: en
-  title: "Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder"
+  title: Sir Duk (Golden Dragon), Southwest Ridge to West Shoulder
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217320-1760729454.jpg"
-  alt: "سیر دوک از جنوب‌شرق؛ مسیرهای ۲۰۰۰ و ۲۰۲۴"
-  caption: "سیر دوک از جنوب‌شرق. (۱) صعود ۲۰۲۴ تا شانهٔ غربی. (۲) صعود ۲۰۰۰ از یال جنوبی، اولین صعود کوه ۶٬۶۱۴ متری. مسیر قلهٔ ۲۰۰۹ از رخ جنوب‌جنوب‌غربی پشت مسیر ۲ پنهان است. عکس: Fan Rui."
+  file: aaj-13201217320-1760729454.jpg
+  alt: سیر دوک از جنوب‌شرق؛ مسیرهای ۲۰۰۰ و ۲۰۲۴
+  caption: 'سیر دوک از جنوب‌شرق. (۱) صعود ۲۰۲۴ تا شانهٔ غربی. (۲) صعود ۲۰۰۰ از یال جنوبی، اولین صعود کوه ۶٬۶۱۴ متری. مسیر قلهٔ ۲۰۰۹ از رخ جنوب‌جنوب‌غربی پشت مسیر ۲ پنهان است. عکس: Fan Rui.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-sir-duk-west-shoulder/aaj-13201217320-1760729454.jpg
 ---
 
 سیر دوک (<span dir="ltr" lang="en">Sir Duk</span> / <span dir="ltr" lang="en">Golden Dragon Peak</span>، ۶٬۶۱۴ متر روی نقشهٔ دِشِنگ) هرمی خوش‌فرم در درهٔ <span dir="ltr" lang="en">Langbu Qu</span> است؛ مختصات <span dir="ltr">۳۰°۱۸′۱۳.۵۰″N، ۹۰°۲۸′۴۴.۱۱″E</span>. این دره سومین دره به‌سمت جنوب‌غرب قلهٔ ۷٬۱۶۲ متری <span dir="ltr" lang="en">Nyanchen Thanglha I</span> (اصلی) است، حدود ۹۵ کیلومتر شمال‌غرب لهاسا.

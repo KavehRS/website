@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "لیو جون‌فو و وانگ شوای دومین صعود مانامچو را از رخ و یال جنوب‌غربی گرفتند"
+title: لیو جون‌فو و وانگ شوای دومین صعود مانامچو را از رخ و یال جنوب‌غربی گرفتند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ لیو جون‌فو و وانگ شوای مسیر ۷۰۰ متری M5 AI2 را روی رخ و یال جنوب‌غربی مانامچو گشودند."
+description: 'AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ لیو جون‌فو و وانگ شوای مسیر ۷۰۰ متری M5 AI2 را روی رخ و یال جنوب‌غربی مانامچو گشودند.'
 date: 2026-10-01 08:03:00 +0330
-tags: [aaj, آلپینیسم, تبت, چین]
-region: "تبت، چین"
-aaj_slug: "2026-10-01-aaj-manamcho-southwest-ridge"
-aaj_id: "13201217323"
+tags:
+- aaj
+- آلپینیسم
+- تبت
+- چین
+region: تبت، چین
+aaj_slug: 2026-10-01-aaj-manamcho-southwest-ridge
+aaj_id: '13201217323'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217323"
-original_title: "Manamcho, Southwest Ridge and Face"
+source_url: https://publications.americanalpineclub.org/articles/13201217323
+original_title: Manamcho, Southwest Ridge and Face
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/manamcho-southwest-ridge-and-face/"
+  url: https://americanalpineclub.org/publications/aaj/manamcho-southwest-ridge-and-face/
   lang: en
-  title: "Manamcho, Southwest Ridge and Face"
+  title: Manamcho, Southwest Ridge and Face
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217323-1760988454.jpg"
-  alt: "کاجاچیاو و مانامچو از شمال‌غرب روی درهٔ مانام"
-  caption: "کاجاچیاو (چپ) و مانامچو از شمال‌غرب روی درهٔ مانام. مسیر اولین صعود مانامچو (Fowler-Ramsden، ۲۰۰۷) روبه‌دوربین است. مسیر ۲۰۲۴ رخ و یال جنوب‌غربی نزدیک خط افق راست است. عکس: Lai Xingzhu."
+  file: aaj-13201217323-1760988454.jpg
+  alt: کاجاچیاو و مانامچو از شمال‌غرب روی درهٔ مانام
+  caption: 'کاجاچیاو (چپ) و مانامچو از شمال‌غرب روی درهٔ مانام. مسیر اولین صعود مانامچو (Fowler-Ramsden، ۲۰۰۷) روبه‌دوربین است. مسیر ۲۰۲۴ رخ و یال جنوب‌غربی نزدیک خط افق راست است. عکس: Lai Xingzhu.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-manamcho-southwest-ridge/aaj-13201217323-1760988454.jpg
 ---
 
 سال ۲۰۰۵ میک فاولر (<span dir="ltr" lang="en">Mick Fowler</span>) و کریس واتس (<span dir="ltr" lang="en">Chris Watts</span>) اولین صعود کاجاچیاو (<span dir="ltr" lang="en">Kajaqiao</span>، ۶٬۴۴۷ متر) را گرفتند؛ قله‌ای تماشایی جنوب روستای <span dir="ltr" lang="en">Tatse</span> در درهٔ <span dir="ltr" lang="en">Lhari</span>. دو عضو همان اکسپدیشن، فیل آموس (<span dir="ltr" lang="en">Phil Amos</span>) و آدام توماس (<span dir="ltr" lang="en">Adam Thomas</span>)، مانامچو (<span dir="ltr" lang="en">Manamcho</span>) را تلاش کردند؛ کوهی بکر شبیه ماترهورن در جنوب‌غرب (۶٬۲۶۴ متر، <span dir="ltr">۳۰°۲۹′۴۵.۴۲″N، ۹۳°۲۷′۴۱.۱۰″E</span>). تا ۵٬۸۸۰ متر GPS روی یال شمال‌غربی رفتند و هوا بد شد و برگشتند (نگاه کنید به <span dir="ltr" lang="en">AAJ 2006</span>). فاولر برای مانامچو برگشت و سال ۲۰۰۷ با پل رَمزدن (<span dir="ltr" lang="en">Paul Ramsden</span>) اولین صعود را از یال شمال‌غربی گرفت (<span dir="ltr" lang="en">AAJ 2008</span>).

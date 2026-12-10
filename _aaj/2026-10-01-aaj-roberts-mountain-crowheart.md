@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "لوئیس ادن و هیث رولند Crowheart را روی رخ شمال‌شرقی رابرتس آزاد کردند"
+title: لوئیس ادن و هیث رولند Crowheart را روی رخ شمال‌شرقی رابرتس آزاد کردند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان هیث رولند: در اوت ۲۰۲۵ لوئیس ادن و هیث رولند مسیر ۱۳۰۰ فوتی Crowheart (IV 5.12) را روی رخ شمال‌شرقی رابرتس آزاد کردند."
+description: 'AAJ ۲۰۲۶ از زبان هیث رولند: در اوت ۲۰۲۵ لوئیس ادن و هیث رولند مسیر ۱۳۰۰ فوتی Crowheart (IV 5.12) را روی رخ شمال‌شرقی رابرتس آزاد کردند.'
 date: 2026-10-01 09:00:00 +0330
-tags: [aaj, آلپینیسم, وایومینگ, ویند ریور]
-region: "وایومینگ، ویند ریور"
-aaj_slug: "2026-10-01-aaj-roberts-mountain-crowheart"
-aaj_id: "13201217380"
+tags:
+- aaj
+- آلپینیسم
+- وایومینگ
+- ویند ریور
+region: وایومینگ، ویند ریور
+aaj_slug: 2026-10-01-aaj-roberts-mountain-crowheart
+aaj_id: '13201217380'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217380"
-original_title: "Roberts Mountain, Northeast Face, Crowheart"
+source_url: https://publications.americanalpineclub.org/articles/13201217380
+original_title: Roberts Mountain, Northeast Face, Crowheart
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/roberts-mountain-northeast-face-crowheart/"
+  url: https://americanalpineclub.org/publications/aaj/roberts-mountain-northeast-face-crowheart/
   lang: en
-  title: "Roberts Mountain, Northeast Face, Crowheart"
+  title: Roberts Mountain, Northeast Face, Crowheart
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217380-1779644304.jpg"
-  alt: "خط ۱۳۰۰ فوتی Crowheart روی رابرتس"
-  caption: "خط ۱٬۳۰۰ فوتی Crowheart (IV 5.12) روی رخ شمال‌شرقی رابرتس. عکس: Heath Rowland."
+  file: aaj-13201217380-1779644304.jpg
+  alt: خط ۱۳۰۰ فوتی Crowheart روی رابرتس
+  caption: 'خط ۱٬۳۰۰ فوتی Crowheart (IV 5.12) روی رخ شمال‌شرقی رابرتس. عکس: Heath Rowland.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-roberts-mountain-crowheart/aaj-13201217380-1779644304.jpg
 ---
 
 ۲۳ اوت لوئیس ادن (<span dir="ltr" lang="en">Louis Aden</span>) و من تلاش چندساله برای گشودن خطی تازه روی رخ شمال‌شرقی کم‌بازدید و دورافتادهٔ رابرتس (<span dir="ltr" lang="en">Roberts Mountain</span>، ۱۲٬۷۷۴ فوت، <span dir="ltr">۴۲.۹۱۸۵۵، −۱۰۹.۲۹۱۶۵</span>) را تمام کردیم؛ چند مایل شمال هوکر و موسِمبیاه در بخش مرکزی رشته‌کوه ویند ریور.

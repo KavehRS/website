@@ -1,27 +1,33 @@
 ---
 layout: aaj
-title: "ننانا، Ketamine Arête و No Guides Allowed"
+title: ننانا، Ketamine Arête و No Guides Allowed
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از ایتن برکلند: گشودن Ketamine Arête (۱۳۰۰ فوت، IV 5.10c) و No Guides Allowed روی ننانا در هیز، تابستان ۲۰۲۵، با بالین میلر، تریستان اودونوهیو و جولی کاستا."
+description: 'گزارش AAJ از ایتن برکلند: گشودن Ketamine Arête (۱۳۰۰ فوت، IV 5.10c) و No Guides Allowed روی ننانا در هیز، تابستان ۲۰۲۵، با بالین میلر، تریستان اودونوهیو و جولی کاستا.'
 date: 2026-10-01 09:09:00 +0330
-tags: [aaj, آلپینیسم, سنگ‌نوردی, آلاسکا, هیز]
-region: "آلاسکا، هیز"
-aaj_slug: "2026-10-01-aaj-nenana-mountain-ketamine-arete-and-no-guides-allowed"
-aaj_id: "13201217389"
+tags:
+- aaj
+- آلپینیسم
+- سنگ‌نوردی
+- آلاسکا
+- هیز
+region: آلاسکا، هیز
+aaj_slug: 2026-10-01-aaj-nenana-mountain-ketamine-arete-and-no-guides-allowed
+aaj_id: '13201217389'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217389"
-original_title: "Nenana Mountain, Ketamine Arête and No Guides Allowed"
+source_url: https://publications.americanalpineclub.org/articles/13201217389
+original_title: Nenana Mountain, Ketamine Arête and No Guides Allowed
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/nenana-mountain-ketamine-arete-and-no-guides-allowed/"
+  url: https://americanalpineclub.org/publications/aaj/nenana-mountain-ketamine-arete-and-no-guides-allowed/
   lang: en
-  title: "Nenana Mountain, Ketamine Arête and No Guides Allowed"
+  title: Nenana Mountain, Ketamine Arête and No Guides Allowed
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217389-01.jpg"
-  alt: "خط مسیر No Guides Allowed روی Relaxation Spire"
-  caption: "خط مسیر No Guides Allowed روی Relaxation Spire. عکس: Ethan Berkeland."
+  file: aaj-13201217389-01.jpg
+  alt: خط مسیر No Guides Allowed روی Relaxation Spire
+  caption: 'خط مسیر No Guides Allowed روی Relaxation Spire. عکس: Ethan Berkeland.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-nenana-mountain-ketamine-arete-and-no-guides-allowed/aaj-13201217389-01.jpg
 ---
 
 آلاسکا، آلاسکا رنج، رشته‌کوه هیز · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

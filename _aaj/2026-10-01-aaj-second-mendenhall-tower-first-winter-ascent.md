@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "دومین برج مندنهال، اولین صعود زمستانی"
+title: دومین برج مندنهال، اولین صعود زمستانی
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از دیلن میلر: اولین صعود زمستانی دومین برج مندنهال (Midget، WI2 M2) در فوریهٔ ۲۰۲۵، و تکرار Butter Snickers روی برج ششم."
+description: 'گزارش AAJ از دیلن میلر: اولین صعود زمستانی دومین برج مندنهال (Midget، WI2 M2) در فوریهٔ ۲۰۲۵، و تکرار Butter Snickers روی برج ششم.'
 date: 2026-10-01 09:07:00 +0330
-tags: [aaj, آلپینیسم, یخ‌نوردی, آلاسکا]
-region: "آلاسکا، کوه‌های ساحلی"
-aaj_slug: "2026-10-01-aaj-second-mendenhall-tower-first-winter-ascent"
-aaj_id: "13201217387"
+tags:
+- aaj
+- آلپینیسم
+- یخ‌نوردی
+- آلاسکا
+region: آلاسکا، کوه‌های ساحلی
+aaj_slug: 2026-10-01-aaj-second-mendenhall-tower-first-winter-ascent
+aaj_id: '13201217387'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217387"
-original_title: "Second Mendenhall Tower, First Winter Ascent"
+source_url: https://publications.americanalpineclub.org/articles/13201217387
+original_title: Second Mendenhall Tower, First Winter Ascent
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/second-mendenhall-tower-first-winter-ascent/"
+  url: https://americanalpineclub.org/publications/aaj/second-mendenhall-tower-first-winter-ascent/
   lang: en
-  title: "Second Mendenhall Tower, First Winter Ascent"
+  title: Second Mendenhall Tower, First Winter Ascent
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217387-01.jpg"
-  alt: "دومین برج مندنهال معروف به Midget"
-  caption: "دومین برج مندنهال (معروف به Midget). عکس: Dylan Stuart."
+  file: aaj-13201217387-01.jpg
+  alt: دومین برج مندنهال معروف به Midget
+  caption: 'دومین برج مندنهال (معروف به Midget). عکس: Dylan Stuart.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-second-mendenhall-tower-first-winter-ascent/aaj-13201217387-01.jpg
 ---
 
 آلاسکا، کوه‌های ساحلی، Boundary Ranges · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "تونگ های‌جون و وانگ یونگ‌پنگ اولین صعود چوچه‌پو را از رخ شمال‌شرقی گرفتند"
+title: تونگ های‌جون و وانگ یونگ‌پنگ اولین صعود چوچه‌پو را از رخ شمال‌شرقی گرفتند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در اوت ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ چوچه‌پو را از رخ شمال‌شرقی (۷۰۰ متر، D+ M4 AI3 ۷۵°) صعود کردند."
+description: 'AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در اوت ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ چوچه‌پو را از رخ شمال‌شرقی (۷۰۰ متر، D+ M4 AI3 ۷۵°) صعود کردند.'
 date: 2026-10-01 08:01:00 +0330
-tags: [aaj, آلپینیسم, تبت, چین]
-region: "تبت، چین"
-aaj_slug: "2026-10-01-aaj-chuchepo-northeast-face"
-aaj_id: "13201217321"
+tags:
+- aaj
+- آلپینیسم
+- تبت
+- چین
+region: تبت، چین
+aaj_slug: 2026-10-01-aaj-chuchepo-northeast-face
+aaj_id: '13201217321'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217321"
-original_title: "Chuchepo, First Ascent, via Northeast Face"
+source_url: https://publications.americanalpineclub.org/articles/13201217321
+original_title: Chuchepo, First Ascent, via Northeast Face
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/chuchepo-first-ascent-via-northeast-face/"
+  url: https://americanalpineclub.org/publications/aaj/chuchepo-first-ascent-via-northeast-face/
   lang: en
-  title: "Chuchepo, First Ascent, via Northeast Face"
+  title: Chuchepo, First Ascent, via Northeast Face
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217321-1760986743.jpg"
-  alt: "رخ شمال‌شرقی چوچه‌پو در سایه"
-  caption: "چوچه‌پو (۶٬۶۱۳ یا ۶٬۶۵۰ متر) با رخ شمال‌شرقی، صعودشده در اوت ۲۰۲۴، در سایه. عکس: Tong Haijun / Wang Yongpeng."
+  file: aaj-13201217321-1760986743.jpg
+  alt: رخ شمال‌شرقی چوچه‌پو در سایه
+  caption: 'چوچه‌پو (۶٬۶۱۳ یا ۶٬۶۵۰ متر) با رخ شمال‌شرقی، صعودشده در اوت ۲۰۲۴، در سایه. عکس: Tong Haijun / Wang Yongpeng.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-chuchepo-northeast-face/aaj-13201217321-1760986743.jpg
 ---
 
 نینچن تانگلا شرق (<span dir="ltr" lang="en">Nyanchen Tanglha East</span>) پهنهٔ بزرگی از قله‌های ۶٬۰۰۰ متری بکر است؛ بعضی‌شان چشمگیرند. در بخش جنوب‌غربی، جنوب درهٔ <span dir="ltr" lang="en">Niwu</span>، ننانگ (<span dir="ltr" lang="en">Nenang</span>، ۶٬۸۷۰ متر) دومین قلهٔ بلند نینچن تانگلا شرق و بلندترین قلهٔ بکر آن است. (بلندترین، سپو کانگری ۶٬۹۵۶ متری در بخش شمال‌غرب، سال ۲۰۰۲ با اکسپدیشن آمریکایی صعود شد.) تنها تلاش شناخته‌شده روی ننانگ سال ۲۰۰۷ بود: تیم آنگلو–آمریکایی از جنوب تا ۶٬۵۷۰ متر روی یال جنوب‌شرقی رسید.

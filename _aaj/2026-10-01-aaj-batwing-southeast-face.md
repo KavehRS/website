@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، رخ جنوب‌شرقی و صعودهای دیگر"
+title: بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، رخ جنوب‌شرقی و صعودهای دیگر
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از روبز پریش: با ایلای استورم در مه ۲۰۲۵ رخ جنوب‌شرقی قلهٔ ۹۰۲۰ فوتی را رفتند و بت‌وینگ نامیدند؛ The Handicapped Ramp روی بالچن ناتمام ماند."
+description: 'گزارش AAJ از روبز پریش: با ایلای استورم در مه ۲۰۲۵ رخ جنوب‌شرقی قلهٔ ۹۰۲۰ فوتی را رفتند و بت‌وینگ نامیدند؛ The Handicapped Ramp روی بالچن ناتمام ماند.'
 date: 2026-10-01 09:04:00 +0330
-tags: [aaj, آلپینیسم, آلاسکا, هیز]
-region: "آلاسکا، هیز"
-aaj_slug: "2026-10-01-aaj-batwing-southeast-face"
-aaj_id: "13201217384"
+tags:
+- aaj
+- آلپینیسم
+- آلاسکا
+- هیز
+region: آلاسکا، هیز
+aaj_slug: 2026-10-01-aaj-batwing-southeast-face
+aaj_id: '13201217384'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217384"
-original_title: "The Batwing (Peak 9,020’), Southeast Face, and Other Climbs"
+source_url: https://publications.americanalpineclub.org/articles/13201217384
+original_title: The Batwing (Peak 9,020’), Southeast Face, and Other Climbs
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/the-batwing-peak-9020-southeast-face-and-other-climbs/"
+  url: https://americanalpineclub.org/publications/aaj/the-batwing-peak-9020-southeast-face-and-other-climbs/
   lang: en
-  title: "The Batwing (Peak 9,020’), Southeast Face, and Other Climbs"
+  title: The Batwing (Peak 9,020’), Southeast Face, and Other Climbs
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217384-1779826364.jpg"
-  alt: "ایلای استورم روی یال قلهٔ بت‌وینگ"
-  caption: "ایلای استورم روی یال قلهٔ بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، بعد از صعود رخ جنوب‌شرقی. عکس: Robes Parrish."
+  file: aaj-13201217384-1779826364.jpg
+  alt: ایلای استورم روی یال قلهٔ بت‌وینگ
+  caption: 'ایلای استورم روی یال قلهٔ بت‌وینگ (قلهٔ ۹۰۲۰ فوت)، بعد از صعود رخ جنوب‌شرقی. عکس: Robes Parrish.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-batwing-southeast-face/aaj-13201217384-1779826364.jpg
 ---
 
 آلاسکا، رشته‌کوه هیز (<span dir="ltr" lang="en">Hayes Range</span>) · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

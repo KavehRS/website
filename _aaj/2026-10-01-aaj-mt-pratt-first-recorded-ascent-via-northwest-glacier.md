@@ -1,27 +1,31 @@
 ---
 layout: aaj
-title: "پرات، اولین صعود ثبت‌شده از Northwest Glacier؛ کسل‌مانتین، رخ شمالی"
+title: پرات، اولین صعود ثبت‌شده از Northwest Glacier؛ کسل‌مانتین، رخ شمالی
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از تورین هوگ: اولین صعود ثبت‌شدهٔ پرات از Northwest Glacier و دومین صعود کسل‌مانتین از رخ شمالی، مه ۲۰۲۵ روی کلاهک یخی استیکین."
+description: 'گزارش AAJ از تورین هوگ: اولین صعود ثبت‌شدهٔ پرات از Northwest Glacier و دومین صعود کسل‌مانتین از رخ شمالی، مه ۲۰۲۵ روی کلاهک یخی استیکین.'
 date: 2026-10-01 09:12:00 +0330
-tags: [aaj, آلپینیسم, آلاسکا]
-region: "آلاسکا، کوه‌های ساحلی"
-aaj_slug: "2026-10-01-aaj-mt-pratt-first-recorded-ascent-via-northwest-glacier"
-aaj_id: "13201217392"
+tags:
+- aaj
+- آلپینیسم
+- آلاسکا
+region: آلاسکا، کوه‌های ساحلی
+aaj_slug: 2026-10-01-aaj-mt-pratt-first-recorded-ascent-via-northwest-glacier
+aaj_id: '13201217392'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217392"
-original_title: "Mt. Pratt, First Recorded Ascent, via Northwest Glacier; Castle Mountain, North Face"
+source_url: https://publications.americanalpineclub.org/articles/13201217392
+original_title: Mt. Pratt, First Recorded Ascent, via Northwest Glacier; Castle Mountain, North Face
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/mt-pratt-first-recorded-ascent-via-northwest-glacier-castle-mountain-north-face/"
+  url: https://americanalpineclub.org/publications/aaj/mt-pratt-first-recorded-ascent-via-northwest-glacier-castle-mountain-north-face/
   lang: en
-  title: "Mt. Pratt, First Recorded Ascent, via Northwest Glacier; Castle Mountain, North Face"
+  title: Mt. Pratt, First Recorded Ascent, via Northwest Glacier; Castle Mountain, North Face
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217392-01.jpg"
-  alt: "کسل‌مانتین از شرق"
-  caption: "کسل‌مانتین (حدود ۷۳۳۳ فوت) از شرق. عکس: John Scurlock."
+  file: aaj-13201217392-01.jpg
+  alt: کسل‌مانتین از شرق
+  caption: 'کسل‌مانتین (حدود ۷۳۳۳ فوت) از شرق. عکس: John Scurlock.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-pratt-first-recorded-ascent-via-northwest-glacier/aaj-13201217392-01.jpg
 ---
 
 آلاسکا، کوه‌های ساحلی، کلاهک یخی استیکین (<span dir="ltr" lang="en">Stikine Ice Cap</span>) · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷

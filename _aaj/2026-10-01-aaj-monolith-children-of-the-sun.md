@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "مونولیت، رخ شمال‌شرقی، Children of the Sun"
+title: مونولیت، رخ شمال‌شرقی، Children of the Sun
 lang: fa-IR
 dir_attr: rtl
-description: "گزارش AAJ از ماکسیمیلیان بارلرین: گشودن مسیر ۱۹۸۸ با کیکو تاناکا و آزاد کردن Children of the Sun (۱۴ طول، VI 5.13-) روی مونولیت در رشته‌کوه ویند ریور."
+description: 'گزارش AAJ از ماکسیمیلیان بارلرین: گشودن مسیر ۱۹۸۸ با کیکو تاناکا و آزاد کردن Children of the Sun (۱۴ طول، VI 5.13-) روی مونولیت در رشته‌کوه ویند ریور.'
 date: 2026-10-01 09:03:00 +0330
-tags: [aaj, آلپینیسم, وایومینگ, ویند ریور]
-region: "وایومینگ، ویند ریور"
-aaj_slug: "2026-10-01-aaj-monolith-children-of-the-sun"
-aaj_id: "13201217383"
+tags:
+- aaj
+- آلپینیسم
+- وایومینگ
+- ویند ریور
+region: وایومینگ، ویند ریور
+aaj_slug: 2026-10-01-aaj-monolith-children-of-the-sun
+aaj_id: '13201217383'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217383"
-original_title: "The Monolith, Northeast Face, Children of the Sun"
+source_url: https://publications.americanalpineclub.org/articles/13201217383
+original_title: The Monolith, Northeast Face, Children of the Sun
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/"
+  url: https://americanalpineclub.org/publications/aaj/the-monolith-northeast-face-children-of-the-sun/
   lang: en
-  title: "The Monolith, Northeast Face, Children of the Sun"
+  title: The Monolith, Northeast Face, Children of the Sun
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217383-1779797954.jpg"
-  alt: "خط Children of the Sun روی رخ شمال‌شرقی مونولیت"
-  caption: "خط Children of the Sun (۱۴ طول، VI 5.13-) روی رخ شمال‌شرقی مونولیت. مسیر سال ۲۰۲۲ کمک‌ابزاری گشوده شد و دو سال بعد همهٔ طول‌ها آزاد شد. عکس: Maximilian Barlerin."
+  file: aaj-13201217383-1779797954.jpg
+  alt: خط Children of the Sun روی رخ شمال‌شرقی مونولیت
+  caption: 'خط Children of the Sun (۱۴ طول، VI 5.13-) روی رخ شمال‌شرقی مونولیت. مسیر سال ۲۰۲۲ کمک‌ابزاری گشوده شد و دو سال بعد همهٔ طول‌ها آزاد شد. عکس: Maximilian Barlerin.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-monolith-children-of-the-sun/aaj-13201217383-1779797954.jpg
 ---
 
 وایومینگ، رشته‌کوه ویند ریور (<span dir="ltr" lang="en">Wind River Range</span>) · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷، شماره ۱۳۹

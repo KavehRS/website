@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی گشودند"
+title: تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی گشودند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی (۸۰۰ متر، D+ M3 AI3 ۷۵°) صعود کردند."
+description: 'AAJ ۲۰۲۶ از زبان شیا ژونگمینگ: در سپتامبر ۲۰۲۴ تونگ های‌جون و وانگ یونگ‌پنگ جیونگموداژی را از رخ شمال‌غربی (۸۰۰ متر، D+ M3 AI3 ۷۵°) صعود کردند.'
 date: 2026-10-01 08:02:00 +0330
-tags: [aaj, آلپینیسم, تبت, چین]
-region: "تبت، چین"
-aaj_slug: "2026-10-01-aaj-jiongmudazhi-northwest-face"
-aaj_id: "13201217322"
+tags:
+- aaj
+- آلپینیسم
+- تبت
+- چین
+region: تبت، چین
+aaj_slug: 2026-10-01-aaj-jiongmudazhi-northwest-face
+aaj_id: '13201217322'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217322"
-original_title: "Jiongmudazhi, First Ascent, via Northwest Face"
+source_url: https://publications.americanalpineclub.org/articles/13201217322
+original_title: Jiongmudazhi, First Ascent, via Northwest Face
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/jiongmudazhi-first-ascent-via-northwest-face/"
+  url: https://americanalpineclub.org/publications/aaj/jiongmudazhi-first-ascent-via-northwest-face/
   lang: en
-  title: "Jiongmudazhi, First Ascent, via Northwest Face"
+  title: Jiongmudazhi, First Ascent, via Northwest Face
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217322-1760987921.jpg"
-  alt: "رخ شمال‌غربی جیونگموداژی و خط اولین صعود"
-  caption: "رخ شمال‌غربی جیونگموداژی (۶٬۵۹۰ متر) و خط اولین صعود در سپتامبر ۲۰۲۴. عکس: Tong Haijun / Wang Yongpeng."
+  file: aaj-13201217322-1760987921.jpg
+  alt: رخ شمال‌غربی جیونگموداژی و خط اولین صعود
+  caption: 'رخ شمال‌غربی جیونگموداژی (۶٬۵۹۰ متر) و خط اولین صعود در سپتامبر ۲۰۲۴. عکس: Tong Haijun / Wang Yongpeng.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-jiongmudazhi-northwest-face/aaj-13201217322-1760987921.jpg
 ---
 
 کمتر از یک ماه بعد از صعود چوچه‌پو، تونگ های‌جون (<span dir="ltr" lang="en">Tong Haijun</span>) و وانگ یونگ‌پنگ (<span dir="ltr" lang="en">Wang Yongpeng</span>) در سپتامبر ۲۰۲۴ به منطقه برگشتند تا اولین صعود جیونگموداژی (<span dir="ltr" lang="en">Jiongmudazhi</span>، ۶٬۵۹۰ متر، <span dir="ltr">۳۰°۱۷′۳۶.۷۴″N، ۹۳°۴۶′۵۰.۵۵″E</span>) را بگیرند. جیونگموداژی ۳۵ کیلومتر شمال‌شمال‌غرب دریاچهٔ باسونگ (<span dir="ltr" lang="en">Basong Lake</span>) است، در سرشاخهٔ غربی درهٔ <span dir="ltr" lang="en">Lamayalung</span>. در <span dir="ltr" lang="en">AAJ 2007</span> با عکس آمده، اما هیچ تلاش شناخته‌شده‌ای روی آن ثبت نشده بود.

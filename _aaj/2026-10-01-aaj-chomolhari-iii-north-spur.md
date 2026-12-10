@@ -1,27 +1,33 @@
 ---
 layout: aaj
-title: "هی لانگ، لیو یانگ و سونگ یوان‌چنگ اولین صعود چومولاری ۳ را از اسپور شمالی گرفتند"
+title: هی لانگ، لیو یانگ و سونگ یوان‌چنگ اولین صعود چومولاری ۳ را از اسپور شمالی گرفتند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان هی لانگ: در ژوئیهٔ ۲۰۲۵ هی لانگ، لیو یانگ و سونگ یوان‌چنگ مسیر ۱۴۰۰ متری The Shining Wall (AI2 M5 برف ۷۰°) را روی اسپور شمالی چومولاری ۳ گشودند."
+description: 'AAJ ۲۰۲۶ از زبان هی لانگ: در ژوئیهٔ ۲۰۲۵ هی لانگ، لیو یانگ و سونگ یوان‌چنگ مسیر ۱۴۰۰ متری The Shining Wall (AI2 M5 برف ۷۰°) را روی اسپور شمالی چومولاری ۳ گشودند.'
 date: 2026-10-01 08:44:00 +0330
-tags: [aaj, آلپینیسم, تبت, بوتان, هیمالیا]
-region: "تبت / بوتان"
-aaj_slug: "2026-10-01-aaj-chomolhari-iii-north-spur"
-aaj_id: "13201217364"
+tags:
+- aaj
+- آلپینیسم
+- تبت
+- بوتان
+- هیمالیا
+region: تبت / بوتان
+aaj_slug: 2026-10-01-aaj-chomolhari-iii-north-spur
+aaj_id: '13201217364'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217364"
-original_title: "Chomolhari III, First Ascent, via North Spur"
+source_url: https://publications.americanalpineclub.org/articles/13201217364
+original_title: Chomolhari III, First Ascent, via North Spur
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/chomolhari-iii-first-ascent-via-north-spur/"
+  url: https://americanalpineclub.org/publications/aaj/chomolhari-iii-first-ascent-via-north-spur/
   lang: en
-  title: "Chomolhari III, First Ascent, via North Spur"
+  title: Chomolhari III, First Ascent, via North Spur
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217364-1762447277.jpg"
-  alt: "نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳"
-  caption: "نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳. این پلهٔ پایانی را از برف تقریباً قائم سمت راست دور زدند. عکس: Zhang Chengxin."
+  file: aaj-13201217364-1762447277.jpg
+  alt: نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳
+  caption: 'نزدیک بالای بند سنگی دوم اسپور شمالی چومولاری ۳. این پلهٔ پایانی را از برف تقریباً قائم سمت راست دور زدند. عکس: Zhang Chengxin.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-chomolhari-iii-north-spur/aaj-13201217364-1762447277.jpg
 ---
 
 چومولاری ۳ (<span dir="ltr" lang="en">Chomolhari III</span>، ۶٬۷۰۶ متر، <span dir="ltr">۲۷°۵۱′۱۱.۷۳″N، ۸۹°۱۸′۲.۲۴″E</span>) روی مرز چین و بوتان، اولین‌بار فوریهٔ ۲۰۲۵ با تلاش فو یونگ‌پنگ (<span dir="ltr" lang="en">Fu Youngpeng</span>) و لیو یانگ (<span dir="ltr" lang="en">Liu Yang</span>) از چین روبه‌رو شد. تا ۶٬۰۰۰ متر روی اسپور شمالی رسیدند، اما باد سرد و تند مجبورشان کرد پایین بیایند. لیو در ژوئیه با سونگ یوان‌چنگ (<span dir="ltr" lang="en">Song Yuancheng</span>) و من برگشت، به امید شرایط تابستانی بهتر.

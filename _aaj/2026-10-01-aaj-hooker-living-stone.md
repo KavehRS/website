@@ -1,27 +1,32 @@
 ---
 layout: aaj
-title: "جانی شافر و ویلسون کاتبرث Northwest Passage را آزاد کردند و The Living Stone را گشودند"
+title: جانی شافر و ویلسون کاتبرث Northwest Passage را آزاد کردند و The Living Stone را گشودند
 lang: fa-IR
 dir_attr: rtl
-description: "AAJ ۲۰۲۶ از زبان ویلسون کاتبرث: با جانی شافر مسیر Northwest Passage را آزاد کردند و The Living Stone (۱۸۰۰ فوت، ۱۰ طول، 5.13 R) را روی رخ شمال‌شرقی هوکر گشودند."
+description: 'AAJ ۲۰۲۶ از زبان ویلسون کاتبرث: با جانی شافر مسیر Northwest Passage را آزاد کردند و The Living Stone (۱۸۰۰ فوت، ۱۰ طول، 5.13 R) را روی رخ شمال‌شرقی هوکر گشودند.'
 date: 2026-10-01 09:01:00 +0330
-tags: [aaj, آلپینیسم, وایومینگ, ویند ریور]
-region: "وایومینگ، ویند ریور"
-aaj_slug: "2026-10-01-aaj-hooker-living-stone"
-aaj_id: "13201217381"
+tags:
+- aaj
+- آلپینیسم
+- وایومینگ
+- ویند ریور
+region: وایومینگ، ویند ریور
+aaj_slug: 2026-10-01-aaj-hooker-living-stone
+aaj_id: '13201217381'
 source: American Alpine Journal
-source_url: "https://publications.americanalpineclub.org/articles/13201217381"
-original_title: "Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent"
+source_url: https://publications.americanalpineclub.org/articles/13201217381
+original_title: 'Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent'
 translation_of:
-  url: "https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/"
+  url: https://americanalpineclub.org/publications/aaj/mt-hooker-northwest-passage-first-free-ascent-the-living-stone-first-ascent/
   lang: en
-  title: "Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent"
+  title: 'Mt. Hooker: Northwest Passage, First Free Ascent; The Living Stone, First Ascent'
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
-  file: "aaj-13201217381-1779654146.jpg"
-  alt: "ویلسون کاتبرث سرطناب طول پنج The Living Stone"
-  caption: "ویلسون کاتبرث سرطناب طول پنج The Living Stone روی رخ شمال‌شرقی هوکر. سه سفر عمیق به Wind River Range طول کشید تا مسیر ده‌طوله گشوده و آزاد شود. عکس: Leo Houlding."
+  file: aaj-13201217381-1779654146.jpg
+  alt: ویلسون کاتبرث سرطناب طول پنج The Living Stone
+  caption: 'ویلسون کاتبرث سرطناب طول پنج The Living Stone روی رخ شمال‌شرقی هوکر. سه سفر عمیق به Wind River Range طول کشید تا مسیر ده‌طوله گشوده و آزاد شود. عکس: Leo Houlding.'
+  path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-hooker-living-stone/aaj-13201217381-1779654146.jpg
 ---
 
 جانی شافر (<span dir="ltr" lang="en">Jonny Schaffer</span>) و من هر دو وقت زیادی روی هوکر (<span dir="ltr" lang="en">Mt. Hooker</span>) گذاشته‌ایم؛ جانی بیشتر برای گشودن مسیرهای آزاد تازه، من برای صعود خطوط موجود دیواره. سال ۲۰۲۴ سفری ۱۲ روزه با دو هدف با هم رفتیم. اول آزاد کردن <span dir="ltr" lang="en">Northwest Passage</span> (Hokanson-Spangler، گشوده‌شده در ۱۹۹۸ با درجهٔ <span dir="ltr">VI 5.9 A3</span>) بود که جانی سال قبل رویش وقت گذاشته بود. [این مسیر ۱۲ طوله خط مستقیمی روی رخ شمال‌غربی هوکر می‌گیرد.] روز بعد از ترک ورود، ۳۱ ژوئیه تا نقطهٔ بالای قبلی‌اش رفتیم و بالاتر ادامه دادیم؛ طول‌های باقی‌مانده را آن‌سایت تا قله بردیم و کمی بعد از نیمه‌شب تاپ‌اوت کردیم. نیمهٔ پایینی مسیر سخت بود؛ چند طول پایدار در بازهٔ <span dir="ltr">5.12+</span> تا <span dir="ltr">5.13-</span>.
