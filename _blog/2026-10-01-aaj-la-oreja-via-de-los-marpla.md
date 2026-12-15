@@ -31,18 +31,18 @@ image:
 
 آرژانتین، پاتاگونیای شمالی · سال صعود: ۲۰۲۶ · سال انتشار: ۲۰۲۶ · جلد ۶۷
 
-سال ۱۹۹۹ سنگ‌نورد سوئیسی پتر لوتی (<span dir="ltr" lang="de">Peter Luthi</span>) و آرژانتینی‌ها اندی کاسال (<span dir="ltr" lang="es">Andy Casal</span>)، مارسِلو گالگرا (<span dir="ltr" lang="es">Marcelo Galghera</span>) و لئو ویامونته (<span dir="ltr" lang="es">Leo Viamonte</span>) دو ماه درهٔ Turbio IV را کاویدند و مسیری روی دیوارهٔ بزرگ <span dir="ltr" lang="es">La Oreja</span>—آن‌وقت ناصعود—شروع کردند. دو سال بعد کاسال با خوان فانتینی (<span dir="ltr" lang="es">Juan Fantini</span>) برگشت و ۱۳ طول صعود کرد پیش از آنکه در سقوطی با متهٔ دریل مجروح شود و عقب‌نشینی کنند.
+سال ۱۹۹۹ سنگ‌نورد سوئیسی پتر لوتی (<span dir="ltr" lang="de">Peter Luthi</span>) و آرژانتینی‌ها اندی کاسال (<span dir="ltr" lang="es">Andy Casal</span>)، مارسِلو گالگرا (<span dir="ltr" lang="es">Marcelo Galghera</span>) و لئو ویامونته (<span dir="ltr" lang="es">Leo Viamonte</span>) دو ماه درهٔ <span dir="ltr" lang="es">Turbio IV</span> را کاویدند و مسیری روی دیوارهٔ بزرگ <span dir="ltr" lang="es">La Oreja</span>—آن‌وقت ناصعود—شروع کردند. دو سال بعد کاسال با خوان فانتینی (<span dir="ltr" lang="es">Juan Fantini</span>) برگشت و ۱۳ طول صعود کرد پیش از آنکه در سقوطی با متهٔ دریل مجروح شود و عقب‌نشینی کنند.
 
-سال ۲۰۱۷ آرژانتینی‌ها سبا کاردوزو (<span dir="ltr" lang="es">Seba Cardozo</span>)، استبان دِگرگوری (<span dir="ltr" lang="es">Esteban Degregori</span>)، سباستین دِ لا کروز (<span dir="ltr" lang="es">Sebastián de La Cruz</span>)، کارلوس گِرا (<span dir="ltr" lang="es">Carlos Guerra</span>) و سینتیا پرسیواتی (<span dir="ltr" lang="es">Cintia Percivati</span>)، همراه کریستال دیویس-رابینز (<span dir="ltr" lang="en">Crystal Davis-Robbins</span>) از ایالات متحده، طول ۱۳ را تمام کردند و دو طول دیگر افزودند. دِگرگوری سال ۲۰۲۵ با پائولا آلگره (<span dir="ltr" lang="es">Paula Alegre</span>) و آنه ریشتر (<span dir="ltr" lang="de">Anne Richter</span>) برگشت و سخت‌افزار کهنهٔ مسیر را عوض کرد.
+سال ۲۰۱۷ آرژانتینی‌ها سبا کاردوزو (<span dir="ltr" lang="es">Seba Cardozo</span>)، استبان دِگرگوری (<span dir="ltr" lang="es">Esteban Degregori</span>)، سباستین دِ لا کروز (<span dir="ltr" lang="es">Sebastián de La Cruz</span>)، کارلوس گِرا (<span dir="ltr" lang="es">Carlos Guerra</span>) و سینتیا پرسیواتی (<span dir="ltr" lang="es">Cintia Percivati</span>)، همراه کریستال دیویس-رابینز (<span dir="ltr" lang="en">Crystal Davis-Robbins</span>) از ایالات متحده، طول ۱۳ را تمام کردند و دو طول دیگر افزودند. دِگرگوری سال ۲۰۲۵ با پائولا آلگره (<span dir="ltr" lang="es">Paula Alegre</span>) و آنه ریشتر (<span dir="ltr" lang="de">Anne Richter</span>) برگشت و ابزار ثابت کهنهٔ مسیر را عوض کرد.
 
-سرانجام سال ۲۰۲۶ کاردوزو، دِگرگوری و دِ لا کروز از سفر ۲۰۱۷ با ایان کلاسن (<span dir="ltr" lang="es">Ian Clasen</span>)، برونو یاکوبلیس (<span dir="ltr" lang="es">Bruno Iacobellis</span>) و مارتین روسی (<span dir="ltr" lang="es">Martin Rousies</span>) برگشتند—تیمی از ۱۹ تا ۵۷ سال—و خط را تمام کردند: <span dir="ltr" lang="es">Vía de los Marpla</span> (۲۰ طول، <span dir="ltr">6c E4</span>). از بالای سنگ‌نوردی فنی، دو ساعت زمین آسان به قله رساندشان. مسیر را رپیل کردند.
+سرانجام سال ۲۰۲۶ کاردوزو، دِگرگوری و دِ لا کروز از سفر ۲۰۱۷ با ایان کلاسن (<span dir="ltr" lang="es">Ian Clasen</span>)، برونو یاکوبلیس (<span dir="ltr" lang="es">Bruno Iacobellis</span>) و مارتین روسی (<span dir="ltr" lang="es">Martin Rousies</span>) برگشتند—تیمی از ۱۹ تا ۵۷ سال—و خط را تمام کردند: <span dir="ltr" lang="es">Vía de los Marpla</span> (۲۰ طول، <span dir="ltr">6c</span> درجهٔ جدیت بریتانیایی <span dir="ltr">E4</span>؛ حمایت دشوار / ریسک بالا). از بالای سنگ‌نوردی فنی، دو ساعت زمین آسان به قله رساندشان. مسیر را رپیل کردند.
 
-یادداشت سردبیر: داستان بلندتر این صعود و عکس‌های زیاد در <span dir="ltr" lang="en">Ansilta.com</span> است.
+یادداشت سردبیر: داستان بلند‌تر این صعود و عکس‌های زیاد در <span dir="ltr" lang="en">Ansilta.com</span> است.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217482-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="خط Vía de los Marpla روی La Oreja" loading="lazy" decoding="async">
-<figcaption>خط <span dir="ltr" lang="es">Vía de los Marpla</span> (۲۰ طول) روی <span dir="ltr" lang="es">La Oreja</span>. مسیرهای دیگر نشان داده نشده. عکس: <span dir="ltr" lang="en">Expedition Photo</span>.</figcaption>
+<figcaption>خط <span dir="ltr" lang="es">Vía de los Marpla</span> (۲۰ طول) روی <span dir="ltr" lang="es">La Oreja</span>. مسیر‌های دیگر نشان داده نشده. عکس: <span dir="ltr" lang="en">Expedition Photo</span>.</figcaption>
 </figure>
 
 — مارسِلو اسکانو (<span dir="ltr" lang="es">Marcelo Scanu</span>)، آرژانتین

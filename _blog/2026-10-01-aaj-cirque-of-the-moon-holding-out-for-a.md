@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "استفانوس آپوستل Holding Out for a Hero و سه مسیر دیگر را در Cirque of the Moon گشود"
+title: "استفانوس آپوستل مسیر «در انتظار قهرمان» و سه مسیر دیگر را در Cirque of the Moon گشود"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان استفانوس آپوستل: مرداد و شهریور ۲۰۲۵ چهار مسیر نو در Cirque of the Moon رشتهٔ Wind River گشود، از جمله Holding Out for a Hero (۱٬۰۰۰ فوت، 5.12- C1)."
@@ -31,17 +31,17 @@ image:
 
 ایالات متحده، وایومینگ، رشتهٔ ویند ریور · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷
 
-در ماه‌های اوت و سپتامبر جمعاً ۲۴ روز با چهار شریک مختلف در Cirque of the Moon رشتهٔ ویند ریور (<span dir="ltr">42.75610، −109.13711</span>) گذراندم؛ مسیرهای قبلی را تکرار کردم و چهار تای نو گشودم. هر چهار مسیر از زمین صعود شد، بدون بولت، فقط با حمایت طبیعی و حمایت ایستگاه با ابزار؛ همه جز <span dir="ltr" lang="en">Holding Out for a Hero</span> آنسایت گشوده شدند.
+در ماه‌های اوت و سپتامبر جمعاً ۲۴ روز با چهار شریک مختلف در <span dir="ltr" lang="en">Cirque of the Moon</span> رشتهٔ ویند ریور (<span dir="ltr">42.75610، −109.13711</span>) گذراندم؛ مسیر‌های قبلی را تکرار کردم و چهار تای نو گشودم. هر چهار مسیر از زمین صعود شد، بدون بولت، فقط با حمایت طبیعی و حمایت ایستگاه با ابزار؛ همه جز <span dir="ltr" lang="en">Holding Out for a Hero</span> آنسایت گشوده شدند.
 
-اول دوین شناید (<span dir="ltr" lang="en">Devin Schneid</span>) و من مسیر مستقل نو روی رخ غربی <span dir="ltr" lang="en">Sumac Point</span> پایین صعود کردیم که <span dir="ltr" lang="en">Brokeback Mountain</span> نامیدیم (۶۰۰ فوت، <span dir="ltr">5.8 PG-13</span>). همراه جک لیتنر (<span dir="ltr" lang="en">Jack Leitner</span>)، <span dir="ltr" lang="en">Reginald’s Roar</span> را درست راست اضافه کردیم (۵۰۰ فوت، <span dir="ltr">5.9 PG-13</span>).
+اول دوین شناید (<span dir="ltr" lang="en">Devin Schneid</span>) و من مسیر مستقل نو روی رخ غربی <span dir="ltr" lang="en">Sumac Point</span> پایین صعود کردیم که <span dir="ltr" lang="en">Brokeback Mountain</span> نامیدیم (۶۰۰ فوت، <span dir="ltr">5.8 PG-13</span>؛ حمایت کم / ران‌اوت جدی‌تر از مسیر عادی). همراه جک لیتنر (<span dir="ltr" lang="en">Jack Leitner</span>)، <span dir="ltr" lang="en">Reginald’s Roar</span> را درست راست اضافه کردیم (۵۰۰ فوت، <span dir="ltr">5.9 PG-13</span>).
 
 بعد دوین و من واریاسیون پنج‌طوله به <span dir="ltr" lang="en">Chicken Talk</span> (۱٬۱۰۰ فوت، <span dir="ltr">5.10+</span>) صعود کردیم؛ لین ماتیس (<span dir="ltr" lang="en">Lane Mathis</span>) و داکوتا والتز (<span dir="ltr" lang="en">Dakota Walz</span>) آن را سال ۲۰۲۰ روی <span dir="ltr" lang="en">Sumac Point</span> گشوده بودند. واریاسیون ما، <span dir="ltr" lang="en">Two Left Feet</span> (۱٬۱۰۰ فوت، <span dir="ltr">5.10</span>)، دایهدرال اصلی وسط دیواره را گرفت. بعد از شاخهٔ چپ از طول دوم <span dir="ltr" lang="en">Chicken Talk</span>، سری دایهدرال—از جمله دایهدرال بزرگ چپ‌رو—و سنگ‌نوردی رخ بدون حمایت را وصل کردیم پیش از رسیدن دوباره به طول آخر <span dir="ltr" lang="en">Chicken Talk</span>.
 
-مسیر نو پایانی سمت چپ بکر رخ شرقی <span dir="ltr" lang="en">Sunset Wall</span> بالا رفت. کار از زمین، میچل استاینمن (<span dir="ltr" lang="en">Mitchell Steinman</span>) و من چهار طول اول را با طناب ثابت کردیم تا پاک و ردپوینت کنیم و سنگ‌نوردی آزاد باکیفیت یافتیم. [خط نو خیلی چپ <span dir="ltr" lang="en">Moonrise Kingdom</span> است؛ مسیر هشت‌طولهٔ ناتمامی که استاینمن و نویسنده سال ۲۰۲۴ گشودند؛ نگاه کنید به <span dir="ltr" lang="en">AAJ</span> ۲۰۲۵.] ۶ سپتامبر میچل و من هدف فلات بالا گذاشتیم، پنج طول دیگر گذشته از خطوط ثابت گشودیم، آزاد وقتی ممکن و کمک‌ابزاری وقتی لازم؛ اسلب پراکنده با اورهنگ و فلیک روی سنگی که اغلب مشکوک بود.
+مسیر نو پایانی سمت چپ بکر رخ شرقی <span dir="ltr" lang="en">Sunset Wall</span> بالا رفت. کار از زمین، میچل استاینمن (<span dir="ltr" lang="en">Mitchell Steinman</span>) و من چهار طول اول را با طناب ثابت کردیم تا پاک و ردپوینت کنیم و سنگ‌نوردی آزاد باکیفیت یافتیم. [خط نو خیلی چپ <span dir="ltr" lang="en">Moonrise Kingdom</span> است؛ مسیر هشت‌طولهٔ ناتمامی که استاینمن و نویسنده سال ۲۰۲۴ گشودند؛ نگاه کنید به <span dir="ltr" lang="en">AAJ</span> ۲۰۲۵.] ۶ سپتامبر میچل و من به‌سوی فلات بالایی هدف گرفتیم، پنج طول دیگر گذشته از خطوط ثابت گشودیم، آزاد وقتی ممکن و کمک‌ابزاری وقتی لازم؛ اسلب پراکنده با اورهنگ و فلیک روی سنگی که اغلب مشکوک بود.
 
-فقط ۳۰ متر مانده به فلات قله، روی آنچه طول دهم می‌شد، همهٔ شکاف‌ها به درز احاطه‌شده با لبهٔ گرد و رخ کمی اورهنگ تبدیل شد که کمک‌ابزاری یا آزاد سخت می‌نمود. حاضر به اضافه کردن بولت نبودیم و در تاریکی گزینه تمام شد؛ رپیل زدیم و ۳۰ متر آخر را ناصعود گذاشتیم. مسیر تا این نقطه <span dir="ltr" lang="en">Holding Out for a Hero</span> نام دارد (۱٬۰۰۰ فوت، <span dir="ltr">5.12- C1</span>)؛ برنامه داریم تابستان ۲۰۲۶ برگردیم بخش بکر آخر را تمام کنیم. تیم‌هایی که بعد از چهار طول اول باکیفیت رپیل می‌خواهند با فقط دو رپیل ۶۰ متری به زمین می‌رسند.
+فقط ۳۰ متر مانده به فلات قله، روی آنچه طول دهم می‌شد، همهٔ شکاف‌ها به درز احاطه‌شده با لبهٔ گرد و رخ کمی اورهنگ تبدیل شد که کمک‌ابزاری یا آزاد سخت می‌نمود. حاضر به اضافه کردن بولت نبودیم و در تاریکی گزینه تمام شد؛ رپیل زدیم و ۳۰ متر آخر را ناصعود گذاشتیم. مسیر تا این نقطه <span dir="ltr" lang="en">Holding Out for a Hero</span> نام دارد (۱٬۰۰۰ فوت، <span dir="ltr">5.12-</span> کمک تمیز / کشیدن ابزار بدون وزن کامل روی آن <span dir="ltr">C1</span>)؛ برنامه داریم تابستان ۲۰۲۶ برگردیم بخش بکر آخر را تمام کنیم. تیم‌هایی که بعد از چهار طول اول باکیفیت رپیل می‌خواهند با فقط دو رپیل ۶۰ متری به زمین می‌رسند.
 
-[سفر اول Cirque of the Moon سال ۲۰۲۵ حمایت کمک <span dir="ltr" lang="en">AAC Live Your Dream</span> را داشت. اطلاعات بیشتر این مسیرها در <span dir="ltr" lang="en">Mountain Project</span> است.]
+[سفر اول <span dir="ltr" lang="en">Cirque of the Moon</span> سال ۲۰۲۵ با کمک‌هزینهٔ باشگاه آلپاین آمریکا (<span dir="ltr" lang="en">AAC</span>) <span dir="ltr" lang="en">Live Your Dream</span> حمایت شد. اطلاعات بیشتر این مسیر‌ها در <span dir="ltr" lang="en">Mountain Project</span> است.]
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217471-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
@@ -75,8 +75,8 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217471-06.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="سازندهای نام‌دار Cirque of the Moon" loading="lazy" decoding="async">
-<figcaption>سازندهای نام‌دار مختلف در Cirque of the Moon. عکس: <span dir="ltr" lang="en">Stefanos Apostle</span>.</figcaption>
+<img src="{{ _src | strip }}" alt="سازند‌های نام‌دار Cirque of the Moon" loading="lazy" decoding="async">
+<figcaption>سازند‌های نام‌دار مختلف در <span dir="ltr" lang="en">Cirque of the Moon</span>. عکس: <span dir="ltr" lang="en">Stefanos Apostle</span>.</figcaption>
 </figure>
 
 — استفانوس آپوستل (<span dir="ltr" lang="en">Stefanos Apostle</span>)

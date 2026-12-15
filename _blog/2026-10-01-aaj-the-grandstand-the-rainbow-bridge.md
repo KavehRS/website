@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "زک لیتل و لیا اسکات The Rainbow Bridge را روی The Grandstand گشودند"
+title: "زک لیتل و لیا اسکات مسیر پل رنگین‌کمان را روی The Grandstand گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان زک لیتل: ۱۱ اوت ۲۰۲۵ با لیا اسکات مسیر The Rainbow Bridge (۷۰۰ فوت، IV 5.11) را از رخ شمال‌غربی The Grandstand در تتون گشودند."
@@ -35,7 +35,7 @@ image:
 
 ساعت ۳:۳۰ بامداد ۱۱ اوت، لیا اسکات (<span dir="ltr" lang="en">Leah Scott</span>) و من از پارکینگ <span dir="ltr" lang="en">South Jenny Lake</span> راه افتادیم. در بالای درهٔ والهالا (<span dir="ltr" lang="en">Valhalla Canyon</span>) به تاقچه‌ای راحت چند صد فوت زیر دایهدرال مورد نظر رسیدیم. پنج طول سنگ‌نوردی آزاد جذاب روی کریمپ‌های کوچک و شکاف‌های سنگ عالی ما را از دایهدرال و سقف بزرگ انتهایش گذراند. چند صد فوت زمین کلاس ۳ و ۴ به پایهٔ یال شمالی گرند رسید؛ تا جایی که توانستیم به زین بالایی (<span dir="ltr" lang="en">Upper Saddle</span>) فرار کنیم دنبال کردیم. حدود ۱۷ ساعت بعد از شروع روز به پارکینگ <span dir="ltr" lang="en">Lupine Meadows</span> برگشتیم.
 
-در اساطیر نورس، بیفروست یا پل رنگین کمان پیوند میدگارد، قلمرو میرایی، و آسگارد، قلمرو خدایان است. <span dir="ltr" lang="en">The Rainbow Bridge</span> (۷۰۰ فوت، <span dir="ltr">IV 5.11</span>) برای من یادآوری است که مهم‌ترین چیز اولین‌ها یا سریع‌ترین‌ها نیست—انسان‌هایی است که روزها را با آن‌ها می‌گذرانیم و جاهایی که ما را گرد هم می‌آورد.
+در اساطیر نورس، بیفروست یا پل رنگین کمان پیوند میدگارد، قلمرو میرایی، و آسگارد، قلمرو خدایان است. <span dir="ltr" lang="en">The Rainbow Bridge</span> (۷۰۰ فوت، <span dir="ltr">IV 5.11</span>) برای من یادآوری است که مهم‌ترین چیز اولین‌ها یا سریع‌ترین‌ها نیست—انسان‌هایی است که روز‌ها را با آن‌ها می‌گذرانیم و جا‌هایی که ما را گرد هم می‌آورد.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217473-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
@@ -57,7 +57,7 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217473-04.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="توپوی The Rainbow Bridge روی The Grandstand" loading="lazy" decoding="async">
+<img src="{{ _src | strip }}" alt="نقشهٔ مسیر (توپو) The Rainbow Bridge روی The Grandstand" loading="lazy" decoding="async">
 <figcaption>توپوی <span dir="ltr" lang="en">The Rainbow Bridge</span> روی <span dir="ltr" lang="en">The Grandstand</span>. عکس: <span dir="ltr" lang="en">Zack Little</span>.</figcaption>
 </figure>
 

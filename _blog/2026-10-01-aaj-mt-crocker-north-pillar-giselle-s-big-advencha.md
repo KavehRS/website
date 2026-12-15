@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "درک فیلد و ویتالی موسی‌ینکو Giselle’s Big Advencha را روی ستون شمالی ماونت کراکر گشودند"
+title: "درک فیلد و ویتالی موسی‌ینکو مسیر ماجراجویی بزرگ ژیسل را روی ستون شمالی ماونت کراکر گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان ویتالی موسی‌ینکو: ۱۳ ژوئیهٔ ۲۰۲۵ با درک فیلد مسیر Giselle’s Big Advencha (۱٬۲۰۰ فوت، 5.10+) را روی ستون شمالی ماونت کراکر گشودند."
@@ -33,9 +33,9 @@ image:
 
 تابستان ۲۰۲۵، ۱۳ ژوئیه، درک فیلد (<span dir="ltr" lang="en">Derek Field</span>) و من اولین صعود <span dir="ltr" lang="en">Giselle’s Big Advencha</span> (۱٬۲۰۰ فوت، <span dir="ltr">5.10+</span>) را روی ستون شمالی ماونت کراکر (<span dir="ltr" lang="en">Mt. Crocker</span>) تمام کردیم و مسیر باکیفیتی به این پشت‌بند تند که به‌ندرت سنگ‌نورد می‌بیند افزودیم.
 
-<span dir="ltr" lang="en">Giselle’s Big Advencha</span> روی سپر سنگی تمیز سمت چپ <span dir="ltr" lang="en">Crock Kingdom</span> (<span dir="ltr">IV 5.11a</span>، فیلد–فیلد، ۲۰۲۰) شروع می‌شود. از آنجا خط سبک‌های گوناگون را به هم می‌بافد: طول‌های شکاف سخت <span dir="ltr">5.10</span> با تراورس‌های رخ سرگرم‌کننده، و در پایان طول تند شکاف دست تا مشت که با یک واژه وصف می‌شود: هیجان‌انگیز. حمایت خوب است. از بالا، اسکرمل معتدل یال و تالوس شل به قلهٔ ماونت کراکر (۱۲٬۴۶۲ فوت) می‌رسد.
+<span dir="ltr" lang="en">Giselle’s Big Advencha</span> روی سپر سنگی تمیز سمت چپ <span dir="ltr" lang="en">Crock Kingdom</span> (<span dir="ltr">IV 5.11a</span>، فیلد–فیلد، ۲۰۲۰) شروع می‌شود. از آنجا خط سبک‌های گوناگون را به هم می‌بافد: طول‌های شکاف سخت <span dir="ltr">5.10</span> با تراورس‌های رخ سرگرم‌کننده، و در پایان طول تند شکاف دست تا مشت که با یک واژه وصف می‌شود: هیجان‌انگیز. حمایت خوب است. از بالا، اسکرامبل با درجهٔ متوسط یال و تالوس شل به قلهٔ ماونت کراکر (۱۲٬۴۶۲ فوت، حدود ۳٬۷۹۸ متر) می‌رسد.
 
-صعود برای درک معنای شخصی عمیقی داشت: <span dir="ltr" lang="en">Giselle’s Big Advencha</span> ادای احترامی به ژیسل فیلد (<span dir="ltr" lang="en">Giselle Field</span>)، همسر درک، طراحی شد که ژوئیهٔ ۲۰۲۱ درگذشت. زندگی‌اش با شور سنگ‌نوردی و اکتشاف جسورانه رقم خورده بود. درک و ژیسل پیش‌تر دو اولین صعود دیگر روی همین سازند گرفته بودند—<span dir="ltr" lang="en">Crock Kingdom</span> و <span dir="ltr" lang="en">Crocks ’n’ Socks</span> (<span dir="ltr">IV 5.11a</span>، ۲۰۱۹، <span dir="ltr" lang="en">AAJ</span> ۲۰۲۰)—و مسیر ما رؤیای‌شان را برای باز کردن شکاف‌های سخت‌نمایی که موازی <span dir="ltr" lang="en">Crock Kingdom</span> دیده بودند برآورده کرد.
+صعود برای درک معنای شخصی عمیقی داشت: <span dir="ltr" lang="en">Giselle’s Big Advencha</span> ادای احترامی به ژیسل فیلد (<span dir="ltr" lang="en">Giselle Field</span>)، همسر درک، طراحی شد که ژوئیهٔ ۲۰۲۱ درگذشت. زندگی‌اش با شور سنگ‌نوردی و اکتشاف جسورانه رقم خورده بود. درک و ژیسل پیش‌تر دو اولین صعود دیگر روی همین سازند گرفته بودند—<span dir="ltr" lang="en">Crock Kingdom</span> و <span dir="ltr" lang="en">Crocks ’n’ Socks</span> (<span dir="ltr">IV 5.11a</span>، ۲۰۱۹، <span dir="ltr" lang="en">AAJ</span> ۲۰۲۰)—و مسیر ما رؤیای‌شان را برای باز کردن شکاف‌هایی که سخت به نظر می‌رسیدند و موازی <span dir="ltr" lang="en">Crock Kingdom</span> دیده بودند برآورده کرد.
 
 شرایط سال‌ها تلاش را عقب انداخت. درک بعد از درگذشت ژیسل در ژوئیهٔ ۲۰۲۱ از سنگ‌نوردی فاصله گرفت، و من بعد از تمام کردن <span dir="ltr" lang="en">Goliath Traverse</span> (<span dir="ltr" lang="en">AAJ</span> ۲۰۲۲) همان سال تمرکزم را به آلپینیسم و تریل‌رانینگ بردم. اما با اشتیاق مشترک برای بزرگداشت یاد ژیسل، سرانجام انجامش دادیم. مسیر حاصل، روح ماجراجوی ژیسل را با حرکت روان روی پشت‌بند چشمگیر های‌سیرا جشن می‌گیرد.
 
@@ -65,7 +65,7 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217475-05.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="توپوی Giselle’s Big Advencha" loading="lazy" decoding="async">
+<img src="{{ _src | strip }}" alt="نقشهٔ مسیر (توپو) Giselle’s Big Advencha" loading="lazy" decoding="async">
 <figcaption>توپوی <span dir="ltr" lang="en">Giselle’s Big Advencha</span> (۱٬۲۰۰ فوت، <span dir="ltr">5.10+</span>) روی ستون شمالی ماونت کراکر. عکس: <span dir="ltr" lang="en">Vitaliy Musiyenko</span>.</figcaption>
 </figure>
 
