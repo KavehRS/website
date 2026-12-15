@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "سم بویس و دنی یوریوست Wind God Tower را روی Aeolian Wall گشودند"
+title: "سم بویس و دنی یوریوست برج خدای باد را روی دیوارهٔ آئولین گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان سم بویس: در ۱۸ آوریل ۲۰۲۵ با دنی یوریوست مسیر <span dir=\"ltr\" lang=\"en\">Wind God Tower</span> (۱۳ طول، ۱٬۸۰۰ فوت، <span dir=\"ltr\">V 5.11a</span>) را روی <span dir=\"ltr\" lang=\"en\">Aeolian Wall</span> کوه ویلسون گشودند."

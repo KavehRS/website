@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "جان کلیماکو Particle Accelerator Couloir را روی رخ جنوب‌شرقی Mt. Beulah گشود و اسکی کرد"
+title: "جان کلیماکو دهلیز شتاب‌دهندهٔ ذرات را روی رخ جنوب‌شرقی کوه بیولا گشود و اسکی کرد"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان جان کلیماکو: در آوریل ۲۰۲۵ سولو دهلیز <span dir=\"ltr\" lang=\"en\">Particle Accelerator</span> رخ جنوب‌شرقی بیولا را تا زمین اسکی‌پذیر صعود کرد و اولین فرود اسکی را زد."
@@ -24,7 +24,7 @@ translation_of:
 image:
   file: aaj-13201217598-01.jpg
   alt: "Particle Accelerator Couloir روی رخ جنوب‌شرقی Mt. Beulah"
-  caption: "<span dir=\"ltr\" lang=\"en\">Particle Accelerator Couloir</span> روی رخ جنوب‌شرقی <span dir=\"ltr\" lang=\"en\">Mt. Beulah</span> (۱۲٬۵۱۶ فوت). در صعود جان کلیماکو حدود ۱۵۰ فوت زیر قله ایستاد، چون زمین بالا اسکی‌پذیر به نظر نمی‌رسید. XX دو فرود کوتاه فرود اسکی دهلیز را نشان می‌دهد. عکس: <span dir=\"ltr\" lang=\"en\">John Climaco</span>."
+  caption: "<span dir=\"ltr\" lang=\"en\">Particle Accelerator Couloir</span> روی رخ جنوب‌شرقی <span dir=\"ltr\" lang=\"en\">Mt. Beulah</span> (۱۲٬۵۱۶ فوت). در صعود جان کلیماکو حدود ۱۵۰ فوت زیر قله ایستاد، چون زمین بالا اسکی‌پذیر به نظر نمی‌رسید. <span dir=\"ltr\">XX</span> دو فرود کوتاه فرود اسکی دهلیز را نشان می‌دهد. عکس: <span dir=\"ltr\" lang=\"en\">John Climaco</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-beulah-southeast-face-particle-accelerator-couloir/aaj-13201217598-01.jpg
 ---
 
@@ -33,7 +33,7 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217598-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="Particle Accelerator Couloir روی رخ جنوب‌شرقی Mt. Beulah" loading="lazy" decoding="async">
-<figcaption><span dir="ltr" lang="en">Particle Accelerator Couloir</span> روی رخ جنوب‌شرقی <span dir="ltr" lang="en">Mt. Beulah</span> (۱۲٬۵۱۶ فوت). در صعود جان کلیماکو حدود ۱۵۰ فوت زیر قله ایستاد، چون زمین بالا اسکی‌پذیر به نظر نمی‌رسید. XX دو فرود کوتاه فرود اسکی دهلیز را نشان می‌دهد. عکس: <span dir="ltr" lang="en">John Climaco</span>.</figcaption>
+<figcaption><span dir="ltr" lang="en">Particle Accelerator Couloir</span> روی رخ جنوب‌شرقی <span dir="ltr" lang="en">Mt. Beulah</span> (۱۲٬۵۱۶ فوت). در صعود جان کلیماکو حدود ۱۵۰ فوت زیر قله ایستاد، چون زمین بالا اسکی‌پذیر به نظر نمی‌رسید. <span dir="ltr">XX</span> دو فرود کوتاه فرود اسکی دهلیز را نشان می‌دهد. عکس: <span dir="ltr" lang="en">John Climaco</span>.</figcaption>
 </figure>
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217598-02.jpg" %}{% endcapture %}
@@ -42,7 +42,7 @@ image:
 <figcaption>جان کلیماکو در صعود <span dir="ltr" lang="en">Particle Accelerator Couloir</span> روی رخ جنوب‌شرقی <span dir="ltr" lang="en">Mt. Beulah</span> (۱۲٬۵۱۶ فوت) در رشتهٔ یواینتا. بعد اولین فرود دهلیز را از بالای زمین اسکی‌پذیر کرد.</figcaption>
 </figure>
 
-رشتهٔ یواینتا اغلب نادیده گرفته می‌شود، اما شمار غافلگیرکننده‌ای فرصت سنگ‌نوردی آلپی و اسکی تند دارد. در زمستان و بهار اما، وقتی جاده کیلومترها دور از سر مسیر بسته است، دسترسی مشکل است و اسنوموبیل عملاً لازم می‌شود. در جست‌وجوی تصاویر ماهواره‌ای تابستانی گوگل‌ارث برای امکان‌های جدید، به شکاف عمیقی برخوردم که رخ جنوب‌شرقی <span dir="ltr" lang="en">Mt. Beulah</span> (۱۲٬۵۱۶ فوت) را می‌شکافت؛ وجهی که از هیچ جاده‌ای دیده نمی‌شود و تا جایی که می‌دانم صعود نشده بود. از فضا در تابستان تودهٔ آوار به نظر می‌رسید، اما حدس زدم شاید پر شود و هدف اسکی کامل شود.
+رشتهٔ یواینتا اغلب نادیده گرفته می‌شود، اما شمار غافلگیرکننده‌ای فرصت سنگ‌نوردی آلپی و اسکی تند دارد. در زمستان و بهار اما، وقتی جاده کیلومتر‌ها دور از سر مسیر بسته است، دسترسی مشکل است و اسنوموبیل عملاً لازم می‌شود. در جست‌وجوی تصاویر ماهواره‌ای تابستانی گوگل‌ارث برای امکان‌های جدید، به شکاف عمیقی برخوردم که رخ جنوب‌شرقی <span dir="ltr" lang="en">Mt. Beulah</span> (۱۲٬۵۱۶ فوت) را می‌شکافت؛ وجهی که از هیچ جاده‌ای دیده نمی‌شود و تا جایی که می‌دانم صعود نشده بود. از فضا در تابستان تودهٔ آوار به نظر می‌رسید، اما حدس زدم شاید پر شود و هدف اسکی کامل شود.
 
 حتی با اسنوموبیل، نزدیک‌شدن ۲۰ مایلی چالش‌برانگیز بود. اولین تلاش سولویم برای رسیدن به بیولا در ۲۰۲۲ نزدیک بود بیواک بی‌برنامه شود وقتی ماشینم به جوی غلتید. در دومین تلاش، اواخر بهار ۲۰۲۳، سرانجام توانستم رخ جنوب‌شرقی را ببینم و حدسم تأیید شد که خطی شگفت دارد. دو تلاش اولم برای صعود و اسکی آنچه <span dir="ltr" lang="en">Particle Accelerator Couloir</span> نامیدم در ۲۰۲۴ آمد. هر دو را شرایط بهمن و سختی غافلگیرکنندهٔ سنگ‌نوردی در میانهٔ رخ متوقف کرد.
 

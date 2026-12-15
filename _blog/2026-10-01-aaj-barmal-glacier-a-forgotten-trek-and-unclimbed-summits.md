@@ -47,7 +47,7 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217594-03.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="عبور یخچال بارمال به‌سوی سن‌تیک لا با نون و کون" loading="lazy" decoding="async">
-<figcaption>عبور یخچال وسیع بارمال به‌سوی سن‌تیک لا، نگاه شمال‌شرق به (A) کون (۷٬۰۷۷ متر)، (B) <span dir="ltr">D 41</span> (۶٬۰۷۷ متر)، (C) نون (۷٬۱۳۵ متر) و (D) <span dir="ltr" lang="es">Nieve Penitente</span> (۵٬۵۵۲ متر). عکس: <span dir="ltr" lang="en">Zeeshan Mushtaq</span>.</figcaption>
+<figcaption>عبور یخچال وسیع بارمال به‌سوی سن‌تیک لا، نگاه شمال‌شرق به (<span dir="ltr">A</span>) کون (۷٬۰۷۷ متر)، (<span dir="ltr">B</span>) <span dir="ltr">D 41</span> (۶٬۰۷۷ متر)، (<span dir="ltr">C</span>) نون (۷٬۱۳۵ متر) و (<span dir="ltr">D</span>) <span dir="ltr" lang="es">Nieve Penitente</span> (۵٬۵۵۲ متر). عکس: <span dir="ltr" lang="en">Zeeshan Mushtaq</span>.</figcaption>
 </figure>
 
 همین مسیر را بیش از یک قرن پیش، در ۱۹۰۲، کشیش سی.ای. بارتون و دکتر آرتور نیو—مبلغ پزشکی دیرین و کوهنورد پرکار کشمیر—برعکس پیموده بودند، اما راهپیمایی‌شان عمدتاً فراموش شده. آمریکایی‌ها ویلیام هانتر ورکمن و فانی بولاک ورکمن نیز بخشی از این مسیر را در اکتشاف و صعود ۱۹۰۶ این ناحیه پیمودند.
@@ -55,10 +55,10 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217594-04.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="نگاه برگشت روی یخچال بارمال از سن‌تیک لا" loading="lazy" decoding="async">
-<figcaption>نگاه برگشت روی یخچال بارمال از سن‌تیک لا. وسط South Barmal Peak است، زین کم چپ گردنهٔ بارا زاگنای. عکس: <span dir="ltr" lang="en">Zeeshan Mushtaq</span>.</figcaption>
+<figcaption>نگاه برگشت روی یخچال بارمال از سن‌تیک لا. وسط <span dir="ltr" lang="en">South Barmal Peak</span> است، زین کم چپ گردنهٔ بارا زاگنای. عکس: <span dir="ltr" lang="en">Zeeshan Mushtaq</span>.</figcaption>
 </figure>
 
-میان گردنه‌های بارا زاگنای و سن‌تیک پهنهٔ یخچال بالایی بارمال عمدتاً تخت قرار دارد. چند قلهٔ ۵٬۵۰۰ تا ۶٬۰۰۰ متری دور لبهٔ یخچال ظاهراً صعود مستند ندارند: <span dir="ltr" lang="en">Snowy Peak 10</span> (حدود ۶٬۰۴۰ متر)، <span dir="ltr">D 42</span> (حدود ۵٬۷۵۰ متر)، و South Barmal Peak (حدود ۵٬۶۰۰ متر). عکسی از رخ شمالی بزرگ و چشمگیر <span dir="ltr" lang="en">Snowy Peak 10</span> در <span dir="ltr" lang="en">AAJ 2016</span> آمده؛ آنجا گفته شده نامش شاید «بابانگ» باشد. اما نام بوبانگ دهه‌ها پیش به قلهٔ ۵٬۳۳۴ متری شمال‌غرب <span dir="ltr" lang="en">Snowy Peak 10</span>، بالای درهٔ آسان‌دسترس چلونگ داده شده بود؛ آن را در ۱۹۳۶ تیم بریتانیایی به سرپرستی ای. گوتربوک از یخچال شرقی بوبانگ شمال صعود کرد. بر سردرگمی می‌افزاید که کوه بلند‌تری جنوب‌شرق قلهٔ ۱۹۳۶ اکنون نام رسمی بوبانگ دارد. در ۱۹۸۱ اکسپدیشن بریتانیایی این قلهٔ ۵٬۶۶۶ متری را از یخچال شرقی بوبانگ صعود کرد، احتمالاً از همان قله‌ای که تیم ۱۹۳۶ رسیده بود. نام بوبانگ برای قلهٔ ۵٬۶۶۶ متری آن زمان با تأیید <span dir="ltr">IMF</span>—که اکسپدیشن از آن مجوز خواسته بود—ثبت شد. تیم هندی شاید در ۱۹۹۳ صعود را تکرار کرده باشد.
+میان گردنه‌های بارا زاگنای و سن‌تیک پهنهٔ یخچال بالایی بارمال عمدتاً تخت قرار دارد. چند قلهٔ ۵٬۵۰۰ تا ۶٬۰۰۰ متری دور لبهٔ یخچال ظاهراً صعود مستند ندارند: <span dir="ltr" lang="en">Snowy Peak 10</span> (حدود ۶٬۰۴۰ متر)، <span dir="ltr">D 42</span> (حدود ۵٬۷۵۰ متر)، و <span dir="ltr" lang="en">South Barmal Peak</span> (حدود ۵٬۶۰۰ متر). عکسی از رخ شمالی بزرگ و چشمگیر <span dir="ltr" lang="en">Snowy Peak 10</span> در <span dir="ltr" lang="en">AAJ 2016</span> آمده؛ آنجا گفته شده نامش شاید «بابانگ» باشد. اما نام بوبانگ دهه‌ها پیش به قلهٔ ۵٬۳۳۴ متری شمال‌غرب <span dir="ltr" lang="en">Snowy Peak 10</span>، بالای درهٔ آسان‌دسترس چلونگ داده شده بود؛ آن را در ۱۹۳۶ تیم بریتانیایی به سرپرستی ای. گوتربوک از یخچال شرقی بوبانگ شمال صعود کرد. بر سردرگمی می‌افزاید که کوه بلند‌تری جنوب‌شرق قلهٔ ۱۹۳۶ اکنون نام رسمی بوبانگ دارد. در ۱۹۸۱ اکسپدیشن بریتانیایی این قلهٔ ۵٬۶۶۶ متری را از یخچال شرقی بوبانگ صعود کرد، احتمالاً از همان قله‌ای که تیم ۱۹۳۶ رسیده بود. نام بوبانگ برای قلهٔ ۵٬۶۶۶ متری آن زمان با تأیید <span dir="ltr">IMF</span>—که اکسپدیشن از آن مجوز خواسته بود—ثبت شد. تیم هندی شاید در ۱۹۹۳ صعود را تکرار کرده باشد.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217594-05.jpg" %}{% endcapture %}
 <figure class="source-photo">
