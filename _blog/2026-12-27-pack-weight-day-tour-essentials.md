@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-29-ski-crampons-harscheisen-when-how/
   - title: "امداد و نجات همراهان در بهمن برای کوهنورد با اسکی؛ جست‌وجو، میل سونداژ و حفاری اصولی"
     url: /blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/
-# image:
+image:
+  path: /assets/blog/2026-12-27-pack-weight-day-tour-essentials/touring-skis-pack.jpg
+  alt: "جفت اسکی تورینگ با فیکس پین، باتوم و کوله‌پشتی تورینگ روی برف."
+  width: 1800
+  height: 1350
+  caption: 'تجهیزات اسکی تورینگ روی برف. عکس از <span dir="ltr" lang="en">Tigerente</span> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener"><span dir="ltr">CC BY 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Tourenski_Hinteregger_Alm_20050206a.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **وزن کوله در تور یک‌روزه** معامله‌ای است میان راحتی، آمادگی امداد، و توان حرکت کارآمد. کم کردن وزن با حذف بیل یا لایه‌ها بهینه‌سازی نیست — قمار است. مکمل راهنما‌های تجهیزات است.

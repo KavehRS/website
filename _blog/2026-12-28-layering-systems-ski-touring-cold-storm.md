@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-23-weather-windows-mountain-forecasts-ski-touring/
   - title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
     url: /blog/2026-12-04-skimo-technical-glossary/
-# image:
+image:
+  path: /assets/blog/2026-12-28-layering-systems-ski-touring-cold-storm/alpine-skimo-hero.jpg
+  alt: "دو کوهنورد با اسکی در حال صعود از شیب برفی آفتابی در آلپ فرانسه، با خط‌الرأس‌های یخچالی در پس‌زمینه."
+  width: 1800
+  height: 1200
+  caption: 'کوهنوردان با اسکی در حال صعود در آلپ فرانسه. عکس از <span dir="ltr" lang="en">Thierry Clavel</span> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener"><span dir="ltr">CC BY-SA 3.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_France.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **لایه‌بندی برای سرما و طوفان** در تور اسکی عرق صعود و باد خط‌الرأس را مدیریت می‌کند. سامانه وقتی پنبه می‌پوشید، پوسته را دیر می‌پوشید، یا از سر غرور کاپشن را در کوله نگه می‌دارید شکست می‌خورد. مکمل صفحه‌های تجهیزات است.

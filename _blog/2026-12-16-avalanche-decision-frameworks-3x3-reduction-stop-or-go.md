@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-06-five-eaws-avalanche-problems-explained/
   - title: "عوامل انسانی در حوادث بهمن برای کوهنورد با اسکی"
     url: /blog/2026-12-19-human-factors-avalanche-accidents-ski-touring/
-# image:
+image:
+  path: /assets/blog/2026-12-16-avalanche-decision-frameworks-3x3-reduction-stop-or-go/snow-pit-profile.jpg
+  alt: "فردی در حال حفاری و بررسی پروفیل عمودی تودهٔ برف برای لایه‌بندی."
+  width: 1800
+  height: 1350
+  caption: 'حفاری پروفیل برف برای بررسی لایه‌بندی تودهٔ برف. عکس از <span dir="ltr" lang="en">Clayoquot</span> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener"><span dir="ltr">CC BY-SA 3.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Avalanche_testing_snow_pit.JPG" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **چارچوب‌های تصمیم بهمن** مثل روش <span dir="ltr" lang="en">3×3</span> ورنر مونتر، **روش کاهش** (<span dir="ltr" lang="en">Reduction Method</span>) و <span dir="ltr" lang="en">Stop or Go</span> به کوهنورد با اسکی کمک می‌کنند که انتخاب‌های منطقه‌ای، محلی و در مقیاس شیب را منظم کند؛ زمین را در برابر [پیش‌بینی خطر بهمن](/blog/2026-12-08-how-to-read-an-avalanche-bulletin/) همان روز و مشاهده‌های میدان فیلتر می‌کنند، ولی جای پیش‌بینی رسمی، دورهٔ دارای گواهی، یا قضاوت محافظه‌کارانه وقتی شرایط مبهم است را نمی‌گیرند.

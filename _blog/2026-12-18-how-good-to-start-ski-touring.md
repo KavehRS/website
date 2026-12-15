@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-22-ski-tour-day-trip-planning-checklist/
   - title: "خواندن پیش‌بینی خطر بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
     url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/
-# image:
+image:
+  path: /assets/blog/2026-12-18-how-good-to-start-ski-touring/storebjorn-transition.jpg
+  alt: "دو کوهنورد با اسکی در حال تغییر وضعیت از صعود به فرود روی خط‌الرأس برفی استوربیورن."
+  width: 1800
+  height: 1200
+  caption: 'تغییر وضعیت پیش از فرود روی استوربیورن. عکس از <span dir="ltr" lang="en">Frankemann</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Offpiste_skiers_getting_ready_for_descent_from_Storebj%C3%B8rn.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** بیشتر اسکی‌بازان تفریحی با پیچ موازی کنترل‌شده روی پیست آبی و قرمز آسان، مدیریت سرعت روی برف ناقص، و آمادگی پایه‌ای کوهپیمایی می‌توانند **تور‌های ملایم** را با آموزش شروع کنند و هم‌زمان پوست، تغییر وضعیت و مبانی بهمن را یاد بگیرند — هدف‌های آلپی تند خیلی دیر‌تر می‌آیند.

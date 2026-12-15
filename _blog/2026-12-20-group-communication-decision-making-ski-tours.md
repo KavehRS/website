@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/
   - title: "خواندن پیش‌بینی خطر بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
     url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/
-# image:
+image:
+  path: /assets/blog/2026-12-20-group-communication-decision-making-ski-tours/snowbird-glacier-skinning.jpg
+  alt: "کوهنوردان با اسکی در حال پوست‌گذاری روی خط‌الرأس برفی بالای یخچال اسنوبرد در کوه‌های تالکیتنا."
+  width: 1800
+  height: 1200
+  caption: 'پوست‌گذاری بالای یخچال اسنوبرد، کوه‌های تالکیتنا، آلاسکا. عکس از <span dir="ltr" lang="en">Paxson Woelber</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Backcountry_skiers_climbing_above_Snowbird_Glacier._Talkeetna_Mountains,_Alaska.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **ارتباط گروهی در تور اسکی** یعنی حقایق [پیش‌بینی خطر بهمن](/blog/2026-12-08-how-to-read-an-avalanche-bulletin/) را بلند به اشتراک بگذارید، تصمیم‌های رفتن / نرفتنِ گفته‌شده را آیینی کنید تا سکوت بتواند گروه را متوقف کند، پیش از شیب‌های جدی فاصله و نقش امداد را توافق کنید، و تعارض را جمع‌بندی کنید تا وقتی فشار پودر بالا می‌رود مخالفت ارزان بماند.

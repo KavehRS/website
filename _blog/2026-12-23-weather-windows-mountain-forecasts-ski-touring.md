@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-25-cold-injuries-warmth-management-ski-tours/
   - title: "ناوبری پایه برای کوهنورد با اسکی؛ نقشه، ارتفاع‌سنج و GPS"
     url: /blog/2026-12-24-navigation-basics-ski-tourers-maps-altimeter-gps/
-# image:
+image:
+  path: /assets/blog/2026-12-23-weather-windows-mountain-forecasts-ski-touring/lyngen-alps-fjord.jpg
+  alt: "قله‌های پرشیب برف‌پوش آلپ لینگن که مستقیم از آب تیرهٔ فیورد قطب شمال بالا آمده‌اند."
+  width: 1800
+  height: 1192
+  caption: 'آلپ لینگن از سطح دریا در شمال نروژ. عکس از <span dir="ltr" lang="en">Harmish Khambhaita</span> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener"><span dir="ltr">CC BY-SA 3.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Lyngen_Alps_(31571701).jpeg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **پنجره‌های هوا** برای اسکی تورینگ بازه‌هایی‌اند که باد، دید، دما و بارش با هدف واقع‌بینانه — و با [پیش‌بینی خطر بهمن](/blog/2026-12-08-how-to-read-an-avalanche-bulletin/) — جور می‌شوند. پیش‌بینی کوهستان ابزار است، نه وعده. آموزش در انتظار بازبینی متخصص مستقل است.

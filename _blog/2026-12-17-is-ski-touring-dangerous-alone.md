@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-10-avalanche-danger-levels-explained/
   - title: "آگاهی از بیواک اضطراری برای کوهنورد با اسکی"
     url: /blog/2026-12-26-emergency-bivouac-awareness-ski-tourers/
-# image:
+image:
+  path: /assets/blog/2026-12-17-is-ski-touring-dangerous-alone/lahngangkogel-skitour.jpg
+  alt: "کوهنوردان با اسکی در حال پوست‌گذاری روی شیب آفتابی در آلپ اتریش."
+  width: 1800
+  height: 1200
+  caption: 'تور اسکی روی لانگانگ‌کوگل در آلپ اتریش. عکس از <span dir="ltr" lang="de">Clemens Stockner</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Lahngangkogel_18.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** اسکی تورینگ **تنها** عمدتاً به این دلیل خطرناک‌تر است که مدفون شدن، آسیب یا خرابیِ زمین‌گیر، هیچ همراهی برای جست‌وجو، حفاری، ناوبری یا خبر کردن کمک باقی نمی‌گذارد؛ کوهنورد تفریحی باید روز‌های انفرادی در زمین بهمن‌خیز را ریسک شخصی سنگین بداند، نه پلهٔ طبیعی بعد از سفر گروهی.

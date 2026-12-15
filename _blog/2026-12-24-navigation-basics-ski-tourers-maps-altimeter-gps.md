@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-26-emergency-bivouac-awareness-ski-tourers/
   - title: "کوهنوردی با اسکی چیست؟ معرفی اسکی کوهستان و اسکی تورینگ"
     url: /blog/2026-12-04-what-is-ski-mountaineering/
-# image:
+image:
+  path: /assets/blog/2026-12-24-navigation-basics-ski-tourers-maps-altimeter-gps/rogers-pass-selkirks.jpg
+  alt: "قله‌های برفی سلکیرک در منطقهٔ راجرز پس."
+  width: 1800
+  height: 1200
+  caption: 'منظرهٔ زمستانی راجرز پس و سلکیرک‌ها. عکس از <span dir="ltr" lang="en">Murray Foubister</span> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="noopener"><span dir="ltr">CC BY-SA 2.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Near_Rogers_Pass_in_the_Selkirk_Mtns_-_rime_on_Mt_Tupper_at_Rogers_Pass_(13843167583).jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **ناوبری پایه** برای کوهنورد با اسکی یعنی نقشه، عادت ارتفاع‌سنج و سامانهٔ موقعیت‌یاب ماهواره‌ای (<span dir="ltr">GPS</span>) را به‌عنوان پشتیبان ترکیب کنید — نه جایگزین دانستن این‌که خط‌الرأس و آبراه به کجا می‌روند. برف‌گیجه / سپیدکوری (وقتی مه یا برف افق و شیب را یکی می‌کند) و نور تخت مهارت ضعیف را سریع لو می‌دهند.
