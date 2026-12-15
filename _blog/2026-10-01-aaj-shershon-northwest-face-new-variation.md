@@ -50,8 +50,8 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217450-03.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="نمای کوتاه‌شدهٔ مسیر ۲۰۲۵ رخ شمال‌غربی شرشون" loading="lazy" decoding="async">
-<figcaption>نمای کوتاه‌شدهٔ مسیر ۲۰۲۵ روی رخ شمال‌غربی شرشون (۶٬۴۳۲ متر) از نزدیک‌شدن. لنگر فرود قدیمی بالای طول اول بعد از برگ‌شروند دیده شد. جایی که مسیر به راست به زمین تندتر می‌رود، خط اصلی روی برف به چپ مایل بالا می‌رفت تا اسکای‌لاین چپ. عکس: <span dir="ltr" lang="en">Expedition Photo</span>.</figcaption>
+<img src="{{ _src | strip }}" alt="نمای فشرده از پایین مسیر ۲۰۲۵ رخ شمال‌غربی شرشون" loading="lazy" decoding="async">
+<figcaption>نمای فشرده از پایین مسیر ۲۰۲۵ روی رخ شمال‌غربی شرشون (۶٬۴۳۲ متر) از نزدیک‌شدن. لنگر فرود قدیمی بالای طول اول بعد از برگ‌شروند دیده شد. جایی که مسیر به راست به زمین تند‌تر می‌رود، خط اصلی روی برف به چپ مایل بالا می‌رفت تا خط‌آسمان چپ. عکس: <span dir="ltr" lang="en">Expedition Photo</span>.</figcaption>
 </figure>
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217450-04.jpg" %}{% endcapture %}
