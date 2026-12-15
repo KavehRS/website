@@ -35,7 +35,7 @@ image:
 
 کمپ پایه را در ۴٬۳۰۰ متر در شاخهٔ بالایی (شرقی) درهٔ <span dir="ltr" lang="en">Garmunei Gou</span>، شمال‌شمال‌شرق <span dir="ltr" lang="en">Genyen</span> (۶٬۲۰۴ متر) زدیم. در گشت اطراف، کشف کردیم قله‌های نزدیک فاقد یخ‌اند و خطوط میکس یا یخی که در خانه مطالعه کرده بودیم تقریباً شناسایی‌نشدنی‌اند. اما قلهٔ سنگی حدود ۵٬۲۰۰ متری که مستقیم بالای کمپ برمی‌خاست گرم‌کردن عالی داد. بعد از نزدیک‌شدن خسته‌کننده روی اسکری شل و بلوک‌های ناپایدار، ستون شمال‌شمال‌غربی را صعود کردیم و ۳۰۰ متر قائم سنگ‌نوردی روی گرانیت عمدتاً محکم پیدا کردیم. این شامل سه طول زیبای شکاف و کنج تند در درجهٔ <span dir="ltr">V/V+</span> بود. مسیر را در یک روز تمام کردیم و <span dir="ltr" lang="en">Spicy Little Fish</span> نامیدیم. از قله (تقریباً <span dir="ltr">29°51’43.14”N, 99°36’47.00”E</span>) توانستیم هدف بعدی را شناسایی کنیم و ابزار را در درهٔ پایین کش کردیم.
 
-بعد از چند روز در کمپ پایه، استراحت‌کرده و درست هم‌هوا برای چیزی جدی‌تر احساس کردیم. این ستون غرب‌جنوب‌غربی <span dir="ltr" lang="en">Peak 5,600m</span> (<span dir="ltr">29°52’09.26”N, 99°38’01.88”E</span>) بود. پای آن بیواک زدیم تا شروع سریع‌تری داشته باشیم. هرچند سختی‌های ستون هرگز افراطی نبود، رخ سرد بود و سنگ‌نوردی اغلب به‌خاطر لکه‌های برف روی سنگ ظریف. با پیشرفت پیوسته، بیشتر ابزار بیواک حداقلی‌مان را حدود نیمه‌ارتفاع گذاشتیم، که اجازه داد کارآمدتر صعود کنیم تا زمین نزدیک بالا پیچیده شد. بخش تندی، بدون شکاف درست برای حمایت، ما را کند کرد و تاریکی درست زیر قله گیرمان آورد. مسیر‌یابی خلاقانه، یک رپیل مورب، و چند بخش کوتاه کمک‌ابزاری کردیم پیش از رسیدن به قله، راحت از اینکه مجبور به عقب‌نشینی چنین نزدیک به بالا نشده بودیم. تمرکز کامل برای فرود لازم بود. ساعت ۳ صبح به ابزار بیواک رسیدیم، داخل یک کیسه‌خواب خزیدیم و منتظر روشنایی ماندیم. بعد از صبحانهٔ اسپارتی، تا کمپ پایه پایین آمدیم. مسیر سنگ‌نوردی لذت‌بخشی در محیط وحشی داده بود و با فراوانی بلور هم زیر و هم روی دیواره مشخص می‌شد. بنابراین مسیر را <span dir="ltr" lang="en">Grad Kristalov</span> («قلعهٔ بلورها»، ۷۰۰ متر، <span dir="ltr">VII A1</span>) نامیدیم.
+بعد از چند روز در کمپ پایه، استراحت‌کرده و درست هم‌هوا برای چیزی جدی‌تر احساس کردیم. این ستون غرب‌جنوب‌غربی <span dir="ltr" lang="en">Peak 5,600m</span> (<span dir="ltr">29°52’09.26”N, 99°38’01.88”E</span>) بود. پای آن بیواک زدیم تا شروع سریع‌تری داشته باشیم. هرچند سختی‌های ستون هرگز افراطی نبود، رخ سرد بود و سنگ‌نوردی اغلب به‌خاطر لکه‌های برف روی سنگ ظریف. با پیشرفت پیوسته، بیشتر ابزار بیواک حداقلی‌مان را حدود نیمه‌ارتفاع گذاشتیم، که اجازه داد کارآمد‌تر صعود کنیم تا زمین نزدیک بالا پیچیده شد. بخش تندی، بدون شکاف درست برای حمایت، ما را کند کرد و تاریکی درست زیر قله گیرمان آورد. مسیر‌یابی خلاقانه، یک رپیل مورب، و چند بخش کوتاه کمک‌ابزاری کردیم پیش از رسیدن به قله، راحت از اینکه مجبور به عقب‌نشینی چنین نزدیک به بالا نشده بودیم. تمرکز کامل برای فرود لازم بود. ساعت ۳ صبح به ابزار بیواک رسیدیم، داخل یک کیسه‌خواب خزیدیم و منتظر روشنایی ماندیم. بعد از صبحانهٔ اسپارتی، تا کمپ پایه پایین آمدیم. مسیر سنگ‌نوردی لذت‌بخشی در محیط وحشی داده بود و با فراوانی بلور هم زیر و هم روی دیواره مشخص می‌شد. بنابراین مسیر را <span dir="ltr" lang="en">Grad Kristalov</span> («قلعهٔ بلور‌ها»، ۷۰۰ متر، درجهٔ تعهد <span dir="ltr">VII</span> کمک‌ابزاری <span dir="ltr">A1</span>) نامیدیم.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217526-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
@@ -46,7 +46,7 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217526-02.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="فانی شموتز نیمهٔ Spicy Little Fish" loading="lazy" decoding="async">
-<figcaption>فانی شموتز نیمهٔ <span dir="ltr" lang="en">Spicy Little Fish</span>، با <span dir="ltr" lang="en">Garmunei Gou</span> بالا پایین. عکس: <span dir="ltr" lang="en">Luka Lindič</span>.</figcaption>
+<figcaption>فانی شموتز نیمهٔ <span dir="ltr" lang="en">Spicy Little Fish</span>، با درهٔ بالایی <span dir="ltr" lang="en">Garmunei Gou</span> در پایین. عکس: <span dir="ltr" lang="en">Luka Lindič</span>.</figcaption>
 </figure>
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217526-03.jpg" %}{% endcapture %}
@@ -82,13 +82,13 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217526-08.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="لوکا لیندیچ روی تراورس راست دیوارهٔ پایانی" loading="lazy" decoding="async">
-<figcaption>لوکا لیندیچ روی تراورس راست دیوارهٔ پایانی <span dir="ltr" lang="en">Grad Kristalov</span>، <span dir="ltr" lang="en">Peak 5,600m</span>. هرم برفی دور <span dir="ltr" lang="en">Genyen</span> (۶٬۲۰۴ متر) است، بلندترین قلهٔ رشته. عکس: <span dir="ltr" lang="fr">Fanny Schmutz</span>.</figcaption>
+<figcaption>لوکا لیندیچ روی تراورس راست دیوارهٔ پایانی <span dir="ltr" lang="en">Grad Kristalov</span>، <span dir="ltr" lang="en">Peak 5,600m</span>. هرم برفی دور <span dir="ltr" lang="en">Genyen</span> (۶٬۲۰۴ متر) است، بلند‌ترین قلهٔ رشته. عکس: <span dir="ltr" lang="fr">Fanny Schmutz</span>.</figcaption>
 </figure>
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217526-09.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="بلورهای یافت‌شده زیر و روی رخ غربی" loading="lazy" decoding="async">
-<figcaption>بلورهای یافت‌شده زیر و روی رخ غربی <span dir="ltr" lang="en">Peak 5,600m</span>. عکس: <span dir="ltr" lang="en">Luka Lindič</span>.</figcaption>
+<img src="{{ _src | strip }}" alt="بلور‌های یافت‌شده زیر و روی رخ غربی" loading="lazy" decoding="async">
+<figcaption>بلور‌های یافت‌شده زیر و روی رخ غربی <span dir="ltr" lang="en">Peak 5,600m</span>. عکس: <span dir="ltr" lang="en">Luka Lindič</span>.</figcaption>
 </figure>
 
 — لوکا لیندیچ (<span dir="ltr" lang="en">Luka Lindič</span>)، اسلوونی

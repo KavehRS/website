@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "لیری و پوهول مسیر The Goode, the Grateful, and the Ganja! را تمام کردند"
+title: "لیری و پوهول مسیر «گود، سپاسگزار، و گانجا!» را روی رخ شرقی Mt. Goode تمام کردند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶: تابستان ۲۰۲۵ چیس لیری و اندی پوهول مسیر ۹‌طولهٔ The Goode, the Grateful, and the Ganja! (5.13a) را روی رخ شرقی Mt. Goode رِدپوینت کردند."
