@@ -39,4 +39,4 @@ image:
 
 ۱۰ ژوئن تیم باسکی آریتس آپاریسیو (<span dir="ltr" lang="eu">Aritz Aparicio</span>)، آندر اوریا (<span dir="ltr" lang="eu">Ander Uria</span>) و اورکو سابالا (<span dir="ltr" lang="eu">Urko Zabala</span>) خط نویی از سمت شمالی پوسکانتورپا شرق (حدود ۵٬۴۴۰ متر) صعود کردند. <span dir="ltr" lang="eu">Galdu Eta Irabazi</span> («باختن و بردن») هشت طول داشت، عمدتاً روی سنگ، با کراکس‌های <span dir="ltr">7a</span> و <span dir="ltr">7b</span>. خط در همان حوالی مسیر ۲۰۱۲ <span dir="ltr" lang="es">Poco Loco</span> (ون‌بیک–ون‌در‌سمیده–فیشر؛ <span dir="ltr" lang="en">AAJ 2013</span>) است، اما عمدتاً مستقل.
 
-— اطلاعات به‌اشتراک‌گذاشته‌شده توسط تیم
+— اطلاعات به‌اشتراک‌گذاشتهٔ تیم

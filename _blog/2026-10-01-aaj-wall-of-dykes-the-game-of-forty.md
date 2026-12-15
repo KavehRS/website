@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "تیم ایتالیایی The Game of Forty را روی دیوارهٔ دایکس گشود"
+title: "تیم ایتالیایی مسیر بازیِ چهل را روی دیوارهٔ دایکس گشود"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان دوگالد مک‌دانلد: اواسط اوت ۲۰۲۵ داویده پونتیجا، ماتیا ساندیونیجی و مارکو زانچتا مسیر <span dir=\"ltr\" lang=\"en\">The Game of Forty</span> (<span dir=\"ltr\">7b+</span>، ۶۵۰ متر، ۱۴ طول) را روی دیوارهٔ دایکس در درهٔ آک‌سو گشودند."

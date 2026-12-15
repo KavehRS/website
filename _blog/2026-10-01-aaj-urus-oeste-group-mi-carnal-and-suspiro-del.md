@@ -3,7 +3,7 @@ layout: post
 title: "ایناکی هراستی و آلکس گروبر Mi Carnal و Suspiro del Quenual را روی گروه اوروس غربی گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان ایناکی هراستی: در ژوئن ۲۰۲۵ با آلکس گروبر مسیرهای <span dir=\"ltr\" lang=\"es\">Mi Carnal</span> (میکس <span dir=\"ltr\">M6</span>) روی رخ جنوبی اوروس غربی و <span dir=\"ltr\" lang=\"es\">Suspiro del Quenual</span> (میکس <span dir=\"ltr\">M6-</span>) روی اوروس غربی ۲ را گشودند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان ایناکی هراستی: در ژوئن ۲۰۲۵ با آلکس گروبر مسیر‌های <span dir=\"ltr\" lang=\"es\">Mi Carnal</span> (میکس <span dir=\"ltr\">M6</span>) روی رخ جنوبی اوروس غربی و <span dir=\"ltr\" lang=\"es\">Suspiro del Quenual</span> (میکس <span dir=\"ltr\">M6-</span>) روی اوروس غربی ۲ را گشودند."
 date: 2026-10-01 12:02:00 +0330
 tags:
 - "American Alpine Journal"
@@ -64,10 +64,10 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217562-06.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="سمت جنوبی اوروس غربی و همسایه‌ها" loading="lazy" decoding="async">
-<figcaption>سمت جنوبی اوروس غربی (۵٬۴۵۰ متر) و همسایه‌ها. (۱) بخش بالایی <span dir="ltr" lang="es">Suspiro del Quenual</span> (۲۰۲۵) روی اوروس غربی ۲. (۲) <span dir="ltr" lang="es">Vuelta Austral</span> (۲۰۲۵). (۳) <span dir="ltr" lang="es">Mi Carnal</span> (۲۰۲۵). (۴) <span dir="ltr" lang="es">Hanan Pacha</span> (۲۰۲۲). همهٔ مسیرهای اوروس غربی به قله رسیدند و از برف سمت راست قله پایین آمدند. عکس: <span dir="ltr" lang="es">Maximiliano Arias</span>.</figcaption>
+<figcaption>سمت جنوبی اوروس غربی (۵٬۴۵۰ متر) و همسایه‌ها. (۱) بخش بالایی <span dir="ltr" lang="es">Suspiro del Quenual</span> (۲۰۲۵) روی اوروس غربی ۲. (۲) <span dir="ltr" lang="es">Vuelta Austral</span> (۲۰۲۵). (۳) <span dir="ltr" lang="es">Mi Carnal</span> (۲۰۲۵). (۴) <span dir="ltr" lang="es">Hanan Pacha</span> (۲۰۲۲). همهٔ مسیر‌های اوروس غربی به قله رسیدند و از برف سمت راست قله پایین آمدند. عکس: <span dir="ltr" lang="es">Maximiliano Arias</span>.</figcaption>
 </figure>
 
-همه‌چیز از پلازا خینبرا در هواراز شروع شد. رفته بودم دوستان را برای شام ببینم و میز کناری دوستان‌شان بودند—لیندا و آلکس از اتریش. میزها را یکی کردیم و حرف با شوخی بی‌وقفه پیش رفت. آلکس گروبر (<span dir="ltr" lang="de">Alex Gruber</span>) از چند مسیری که در کوردیلرا بلانکا صعود کرده بود گفت و گفت می‌خواهد مسیر برادران پو روی رخ جنوبی اوروس غربی (۵٬۴۵۰ متر، <span dir="ltr">۹°۲۱′۴۲″جنوبی، ۷۷°۲۷′۲۱″غربی</span>) را تکرار کند، صعود ۲۰۲۲ (بنگرید <span dir="ltr" lang="en">AAJ 2023</span>). بلافاصله گفتم: «بریم!»
+همه‌چیز از پلازا خینبرا در هواراز شروع شد. رفته بودم دوستان را برای شام ببینم و میز کناری دوستان‌شان بودند—لیندا و آلکس از اتریش. میز‌ها را یکی کردیم و حرف با شوخی بی‌وقفه پیش رفت. آلکس گروبر (<span dir="ltr" lang="de">Alex Gruber</span>) از چند مسیری که در کوردیلرا بلانکا صعود کرده بود گفت و گفت می‌خواهد مسیر برادران پو روی رخ جنوبی اوروس غربی (۵٬۴۵۰ متر، <span dir="ltr">۹°۲۱′۴۲″جنوبی، ۷۷°۲۷′۲۱″غربی</span>) را تکرار کند، صعود ۲۰۲۲ (بنگرید <span dir="ltr" lang="en">AAJ 2023</span>). بلافاصله گفتم: «بریم!»
 
 در نزدیک‌شدن از درهٔ ایشینکا اوروس غربی را می‌دیدم، اما خط یخ برادران پو را نمی‌دیدم و پر از تردید بودم. وقتی به کمپ (۴٬۹۵۰ متر) رسیدیم تأیید شد یخ تشکیل نشده، پس پیشنهاد کردم به‌جایش مسیر نو باز کنیم. آلکس تا دیواره راهپیمایی کرد تا خط‌های ممکن را ببیند و من دنبال منبع آب گشتم. یک ساعت بعد با هفت لیتر برگشتم و آلکس چند دقیقه بعد با ایدهٔ خطی زیبا اما ترسناک آمد.
 
