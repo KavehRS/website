@@ -2,7 +2,7 @@
 Homepage teasers: newest non-redirect notes from site.blog (including climb reports).
 Do not hardcode titles in index.md — this include is the source of truth.
 {% endcomment %}
-{% assign latest_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
+{% assign latest_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
 <div class="home-columns">
   <div class="home-column">
     <h2><a href="{{ '/notes/' | relative_url }}">یادداشت‌ها</a></h2>

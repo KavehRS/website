@@ -121,22 +121,34 @@ def is_published_note(meta: dict[str, str]) -> bool:
     return True
 
 
-def list_published_articles(blog_dir: Path = BLOG_DIR, site: str = SITE) -> list[Article]:
+def list_published_articles(
+    blog_dir: Path = BLOG_DIR,
+    site: str = SITE,
+    *,
+    now: datetime | None = None,
+) -> list[Article]:
+    """Return visible notes, skipping future-dated files (matches site future: false)."""
     articles: list[Article] = []
-    if not blog_dir.is_dir():
-        return articles
-    for path in sorted(blog_dir.glob("*.md")) + sorted(blog_dir.glob("*.markdown")):
-        text = path.read_text(encoding="utf-8")
-        meta = parse_front_matter(text)
-        if not is_published_note(meta):
-            continue
-        date = parse_post_date(meta.get("date", ""), path.name)
-        if date is None:
-            continue
-        slug = path.stem
-        title = meta.get("title") or slug
-        url = f"{site.rstrip('/')}/blog/{slug}/"
-        articles.append(Article(path=path, date=date, slug=slug, url=url, title=title))
+    if blog_dir.is_dir():
+        cutoff = now or datetime.now(timezone.utc)
+        if cutoff.tzinfo is None:
+            cutoff = cutoff.replace(tzinfo=timezone.utc)
+        for path in sorted(blog_dir.glob("*.md")) + sorted(blog_dir.glob("*.markdown")):
+            text = path.read_text(encoding="utf-8")
+            meta = parse_front_matter(text)
+            if not is_published_note(meta):
+                continue
+            date = parse_post_date(meta.get("date", ""), path.name)
+            if date is None:
+                continue
+            if date.tzinfo is None:
+                date = date.replace(tzinfo=timezone.utc)
+            if date > cutoff:
+                continue
+            slug = path.stem
+            title = meta.get("title") or slug
+            url = f"{site.rstrip('/')}/blog/{slug}/"
+            articles.append(Article(path=path, date=date, slug=slug, url=url, title=title))
     articles.sort(key=lambda a: (a.date, a.slug))
     return articles
 
@@ -355,7 +367,7 @@ def run_feed_ping(
 
 
 def run_article_ping(*, dry_run: bool, now: datetime, blog_dir: Path = BLOG_DIR) -> int:
-    articles = list_published_articles(blog_dir=blog_dir)
+    articles = list_published_articles(blog_dir=blog_dir, now=now)
     if not articles:
         print("No published articles found under _blog/", file=sys.stderr)
         return 1

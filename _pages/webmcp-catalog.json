@@ -7,7 +7,7 @@ sitemap: false
   "site": {{ "/" | absolute_url | jsonify }},
   "notes_home": {{ "/notes/" | absolute_url | jsonify }},
   "notes": [
-    {%- assign items = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse -%}
+    {%- assign items = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse -%}
     {%- for post in items %}
     {
       "title": {{ post.title | jsonify }},

@@ -4,7 +4,7 @@ permalink: /feed.xml
 sitemap: false
 ---
 <?xml version="1.0" encoding="utf-8"?>
-{%- assign feed_posts = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.noindex != true" | sort: "date" | reverse -%}
+{%- assign feed_posts = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | where_exp: "post", "post.noindex != true" | sort: "date" | reverse -%}
 {%- assign newest = feed_posts | first -%}
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang | default: 'fa-IR' }}">
   <title type="text">{{ site.title | xml_escape }} — یادداشت‌ها</title>
