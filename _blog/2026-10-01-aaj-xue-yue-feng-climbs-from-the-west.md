@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "فانگ ژان و هی بینگ‌چن مسیر نیمه‌تمام Edelweiss Superdirect را روی رخ غربی Xue Yue Feng گشودند"
+title: "فانگ و هی مسیر نیمه‌تمام ادل‌وایس سوپردایرکت را روی رخ غربی شوئه یوئه فنگ گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان فانگ ژان: در ژوئیه ۲۰۲۵ فانگ و هی بینگ‌چن مسیر کمکی ۲۱۰ متری AD AI3 را روی دیوارهٔ یخی رخ غربی Xue Yue Feng صعود کردند و پیش از قله برگشتند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان فانگ ژان: در ژوئیه ۲۰۲۵ فانگ و هی بینگ‌چن مسیر نیمه‌تمام ۲۱۰ متری درجهٔ آلپی فرانسوی <span dir=\"ltr\">AD</span> یخ آلپی <span dir=\"ltr\">AI3</span> را روی دیوارهٔ یخی رخ غربی <span dir=\"ltr\" lang=\"en\">Xue Yue Feng</span> صعود کردند و پیش از قله برگشتند."
 date: 2026-10-01 11:33:00 +0330
 tags:
 - "American Alpine Journal"
@@ -44,9 +44,9 @@ image:
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217533-02.jpg" %}{% endcapture %}
 <figure class="source-photo">
 <img src="{{ _src | strip }}" alt="درهٔ فرعی شرق درهٔ Riwaugie با Xue Yue Feng" loading="lazy" decoding="async">
-<figcaption>در درهٔ فرعی شرق درهٔ <span dir="ltr" lang="en">Riwaugie</span>؛ (X) علامت <span dir="ltr" lang="en">Xue Yue Feng</span> است. عکس: <span dir="ltr" lang="en">Fang Zhan</span>.</figcaption>
+<figcaption>در درهٔ فرعی شرق درهٔ <span dir="ltr" lang="en">Riwaugie</span>؛ (<span dir="ltr">X</span>) علامت <span dir="ltr" lang="en">Xue Yue Feng</span> است. عکس: <span dir="ltr" lang="en">Fang Zhan</span>.</figcaption>
 </figure>
 
-صبح بعد، ۱۸ ژوئیه، بعد از شبی بی‌خواب به‌سوی دیوارهٔ یخ راه افتادیم. برگ‌شروند آسان بود و بعد طولی <span dir="ltr">AI2</span>. طول دوم حدود ده متر یخ یخچالی سخت با شیب ۸۰° داشت و طول سوم دهلیز تندی میان دو برج یخی بود و روی شیب‌های برفی بالا تمام شد. صعود مستقیم به قله ساده به‌نظر می‌رسید، اما هوا رو به خرابی بود، برف بالا مستعد بهمن می‌نمود، و ادامه تا قله یعنی فرود در تاریکی؛ که عاقلانه ندانستیم. از لنگرهای آبالاکوف فرود آمدیم و همان شب به کمپ ۱ برگشتیم. مسیر نیمه‌تمام نو را <span dir="ltr" lang="en">Edelweiss Superdirect</span> (۲۱۰ متر، <span dir="ltr">AD AI3</span>) نامیدیم.
+صبح بعد، ۱۸ ژوئیه، بعد از شبی بی‌خواب به‌سوی دیوارهٔ یخ راه افتادیم. برگ‌شروند آسان بود و بعد طولی <span dir="ltr">AI2</span>. طول دوم حدود ده متر یخ یخچالی سخت با شیب ۸۰° داشت و طول سوم دهلیز تندی میان دو برج یخی بود و روی شیب‌های برفی بالا تمام شد. صعود مستقیم به قله ساده به‌نظر می‌رسید، اما هوا رو به خرابی بود، برف بالا مستعد بهمن به نظر می‌رسید، و ادامه تا قله یعنی فرود در تاریکی؛ که عاقلانه ندانستیم. از لنگر‌های آبالاکوف فرود آمدیم و همان شب به کمپ ۱ برگشتیم. مسیر نیمه‌تمام نو را <span dir="ltr" lang="en">Edelweiss Superdirect</span> (۲۱۰ متر، درجهٔ آلپی فرانسوی <span dir="ltr">AD</span> یخ آلپی <span dir="ltr">AI3</span>) نامیدیم.
 
 — فانگ ژان (<span dir="ltr" lang="en">Fang Zhan</span>)، چین
