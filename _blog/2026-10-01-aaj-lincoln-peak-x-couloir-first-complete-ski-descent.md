@@ -36,14 +36,14 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217418-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="رخ جنوب‌غربی بالایی Lincoln Peak با مسیر اسکی X Couloir" loading="lazy" decoding="async">
-<figcaption>نمای نزدیک رخ جنوب‌غربی بالایی Lincoln Peak؛ مسیر اسکی آوریل ۲۰۲۵ از X Couloir مشخص است. عکس: <span dir="ltr" lang="en">John Scurlock</span>.</figcaption>
+<img src="{{ _src | strip }}" alt="رخ جنوب‌غربی بالایی لینکلن پیک با مسیر اسکی دهلیز X" loading="lazy" decoding="async">
+<figcaption>نمای نزدیک رخ جنوب‌غربی بالایی <span dir="ltr" lang="en">Lincoln Peak</span>؛ مسیر اسکی آوریل ۲۰۲۵ از <span dir="ltr" lang="en">X Couloir</span> مشخص است. عکس: <span dir="ltr" lang="en">John Scurlock</span>.</figcaption>
 </figure>
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217418-02.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="فرود اسکی X Couloir روی Lincoln Peak در روز فرود" loading="lazy" decoding="async">
-<figcaption>۲۵ فروردین ۱۴۰۴ (۱۴ آوریل ۲۰۲۵) اریک وهرلی احتمالاً اولین فرود کامل اسکی Lincoln Peak (۹۰۸۰ فوت به‌بالا) را از X Couloir رخ جنوب‌غربی گرفت. عکس همان روز فرود است.</figcaption>
+<img src="{{ _src | strip }}" alt="فرود اسکی دهلیز X روی لینکلن پیک در روز فرود" loading="lazy" decoding="async">
+<figcaption>۲۵ فروردین ۱۴۰۴ (۱۴ آوریل ۲۰۲۵) اریک وهرلی احتمالاً اولین فرود کامل اسکی <span dir="ltr" lang="en">Lincoln Peak</span> (۹۰۸۰ فوت به‌بالا) را از <span dir="ltr" lang="en">X Couloir</span> رخ جنوب‌غربی گرفت. عکس همان روز فرود است.</figcaption>
 </figure>
 
 — اریک وهرلی (<span dir="ltr" lang="en">Eric Wehrly</span>)
