@@ -33,11 +33,11 @@ image:
 
 ۱۸ سپتامبر، هرنان لوپز (<span dir="ltr" lang="es">Hernán López</span>)، خوزه ویال (<span dir="ltr" lang="es">José Vial</span>) و من—همه عضو باشگاه آندینو دانشگاهی (<span dir="ltr" lang="es">Club Andino Universitario</span>)—به‌سوی <span dir="ltr" lang="es">Cerro Socavones</span> راه افتادیم (۳٬۷۷۲ متر، <span dir="ltr">−34.4279، −70.2609</span>)، ۱۰۰ کیلومتر جنوب‌شرق سانتیاگو. از سه تلاش قبلی گروهی دیگر به رهبری هه‌رالدو دروگت (<span dir="ltr" lang="es">Heraldo Droguett</span>) و رائول پاوز (<span dir="ltr" lang="es">Raúl Pavez</span>) خبر داشتیم و نزدیک‌شدن مشابهی را دنبال کردیم. از جادهٔ درهٔ <span dir="ltr" lang="es">Las Leñas</span> به <span dir="ltr" lang="es">Cerro Alto de los Bueyes</span> (۳٬۰۶۴ متر)، شمال‌غرب سُوکاوونِس، بالا رفتیم، بعد ۲۰۰ متر از یال سنگی اکسپوز و شیب برفی پایین آمدیم تا جای کمپ پایه.
 
-روز بعد دو کیلومتر روی برف تراورس کردیم تا دهلیز غربی سُوکاوونِس؛ ۶۰۰ متر بالا رفتیم و بعد چپ (شمال) پیچیدیم. گروه دروگت سمت راست را امتحان کرده بود اما به یال قله نرسیده بود. انتهای دهلیز، روی یال شمال‌غربی، ۱۰۰ متر سنگ زدیم و زنجیره‌ای از کنج و گالی را وصل کردیم (تا درجهٔ UIAA <span dir="ltr">V+</span>). کیفیت سنگ نسبت به مسیرهای دیگر آند مرکزی بد نبود، اما سنگ شل هنوز رایج بود. ساعت ۱۳ باد و برف آمد؛ از مسیر صعود با سه رپیل پایین آمدیم.
+روز بعد دو کیلومتر روی برف تراورس کردیم تا دهلیز غربی سُوکاوونِس؛ ۶۰۰ متر بالا رفتیم و بعد چپ (شمال) پیچیدیم. گروه دروگت سمت راست را امتحان کرده بود اما به یال قله نرسیده بود. انتهای دهلیز، روی یال شمال‌غربی، ۱۰۰ متر سنگ زدیم و زنجیره‌ای از کنج و گالی را وصل کردیم (تا درجهٔ <span dir="ltr">UIAA</span> <span dir="ltr">V+</span>). کیفیت سنگ نسبت به مسیر‌های دیگر آند مرکزی بد نبود، اما سنگ شل هنوز رایج بود. ساعت ۱۳ باد و برف آمد؛ از مسیر صعود با سه رپیل پایین آمدیم.
 
-۳۱ اکتبر خوزه و من با امیل استفانی (<span dir="ltr" lang="es">Emil Stefani</span>) برگشتیم، همان نزدیک‌شدن. ۱ نوامبر از نقطهٔ قبلی روی یال شمال‌غربی، ۱۰۰ متر روی برفچال اکسپوز رخ شمالی پایین آمدیم. بعد دهلیز کوتاهی را دنبال کردیم، به رخ برفی شرقی وصل شدیم و ۲۰۰ متر بالاتر ساعت ۱۵ به قله رسیدیم. نشانه‌ای از صعود قبلی ندیدیم. مسیر صعود را برگشتیم و بعد از ۱۴٫۵ ساعت به کمپ رسیدیم.
+۳۱ اکتبر خوزه و من با امیل استفانی (<span dir="ltr" lang="es">Emil Stefani</span>) برگشتیم، همان نزدیک‌شدن. ۱ نوامبر از نقطهٔ قبلی روی یال شمال‌غربی، ۱۰۰ متر روی برفچال اکسپوز رخ شمالی پایین آمدیم. بعد دهلیز کوتاهی را دنبال کردیم، به رخ برفی شرقی وصل شدیم و ۲۰۰ متر بالا‌تر ساعت ۱۵ به قله رسیدیم. نشانه‌ای از صعود قبلی ندیدیم. مسیر صعود را برگشتیم و بعد از ۱۴٫۵ ساعت به کمپ رسیدیم.
 
-این قله برایم خاص بود؛ سُوکاوونِس از رانکاگوا (<span dir="ltr" lang="es">Rancagua</span>)، شهر زادگاهم، دیده می‌شود. آند مرکزی هنوز مسیرهای ناصعود زیاد دارد. قلهٔ شرقی Cerro Socavones سه کیلومتر جنوب‌شرق است؛ سنگ‌نوردان مشتاق باید از <span dir="ltr" lang="es">Cajón de Flores</span> سمت شرق امتحانش کنند.
+این قله برایم خاص بود؛ سُوکاوونِس از رانکاگوا (<span dir="ltr" lang="es">Rancagua</span>)، شهر زادگاهم، دیده می‌شود. آند مرکزی هنوز مسیر‌های ناصعود زیاد دارد. قلهٔ شرقی <span dir="ltr" lang="es">Cerro Socavones</span> سه کیلومتر جنوب‌شرق است؛ سنگ‌نوردان مشتاق باید از <span dir="ltr" lang="es">Cajón de Flores</span> سمت شرق امتحانش کنند.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217491-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
@@ -71,8 +71,8 @@ image:
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217491-06.jpg" %}{% endcapture %}
 <figure class="source-photo">
-<img src="{{ _src | strip }}" alt="آخرین مترها روی Cerro Socavones" loading="lazy" decoding="async">
-<figcaption>آخرین مترها روی <span dir="ltr" lang="es">Cerro Socavones</span>. عکس: <span dir="ltr" lang="es">Agustín Ferrer</span>.</figcaption>
+<img src="{{ _src | strip }}" alt="آخرین متر‌ها روی Cerro Socavones" loading="lazy" decoding="async">
+<figcaption>آخرین متر‌ها روی <span dir="ltr" lang="es">Cerro Socavones</span>. عکس: <span dir="ltr" lang="es">Agustín Ferrer</span>.</figcaption>
 </figure>
 
 — آگوستین فرر (<span dir="ltr" lang="es">Agustín Ferrer</span>)، شیلی

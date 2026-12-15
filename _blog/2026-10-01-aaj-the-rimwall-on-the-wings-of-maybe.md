@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "پاپرت و والش On the Wings of Maybe را روی The Rimwall آزاد کردند"
+title: "پاپرت و والش مسیر روی بال‌های شاید را روی The Rimwall آزاد کردند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان جان والش: ۷ سپتامبر ۲۰۲۵ با اینس پاپرت مسیر On the Wings of Maybe (۴۰۰ متر، 5.12+/5.13-) را روی The Rimwall نزدیک کنمور کاملاً آزاد کردند."
@@ -31,7 +31,7 @@ image:
 
 کانادا، آلبرتا، راکی کانادا · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷
 
-<span dir="ltr" lang="en">On the Wings of Maybe</span> (۴۰۰ متر، <span dir="ltr">5.12+/5.13-</span>) سنگ‌نوردی آلپی روی <span dir="ltr" lang="en">The Rimwall</span> است، قلهٔ ۲٬۶۸۰ متری آهک باکیفیت <span dir="ltr" lang="en">Palliser</span> در رشتهٔ <span dir="ltr" lang="en">Goat Range</span>، درست جنوب‌غرب کنمور (<span dir="ltr" lang="en">Canmore</span>). رخ شرقی عمودی ۴۰۰ متر ارتفاع دارد و دست‌کم سه برابر عرض، رو به درهٔ دست‌نخوردهٔ <span dir="ltr" lang="en">Wind Valley</span>. هنگام نوشتن این گزارش پنج یا شش خط دیگر روی صخره هست، بیشتر ۱۰۰ تا ۸۰۰ متر چپ مسیر نو. تندترین و بلندترین بخش <span dir="ltr" lang="en">Rimwall</span> شاقول زیر قله می‌افتد؛ مسیر از همین‌جا بالا می‌رود.
+<span dir="ltr" lang="en">On the Wings of Maybe</span> (۴۰۰ متر، <span dir="ltr">5.12+/5.13-</span>) سنگ‌نوردی آلپی روی <span dir="ltr" lang="en">The Rimwall</span> است، قلهٔ ۲٬۶۸۰ متری آهک باکیفیت <span dir="ltr" lang="en">Palliser</span> در رشتهٔ <span dir="ltr" lang="en">Goat Range</span>، درست جنوب‌غرب کنمور (<span dir="ltr" lang="en">Canmore</span>). رخ شرقی عمودی ۴۰۰ متر ارتفاع دارد و دست‌کم سه برابر عرض، رو به درهٔ دست‌نخوردهٔ <span dir="ltr" lang="en">Wind Valley</span>. هنگام نوشتن این گزارش پنج یا شش خط دیگر روی صخره هست، بیشتر ۱۰۰ تا ۸۰۰ متر چپ مسیر نو. تند‌ترین و بلند‌ترین بخش <span dir="ltr" lang="en">Rimwall</span> شاقول زیر قله می‌افتد؛ مسیر از همین‌جا بالا می‌رود.
 
 اینس پاپرت (<span dir="ltr" lang="de">Ines Papert</span>، آلمان) و من کل مسیر را ۷ سپتامبر ۲۰۲۵ آزاد کردیم، اما گشودن خط کار تیمی چندساله بود. ۲۰۱۸ و ۲۰۱۹، پیت هوانگ (<span dir="ltr" lang="en">Pete Hoang</span>) و من هشت طول اول را از پایین (<span dir="ltr" lang="en">ground-up</span>) گشودیم، با حداقل بولت، و هفت طول اول را ردپوینت کردیم. پیت بعد کفش سنگ را با دوچرخهٔ کوهستان عوض کرد و هنوز به دنیای سنگ‌نوردی برنگشته.
 

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "لاول، نادلر و گرین Shits and Glitters را روی Four Gables گشودند"
+title: "لاول، نادلر و گرین مسیر «آشغال و اکلیل» را روی Four Gables گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان زک لاول: ۶ ژوئیهٔ ۲۰۲۵ با سید نادلر و سارا گرین مسیر ۸۰۰ فوتی Shits and Glitters (۷ طول، 5.10a) را روی رخ جنوب‌شرقی Four Gables گشودند."
@@ -33,7 +33,7 @@ image:
 
 «زک، اسم را از قبل فکر کرده‌ایم،» نامزدم سید نادلر (<span dir="ltr" lang="en">Syd Knadler</span>) وقتی مانتل به فلات قلهٔ <span dir="ltr" lang="en">Four Gables</span> زد (حدود ۱۲٬۷۲۰ فوت) گفت. «<span dir="ltr" lang="en">Shits and Glitters</span>!» بالا سید و سارا گرین (<span dir="ltr" lang="en">Sara Green</span>) لبخند زدند چون رنگ صورت‌شان در آفتاب برق می‌زد. چون این اولین‌بار بود که اولین صعود می‌گرفتند، حق بود نام‌گذاری مسیر با آن‌ها باشد.
 
-بعد از نزدیک‌شدن شش‌میلی از تریل‌هد <span dir="ltr" lang="en">Horton Lakes</span>، ۶ ژوئیه <span dir="ltr" lang="en">Shits and Glitters</span> را گشودیم (۸۰۰ فوت، ۷ طول، <span dir="ltr">5.10a</span>)، روی پانل‌های گرانیت تمیز رخ جنوب‌شرقی قله، با کمی اسکرمل برای وصل هدوال پایین و بالا. [این رخ به بالای <span dir="ltr" lang="en">Four Gables</span> می‌رسد؛ بیشتر مسیرهای فنی این توده رخ شرقی بزرگ منتهی به نقطهٔ بالاتر معروف به <span dir="ltr" lang="en">Four Gables South</span> را صعود می‌کنند.] بهترین سنگ‌نوردی طول‌های پایانی بود، شکاف‌های عالی روی سپر تندشونده. فرود طولانی غیر فنی جنوب و شرق لبخند دخترهای اکلیل را برد، اما امیدوارم فقط بخش خوب را به خاطر بسپارند و برای ماجرای دیگر آماده باشند.
+بعد از نزدیک‌شدن شش‌میلی از تریل‌هد <span dir="ltr" lang="en">Horton Lakes</span>، ۶ ژوئیه <span dir="ltr" lang="en">Shits and Glitters</span> را گشودیم (۸۰۰ فوت، ۷ طول، <span dir="ltr">5.10a</span>)، روی پانل‌های گرانیت تمیز رخ جنوب‌شرقی قله، با کمی اسکرمل برای وصل هدوال پایین و بالا. [این رخ به بالای <span dir="ltr" lang="en">Four Gables</span> می‌رسد؛ بیشتر مسیر‌های فنی این توده رخ شرقی بزرگ منتهی به نقطهٔ بالا‌تر معروف به <span dir="ltr" lang="en">Four Gables South</span> را صعود می‌کنند.] به‌‌ترین سنگ‌نوردی طول‌های پایانی بود، شکاف‌های عالی روی سپر تندشونده. فرود طولانی غیر فنی جنوب و شرق لبخند دختر‌های اکلیل را برد، اما امیدوارم فقط بخش خوب را به خاطر بسپارند و برای ماجرای دیگر آماده باشند.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217512-01.jpg" %}{% endcapture %}
 <figure class="source-photo">

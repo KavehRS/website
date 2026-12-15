@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "چانگ، کوپر، هرست و وودال Aegir Sanction را پای Aegir Peak گشودند"
+title: "چانگ، کوپر، هرست و وودال مسیر تحریم اِگیر را پای Aegir Peak گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶: اوت ۲۰۲۵ سینتیا چانگ، الک کوپر، مارک هرست و لورا وودال مسیر هشت‌طولهٔ Aegir Sanction (۴۰۰ متر، 5.8 R A0) را روی اسلب‌های رو به شرق پای Aegir Peak گشودند."
