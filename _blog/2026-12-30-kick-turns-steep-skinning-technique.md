@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-04-what-is-ski-mountaineering/
   - title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
     url: /blog/2026-12-04-skimo-technical-glossary/
-# image:
+image:
+  path: /assets/blog/2026-12-30-kick-turns-steep-skinning-technique/colchuck-spring-tour.jpg
+  alt: "رد اسکی روی برفچال بهاری یخچال کولچاک در پای دیواره‌های گرانیتی."
+  width: 1800
+  height: 1352
+  caption: 'تور اسکی بهاری روی یخچال کولچاک. عکس از <span dir="ltr" lang="en">Buidhe</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Colchuck_Glacier_ski_tour_(24_May_2025)_(14582).jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **پیچ پای** (چرخش تقریباً ۱۸۰ درجه روی جا: یک اسکی را کامل بلند کنید، بچرخانید و دوباره روی برف بگذارید تا جهت مسیر عوض شود؛ آلمانی <span dir="ltr" lang="de">Spitzkehre</span>) و پوست‌کشی تند به کوهنورد با اسکی اجازه می‌دهد که روی مسیر سفت یا باریک بدون بوت‌پکینگ غیرضروری (صعود پیاده با اسکی روی کوله) جهت عوض کند. تکنیک روان افت‌هایی را کم می‌کند که زانو را آسیب می‌زنند و گروه را معطل می‌کنند. ببینید [<span dir="ltr" lang="en">kick turn</span>](https://skimo.info/glossary/kick-turn/) و [راهنمای تکنیک صعود](https://skimo.info/guides/uphill-skinning-kick-turns-transitions/).

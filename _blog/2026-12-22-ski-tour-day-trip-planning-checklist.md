@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-27-pack-weight-day-tour-essentials/
   - title: "برای شروع اسکی تورینگ چقدر باید خوب اسکی کنید؟"
     url: /blog/2026-12-18-how-good-to-start-ski-touring/
-# image:
+image:
+  path: /assets/blog/2026-12-22-ski-tour-day-trip-planning-checklist/touring-skis-pack.jpg
+  alt: "جفت اسکی تورینگ با فیکس پین، باتوم و کوله‌پشتی تورینگ روی برف."
+  width: 1800
+  height: 1350
+  caption: 'تجهیزات اسکی تورینگ روی برف. عکس از <span dir="ltr" lang="en">Tigerente</span> (<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener"><span dir="ltr">CC BY 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Tourenski_Hinteregger_Alm_20050206a.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **چک‌لیست برنامه‌ریزی تور یک‌روزه** یعنی ایستگاه‌های تکرارپذیر بسازید که هوای کوهستان، [پیش‌بینی خطر بهمن](/blog/2026-12-08-how-to-read-an-avalanche-bulletin/) و مشاهدهٔ میدان را وصل کنند تا گروه بتواند با وضوح مشترک بایستد، عوض کند یا ادامه دهد — نه با فرض خاموش زیر فشار طلوع.

@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-10-avalanche-danger-levels-explained/
   - title: "ازدحام تعطیلات و زمین بهمن‌خیز در تور اسکی"
     url: /blog/2026-12-31-holiday-crowding-avalanche-terrain-ski-touring/
-# image:
+image:
+  path: /assets/blog/2026-12-19-human-factors-avalanche-accidents-ski-touring/avalanche-rescue-training.jpg
+  alt: "کوهنوردان با اسکی روی شیب برفی در حال تمرین جست‌وجو با ترنسیور بهمن."
+  width: 1800
+  height: 1200
+  caption: 'تمرین جست‌وجو با ترنسیور بهمن و امداد و نجات همراهان در آلپ. عکس از <span dir="ltr" lang="de">Hp.Baumeler</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Ausbildung_zur_Suche_nach_Lawinenversch%C3%BCtteten.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **عوامل انسانی در حوادث بهمن** همان سوگیری‌های ادراک و فشار‌های اجتماعی‌اند — آشنایی، کمیابی پودر، هالهٔ اقتدار و هزینهٔ غرق‌شده (زمان یا پولی که رفته و برنمی‌گردد) — که کوهنورد با اسکی را به زمینی می‌برند که خواندن پیش‌بینی‌اش در غیر این صورت رد می‌کرد؛ نام بردن از این تله‌ها و ارزان کردن مخالفت به‌اندازهٔ همراه داشتن ابزار نجات لازم است.

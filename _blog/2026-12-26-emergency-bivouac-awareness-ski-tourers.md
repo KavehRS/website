@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-27-pack-weight-day-tour-essentials/
   - title: "آیا اسکی تورینگ تنهایی خطرناک است؟ ریسک انفرادی برای کوهنورد با اسکی"
     url: /blog/2026-12-17-is-ski-touring-dangerous-alone/
-# image:
+image:
+  path: /assets/blog/2026-12-26-emergency-bivouac-awareness-ski-tourers/konstanzer-winterraum.jpg
+  alt: "اتاق زمستانی پناهگاه کنستانسر از شمال‌شرق در برف."
+  width: 1800
+  height: 1350
+  caption: 'اتاق زمستانی پناهگاه کنستانسر. عکس از <span dir="ltr" lang="en">Heinrich Stürzl</span> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener"><span dir="ltr">CC BY-SA 3.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Konstanzer_H%C3%BCtte_Winterraum_von_NO.JPG" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **آگاهی از بیواک اضطراری** (شب‌مانی اضطراری و بی‌برنامه در کوه) برای کوهنورد با اسکی یعنی احتمال نیاز به آن را کم کنید — و حداقلی همراه ببرید که شب برنامه‌ریزی‌نشده را قابل بقا کند. دعوت به اردو زدن بی‌خیال در زمین بهمن‌خیز نیست. آموزش در انتظار بازبینی متخصص مستقل است.

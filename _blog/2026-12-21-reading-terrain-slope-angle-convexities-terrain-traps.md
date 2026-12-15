@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-10-avalanche-danger-levels-explained/
   - title: "چارچوب‌های تصمیم بهمن برای کوهنورد با اسکی؛ ۳×۳، روش کاهش و Stop or Go"
     url: /blog/2026-12-16-avalanche-decision-frameworks-3x3-reduction-stop-or-go/
-# image:
+image:
+  path: /assets/blog/2026-12-21-reading-terrain-slope-angle-convexities-terrain-traps/south-tyrol-avalanche.jpg
+  alt: "شیب بهمن‌زده در تیرول جنوبی با آوار برفی نمایان."
+  width: 1800
+  height: 1350
+  caption: 'آوار بهمن در تیرول جنوبی. عکس از <span dir="ltr" lang="en">Derrellwilliams</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Avalanche_in_South_Tyrol_01.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **خواندن زمین** یعنی ایستگاه‌های تکرارپذیر بسازید که هوای کوهستان، [پیش‌بینی خطر بهمن](/blog/2026-12-08-how-to-read-an-avalanche-bulletin/) و مشاهدهٔ میدان را به شکل‌های زیر پا وصل کنند — زاویهٔ شیب، محدب بودن (برآمدگی که شیب را تندتر می‌کند)، تلهٔ زمین (گودال یا پای پرتگاه که آوار را عمیق می‌کند) — تا گروه بتواند با وضوح مشترک بایستد، عوض کند یا ادامه دهد، نه با فرض خاموش.

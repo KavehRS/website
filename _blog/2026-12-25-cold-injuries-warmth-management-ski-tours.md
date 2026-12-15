@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-26-emergency-bivouac-awareness-ski-tourers/
   - title: "وزن کوله و ضروریات تور یک‌روزه"
     url: /blog/2026-12-27-pack-weight-day-tour-essentials/
-# image:
+image:
+  path: /assets/blog/2026-12-25-cold-injuries-warmth-management-ski-tours/hokkaido-asahidake-winter.jpg
+  alt: "دامنه‌های آتشفشانی پربرف کوه آساهی (آساهیدکه) در دایسه‌تسوزان هوکایدو."
+  width: 1800
+  height: 1200
+  caption: 'کوه آساهیدکه در زمستان، هوکایدو. عکس از <span dir="ltr" lang="en">Tzu-hsun, Hsu</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Remote_views_of_Mount_Asahi_from_Tsudatami.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **آسیب‌های سرمایی و مدیریت گرما** در تور اسکی دربارهٔ پیشگیری‌اند: کنترل رطوبت، محافظت از باد، تشخیص زودهنگام بی‌حسی، و ایستادن برای درست کردن مشکل پیش از آن‌که اضطراری شود. آموزش در انتظار بازبینی متخصص مستقل است — توصیهٔ پزشکی نیست.

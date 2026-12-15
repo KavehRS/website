@@ -32,7 +32,12 @@ related:
     url: /blog/2026-12-27-pack-weight-day-tour-essentials/
   - title: "برای شروع اسکی تورینگ چقدر باید خوب اسکی کنید؟"
     url: /blog/2026-12-18-how-good-to-start-ski-touring/
-# image:
+image:
+  path: /assets/blog/2026-12-29-ski-crampons-harscheisen-when-how/ski-crampons-harscheisen.jpg
+  alt: "جفت کرامپون اسکی آلومینیومی (هارش‌آیزن) با دندانه‌های کناری برای گیرایی روی برف سفت."
+  width: 1800
+  height: 1088
+  caption: 'کرامپون اسکی آلومینیومی (<span dir="ltr" lang="de">Harscheisen</span>). عکس از <span dir="ltr" lang="en">Amada44</span> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener"><span dir="ltr">CC BY-SA 4.0</span></a>) — <a href="https://commons.wikimedia.org/wiki/File:Harscheisen_-_0867.jpg" rel="noopener"><span dir="ltr">Wikimedia Commons</span></a>'
 ---
 
 **پاسخ کوتاه:** **کرامپون اسکی** (<span dir="ltr" lang="de">Harscheisen</span> — دندانه‌های فلزی جداشدنی که زیر اسکی قفل می‌شوند) روی برف سفت هنگام پوست‌کشی گیرایی لبه می‌دهد. جایگزین خواندن زمان پیاده رفتن با کرامپون کفش نیست، و دلیل صعود شیب یخ‌زدهٔ بهمن‌خیز هم نیست. ببینید [مدخل واژه‌نامهٔ کرامپون اسکی](https://skimo.info/glossary/ski-crampons/) و [واژه‌نامهٔ فارسی](/blog/2026-12-04-skimo-technical-glossary/).
