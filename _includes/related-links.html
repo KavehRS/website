@@ -31,7 +31,7 @@ Public UI: «یادداشت‌های مرتبط :» + flat list.
   {% if has_tags or has_cats %}
   {% assign ranked_entries = '' %}
   {% for post in site.blog %}
-    {% if post.layout != 'redirect' and post.url != page.url %}
+    {% if post.layout != 'redirect' and post.url != page.url and post.date <= site.time %}
       {% assign overlap = 0 %}
       {% if has_tags and post.tags %}
         {% for tag in page_tags %}

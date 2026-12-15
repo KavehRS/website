@@ -1,0 +1,38 @@
+# Daily GitHub Pages rebuild so future-dated notes (future: false) become
+# visible on their publication day at 06:00 UTC — matching the skimo.info
+# pre-generated content cadence.
+#
+# Do not modify search-pings.yml here. Hourly ping automation (when enabled)
+# or the skimo.info fallback remain separate.
+
+name: Scheduled Pages rebuild
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+
+concurrency:
+  group: pages-rebuild
+  cancel-in-progress: false
+
+jobs:
+  request-rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          # Classic branch-based Pages: POST /pages/builds queues a rebuild
+          # from the configured source without an empty commit.
+          gh api \
+            --method POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            "repos/${{ github.repository }}/pages/builds"

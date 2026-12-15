@@ -155,7 +155,7 @@
 {% endif %}
 
 {% if page.url == '/notes/' or page.url == '/blog/' %}
-{% assign hub_items = site.blog | where_exp: "post", "post.layout != 'redirect'" %}
+{% assign hub_items = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

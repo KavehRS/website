@@ -43,13 +43,15 @@ class ArticleSlotTests(unittest.TestCase):
                 ("2019-01-01-older.md", "2019-01-01"),
                 ("2021-06-15-newest.md", "2021-06-15"),
                 ("skip-redirect.md", "2018-01-01"),
+                ("2099-01-01-future.md", "2099-01-01 06:00:00 +0000"),
             ]:
                 layout = "redirect" if "redirect" in name else "post"
                 (blog / name).write_text(
                     f"---\nlayout: {layout}\ntitle: \"{name}\"\ndate: {day}\n---\nbody\n",
                     encoding="utf-8",
                 )
-            articles = sp.list_published_articles(blog_dir=blog)
+            now = datetime(2026, 12, 15, 14, 0, 0, tzinfo=timezone.utc)
+            articles = sp.list_published_articles(blog_dir=blog, now=now)
             self.assertEqual([a.slug for a in articles], ["2019-01-01-older", "2020-01-02-newer", "2021-06-15-newest"])
             start = datetime(2026, 12, 5, 20, 0, 0, tzinfo=timezone.utc)
             self.assertEqual(sp.select_article(articles, start, start).slug, "2019-01-01-older")
@@ -61,6 +63,11 @@ class ArticleSlotTests(unittest.TestCase):
                 sp.select_article(articles, start + timedelta(hours=99), start).slug,
                 "2021-06-15-newest",
             )
+            future_visible = sp.list_published_articles(
+                blog_dir=blog,
+                now=datetime(2099, 1, 1, 7, 0, 0, tzinfo=timezone.utc),
+            )
+            self.assertIn("2099-01-01-future", [a.slug for a in future_visible])
 
 
 class FeedValidationTests(unittest.TestCase):

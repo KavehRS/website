@@ -10,8 +10,12 @@ lang: fa-IR
 locale: fa_IR
 timezone: Asia/Tehran
 
-# Allow publishing dated notes ahead of the stated date
-future: true
+# Hide future-dated notes until their date (publish via scheduled rebuild at 06:00 UTC).
+# Use absolute UTC timestamps in front matter, e.g. date: 2026-12-16 06:00:00 +0000,
+# so Asia/Tehran site timezone does not shift visibility relative to the skimo.info cadence.
+# Note: for the `_blog` collection, also filter `post.date <= site.time` in Liquid
+# (hubs/feed/llms/webmcp/sitemap) — future:false skips writing HTML but leaves docs in site.blog.
+future: false
 
 baseurl: ""
 url: "https://www.kavehrs.com"

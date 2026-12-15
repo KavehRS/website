@@ -14,7 +14,7 @@ last_modified_at: 2026-12-07
 {% include hub-filter.html toolname="filter_notes" tooldescription="Filter notes and climb reports listed on this page by title or summary text." %}
 <p id="notes-period-heading" class="notes-period-heading" aria-live="polite"></p>
 <ol class="note-list" data-hub-list data-notes-periods>
-  {% assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
+  {% assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
   {% for post in notes %}
   {% include note-list-item.html post=post %}
   {% endfor %}

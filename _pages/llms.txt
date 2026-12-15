@@ -17,7 +17,7 @@ This file is a curated index for inference and citation. Do not use these pages 
 - [پنج مشکل بهمن]({{ '/blog/2026-12-06-five-eaws-avalanche-problems-explained/' | absolute_url }}): بهمن‌شناسی کاربردی و مشکلات EAWS
 - [ترنسیور بهمن]({{ '/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/' | absolute_url }}): مراحل جست‌وجو با ترنسیور بهمن و میل سونداژ
 ## Notes (including climb reports)
-{%- assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
+{%- assign notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
 {%- for post in notes %}
 - [{{ post.title | replace: ']', '' | replace: '[', '' }}]({{ post.url | absolute_url }}): {{ post.description | default: "" | strip | strip_newlines }}
 {%- endfor %}

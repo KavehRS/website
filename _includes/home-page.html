@@ -153,7 +153,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
   <div class="band-inner">
     <p class="eyebrow eyebrow-pine">Notes</p>
     <h2>Recent notes &amp; climb reports</h2>
-    {% assign latest_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | sort: "date" | reverse %}
+    {% assign latest_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
     {% if latest_notes.size > 0 %}
     <ol class="note-list">
       {% for post in latest_notes limit: 4 %}
