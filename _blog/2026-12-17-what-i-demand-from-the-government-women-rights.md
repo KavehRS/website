@@ -17,7 +17,7 @@ related:
     url: /blog/2008-08-18-bags-in-hand-nation-house/
   - title: سکوت غیرت نواب صفوی در برابر مرگ دکتر زهرا بنی‌یعقوب
     url: /blog/2008-08-08-silence-over-zahra-bani-yaqub/
-  - title: كيهان اگر بگذارد، بسيارند معتقدان به برابري
+  - title: كيهان اگر بگذارد، بسيارند معتقدند به برابري
     url: /blog/2008-10-22-kayhan-if-it-allows/
 ---
 
