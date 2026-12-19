@@ -13,7 +13,8 @@ sitemap: false
   <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
   <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html"/>
   <id>{{ '/feed.xml' | absolute_url }}</id>
-  <updated>{{ newest.last_modified_at | default: newest.date | default: site.time | date_to_xmlschema }}</updated>
+  {%- capture feed_updated %}{% include hub-lastmod.html %}{% endcapture -%}
+  <updated>{{ feed_updated | strip | default: newest.date | date_to_xmlschema }}</updated>
   <author>
     <name>{{ site.author.name | xml_escape }}</name>
     <uri>{{ site.url | xml_escape }}</uri>

@@ -9,7 +9,8 @@ feed is a discovery surface, and the canonical text stays on the page.
     <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
     <id>{{ post.url | absolute_url }}</id>
     <published>{{ post.date | date_to_xmlschema }}</published>
-    <updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+    {%- capture post_lastmod %}{% include note-lastmod.html doc=post %}{% endcapture -%}
+    <updated>{{ post_lastmod | strip | date_to_xmlschema }}</updated>
     <author><name>{{ site.author.name | xml_escape }}</name></author>
     <summary type="html">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | xml_escape }}</summary>
     {%- assign enclosure = post.image.path | default: post.image -%}

@@ -25,7 +25,7 @@ translation_of:
 image:
   file: aaj-13201217603-01.jpg
   alt: "بخش هوک نازک بالای Balin’s Roof روی Cardiac Arrest"
-  caption: "بخش هوک نازک بالای Balin’s Roof روی Cardiac Arrest. عکس: <span dir="ltr" lang="en">Tom Evans</span>."
+  caption: "بخش هوک نازک بالای Balin’s Roof روی Cardiac Arrest. عکس: <span dir=\"ltr\" lang=\"en\">Tom Evans</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-el-capitan-cardiac-arrest-solo-first-ascent/aaj-13201217603-01.jpg
 ---
 

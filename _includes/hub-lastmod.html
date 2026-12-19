@@ -1,0 +1,27 @@
+{% comment %}
+Newest real update among published notes, plus the /notes/ page last_modified_at.
+Looks up notes.md explicitly so sitemap/feed includes are not tied to `page`.
+Future-dated notes (date > site.time) are ignored. Never uses site.time.
+{% endcomment %}
+{%- assign _hub_page = site.pages | where: "url", "/notes/" | first -%}
+{%- if _hub_page == nil -%}
+  {%- assign _hub_page = site.html_pages | where: "url", "/notes/" | first -%}
+{%- endif -%}
+{%- assign _hub_best = _hub_page.last_modified_at -%}
+{%- assign _hub_best_ts = 0 -%}
+{%- if _hub_best -%}
+  {%- assign _hub_best_ts = _hub_best | date: '%s' | plus: 0 -%}
+{%- endif -%}
+{%- assign _hub_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" -%}
+{%- for post in _hub_notes -%}
+  {%- capture _hub_cand -%}{% include note-lastmod.html doc=post %}{%- endcapture -%}
+  {%- assign _hub_cand = _hub_cand | strip -%}
+  {%- if _hub_cand != empty -%}
+    {%- assign _hub_ts = _hub_cand | date: '%s' | plus: 0 -%}
+    {%- if _hub_ts > _hub_best_ts -%}
+      {%- assign _hub_best_ts = _hub_ts -%}
+      {%- assign _hub_best = _hub_cand -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- _hub_best -}}

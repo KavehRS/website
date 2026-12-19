@@ -138,4 +138,11 @@ Owner follow-up left: Cloudflare Email Routing MX is present but routing is unco
 - Hosted the remaining external Blogger image from `2008-08-08-silence-over-zahra-bani-yaqub` locally under `assets/blog/2008-08-08-silence-over-zahra-bani-yaqub/zahra-bani-yaqub.jpg` (197×256) with explicit `width`/`height` for CLS; refreshed `_data/image_dims.yml`.
 - Cloudflare Page Rules: 301 for `/blog` hub only (not individual `/blog/:path/` note URLs).
 
+## 2026-12-19 — Crawl defects: AAJ YAML + sitemap lastmod
+
+- Sources: Google Search Central sitemap lastmod (updated 2026-12-07), Bing Webmaster Guidelines (IndexNow + lastmod freshness), schema.org `BlogPosting`.
+- Repaired nested unescaped quotes in front matter of 11 AAJ group-12 notes so title/description/date/tags parse. Bodies unchanged. Reader dates stay Jalali ۹ مهر ۱۴۰۵.
+- Sitemap/feed/JSON-LD lastmod for AAJ notes now uses git dates on this site (`_data/blog_site_lastmod.yml`), not the journal date `2026-10-01`. `/notes/` lastmod is the newest published-note update, not the stale `2026-12-07` stamp.
+- Future-dated notes remain omitted (`future: false` + `date <= site.time`). PR #114 untouched.
+
 

@@ -24,7 +24,7 @@ translation_of:
 image:
   file: aaj-13201217616-01.jpg
   alt: "روی قلهٔ Felsenbrüder در منطقهٔ Bajdah"
-  caption: "روی قلهٔ Felsenbrüder در منطقهٔ Bajdah. عکس: <span dir="ltr" lang="en">Daniel Hahn</span>."
+  caption: "روی قلهٔ Felsenbrüder در منطقهٔ Bajdah. عکس: <span dir=\"ltr\" lang=\"en\">Daniel Hahn</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-12-first-ascents-in-saudi-arabia/aaj-13201217616-01.jpg
 ---
 

@@ -3,7 +3,7 @@ layout: post
 title: "مایلز موزر، ترور آنتس و هری کینارد مسیر تغییر پارادایم را روی Central Tower گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان مایلز موزر: در دو فصل روی رخ شرقی <span dir="ltr" lang="en">Central Tower of Paine</span> مسیر Paradigm Shift (VII 5.12+ A2) را گشودند؛ ۴۱ روز روی دیواره."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان مایلز موزر: در دو فصل روی رخ شرقی <span dir=\"ltr\" lang=\"en\">Central Tower of Paine</span> مسیر Paradigm Shift (VII 5.12+ A2) را گشودند؛ ۴۱ روز روی دیواره."
 date: 2026-10-01 10:43:00 +0330
 tags:
 - "American Alpine Journal"
@@ -15,11 +15,11 @@ aaj_slug: 2026-10-01-aaj-central-tower-of-paine-paradigm-shift
 aaj_id: '13201217483'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217483
-original_title: "<span dir="ltr" lang="en">Central Tower of Paine</span>, Paradigm Shift"
+original_title: "<span dir=\"ltr\" lang=\"en\">Central Tower of Paine</span>, Paradigm Shift"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/central-tower-of-paine-paradigm-shift/
   lang: en
-  title: "<span dir="ltr" lang="en">Central Tower of Paine</span>, Paradigm Shift"
+  title: "<span dir=\"ltr\" lang=\"en\">Central Tower of Paine</span>, Paradigm Shift"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:

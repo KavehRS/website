@@ -8,6 +8,8 @@ sitemap: false
 {%- comment -%}
 Custom sitemap: classic Pages keeps future-dated collection docs in site.blog
 even when future: false skips writing their HTML. Omit docs dated after site.time.
+lastmod uses last_modified_at, then the day the note changed on this site
+(_data/blog_site_lastmod.yml), then the document date.
 {%- endcomment -%}
 {%- assign collections = site.collections | where_exp: 'collection', 'collection.output != false' -%}
 {%- for collection in collections -%}
@@ -15,8 +17,10 @@ even when future: false skips writing their HTML. Omit docs dated after site.tim
   {%- for doc in docs %}
   <url>
     <loc>{{ doc.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
-    {%- if doc.last_modified_at or doc.date %}
-    <lastmod>{{ doc.last_modified_at | default: doc.date | date_to_xmlschema }}</lastmod>
+    {%- capture doc_lastmod %}{% include note-lastmod.html doc=doc %}{% endcapture -%}
+    {%- assign doc_lastmod = doc_lastmod | strip -%}
+    {%- if doc_lastmod != empty %}
+    <lastmod>{{ doc_lastmod | date_to_xmlschema }}</lastmod>
     {%- endif %}
   </url>
   {%- endfor -%}
@@ -25,7 +29,13 @@ even when future: false skips writing their HTML. Omit docs dated after site.tim
 {%- for page in pages %}
   <url>
     <loc>{{ page.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
-    {%- if page.last_modified_at %}
+    {%- if page.url == '/notes/' %}
+    {%- capture notes_lastmod %}{% include hub-lastmod.html %}{% endcapture -%}
+    {%- assign notes_lastmod = notes_lastmod | strip -%}
+    {%- if notes_lastmod != empty %}
+    <lastmod>{{ notes_lastmod | date_to_xmlschema }}</lastmod>
+    {%- endif %}
+    {%- elsif page.last_modified_at %}
     <lastmod>{{ page.last_modified_at | date_to_xmlschema }}</lastmod>
     {%- endif %}
   </url>

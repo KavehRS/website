@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "تریش مثنی و براندون آدامز مسیر باسن‌های پولادی را روی دیوارهٔ رنگ‌وار (<span dir="ltr" lang="en">Iridescent Wall</span>) گشودند"
+title: "تریش مثنی و براندون آدامز مسیر باسن‌های پولادی را روی دیوارهٔ رنگ‌وار (<span dir=\"ltr\" lang=\"en\">Iridescent Wall</span>) گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان تریش مثنی: با براندون آدامز مسیر ۱۰۰۰ فوتی Buns of Steel (۷ طول، IV 5.11b) را روی <span dir="ltr" lang="en">Iridescent Wall</span>، <span dir="ltr" lang="en">Spur</span>ی از <span dir="ltr" lang="en">Mt. Le Conte</span> در <span dir="ltr" lang="en">High Sierra</span> گشودند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان تریش مثنی: با براندون آدامز مسیر ۱۰۰۰ فوتی Buns of Steel (۷ طول، IV 5.11b) را روی <span dir=\"ltr\" lang=\"en\">Iridescent Wall</span>، <span dir=\"ltr\" lang=\"en\">Spur</span>ی از <span dir=\"ltr\" lang=\"en\">Mt. Le Conte</span> در <span dir=\"ltr\" lang=\"en\">High Sierra</span> گشودند."
 date: 2026-10-01 12:46:00 +0330
 tags:
 - "American Alpine Journal"
@@ -15,17 +15,17 @@ aaj_slug: 2026-10-01-aaj-mt-le-conte-iridescent-wall-buns-of-steel
 aaj_id: '13201217606'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217606
-original_title: "<span dir="ltr" lang="en">Mt. Le Conte</span>, <span dir="ltr" lang="en">Iridescent Wall</span>, Buns of Steel"
+original_title: "<span dir=\"ltr\" lang=\"en\">Mt. Le Conte</span>, <span dir=\"ltr\" lang=\"en\">Iridescent Wall</span>, Buns of Steel"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/mt-le-conte-iridescent-wall-buns-of-steel/
   lang: en
-  title: "<span dir="ltr" lang="en">Mt. Le Conte</span>, <span dir="ltr" lang="en">Iridescent Wall</span>, Buns of Steel"
+  title: "<span dir=\"ltr\" lang=\"en\">Mt. Le Conte</span>, <span dir=\"ltr\" lang=\"en\">Iridescent Wall</span>, Buns of Steel"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217606-01.jpg
-  alt: "<span dir="ltr" lang="en">Iridescent Wall</span> روی <span dir="ltr" lang="en">Spur</span>ی از <span dir="ltr" lang="en">Mt. Le Conte</span> با چهار مسیر"
-  caption: "<span dir="ltr" lang="en">Iridescent Wall</span> روی <span dir="ltr" lang="en">Spur</span>ی از <span dir="ltr" lang="en">Mt. Le Conte</span> و خط تقریبی (۱) Boots on the Moon (۲۰۲۰)، (۲) Buns of Steel (۲۰۲۵)، (۳) Space Force (۲۰۱۸) و (۴) Iridescent Flow (۲۰۲۰). عکس: <span dir="ltr" lang="en">Dave Nettle</span>."
+  alt: "<span dir=\"ltr\" lang=\"en\">Iridescent Wall</span> روی <span dir=\"ltr\" lang=\"en\">Spur</span>ی از <span dir=\"ltr\" lang=\"en\">Mt. Le Conte</span> با چهار مسیر"
+  caption: "<span dir=\"ltr\" lang=\"en\">Iridescent Wall</span> روی <span dir=\"ltr\" lang=\"en\">Spur</span>ی از <span dir=\"ltr\" lang=\"en\">Mt. Le Conte</span> و خط تقریبی (۱) Boots on the Moon (۲۰۲۰)، (۲) Buns of Steel (۲۰۲۵)، (۳) Space Force (۲۰۱۸) و (۴) Iridescent Flow (۲۰۲۰). عکس: <span dir=\"ltr\" lang=\"en\">Dave Nettle</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-le-conte-iridescent-wall-buns-of-steel/aaj-13201217606-01.jpg
 ---
 

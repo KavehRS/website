@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "نیک بگالی و گرگ بارت یال شرقی <span dir="ltr" lang="en">Stutfield Peak East</span> را گشودند"
+title: "نیک بگالی و گرگ بارت یال شرقی <span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span> را گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان نیک بگالی: با گرگ بارت مسیر No Fiesta, No Siesta (۱۲۰۰ متر، TD- 5.8) را روی یال شرقی صعودنشدهٔ <span dir="ltr" lang="en">Stutfield Peak East</span> در راکی کانادا گشودند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان نیک بگالی: با گرگ بارت مسیر No Fiesta, No Siesta (۱۲۰۰ متر، TD- 5.8) را روی یال شرقی صعودنشدهٔ <span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span> در راکی کانادا گشودند."
 date: 2026-10-01 12:58:00 +0330
 tags:
 - "American Alpine Journal"
@@ -15,17 +15,17 @@ aaj_slug: 2026-10-01-aaj-stutfield-peak-east-east-ridge-no-fiesta-no
 aaj_id: '13201217618'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217618
-original_title: "<span dir="ltr" lang="en">Stutfield Peak East</span>, East Ridge, No Fiesta, No Siesta"
+original_title: "<span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span>, East Ridge, No Fiesta, No Siesta"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/stutfield-peak-east-east-ridge-no-fiesta-no-siesta/
   lang: en
-  title: "<span dir="ltr" lang="en">Stutfield Peak East</span>, East Ridge, No Fiesta, No Siesta"
+  title: "<span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span>, East Ridge, No Fiesta, No Siesta"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217618-01.jpg
-  alt: "نیک بگالی نزدیک هدوال پایانی یال شرقی <span dir="ltr" lang="en">Stutfield Peak East</span>"
-  caption: "نیک بگالی نزدیک هدوال پایانی یال شرقی <span dir="ltr" lang="en">Stutfield Peak East</span>. عکس: <span dir="ltr" lang="en">Greg Barrett</span>."
+  alt: "نیک بگالی نزدیک هدوال پایانی یال شرقی <span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span>"
+  caption: "نیک بگالی نزدیک هدوال پایانی یال شرقی <span dir=\"ltr\" lang=\"en\">Stutfield Peak East</span>. عکس: <span dir=\"ltr\" lang=\"en\">Greg Barrett</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-stutfield-peak-east-east-ridge-no-fiesta-no/aaj-13201217618-01.jpg
 ---
 

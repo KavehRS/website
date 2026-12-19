@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "رتمیر موخامتزیانوف مسیر <span dir="ltr" lang="en">Dorro</span> روی <span dir="ltr" lang="en">Gaikomd</span> را آزاد کرد و نمای سنگ‌آهک Skalisty"
+title: "رتمیر موخامتزیانوف مسیر <span dir=\"ltr\" lang=\"en\">Dorro</span> روی <span dir=\"ltr\" lang=\"en\">Gaikomd</span> را آزاد کرد و نمای سنگ‌آهک Skalisty"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان آنا پیونوا: در دی ۱۴۰۳ رتمیر موخامتزیانوف اولین صعود آزاد مسیر <span dir="ltr" lang="en">Dorro</span> (6A روسی، ۷a) را روی رخ جنوب‌شرقی <span dir="ltr" lang="en">Gaikomd</span> گرفت؛ نمای دیواره‌های سنگ‌آهک Skalisty در اینگوشتیا."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان آنا پیونوا: در دی ۱۴۰۳ رتمیر موخامتزیانوف اولین صعود آزاد مسیر <span dir=\"ltr\" lang=\"en\">Dorro</span> (6A روسی، ۷a) را روی رخ جنوب‌شرقی <span dir=\"ltr\" lang=\"en\">Gaikomd</span> گرفت؛ نمای دیواره‌های سنگ‌آهک Skalisty در اینگوشتیا."
 date: 2026-10-01 12:42:00 +0330
 tags:
 - "American Alpine Journal"
@@ -11,22 +11,22 @@ tags:
 - قفقاز
 - روسیه
 - اینگوشتیا
-region: "قرقیزستان، <span dir="ltr" lang="en">Skalisty Range</span>"
+region: "قرقیزستان، <span dir=\"ltr\" lang=\"en\">Skalisty Range</span>"
 aaj_slug: 2026-10-01-aaj-skalisty-range-limestone-overview-and-recent-ascents
 aaj_id: '13201217602'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217602
-original_title: "<span dir="ltr" lang="en">Skalisty Range</span> Limestone, Overview and Recent Ascents"
+original_title: "<span dir=\"ltr\" lang=\"en\">Skalisty Range</span> Limestone, Overview and Recent Ascents"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/skalisty-range-limestone-overview-and-recent-ascents/
   lang: en
-  title: "<span dir="ltr" lang="en">Skalisty Range</span> Limestone, Overview and Recent Ascents"
+  title: "<span dir=\"ltr\" lang=\"en\">Skalisty Range</span> Limestone, Overview and Recent Ascents"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217602-01.jpg
-  alt: "گروه <span dir="ltr" lang="en">Tsey Loam</span> بالای درهٔ <span dir="ltr" lang="en">Dzheyrakh</span> با <span dir="ltr" lang="en">Gaikomd</span> و <span dir="ltr" lang="en">Koazoy Loam</span>"
-  caption: "نمای گروه <span dir="ltr" lang="en">Tsey Loam</span> بالای درهٔ <span dir="ltr" lang="en">Dzheyrakh</span>: Zub، <span dir="ltr" lang="en">Bolshaya Medveditsa</span>، <span dir="ltr" lang="en">Gaikomd</span> و <span dir="ltr" lang="en">Koazoy Loam</span>؛ <span dir="ltr" lang="en">Knyazhna Olga</span> در منتهی‌الیه راست. عکس: مجموعهٔ <span dir="ltr" lang="en">Alexander Yakovenko</span>."
+  alt: "گروه <span dir=\"ltr\" lang=\"en\">Tsey Loam</span> بالای درهٔ <span dir=\"ltr\" lang=\"en\">Dzheyrakh</span> با <span dir=\"ltr\" lang=\"en\">Gaikomd</span> و <span dir=\"ltr\" lang=\"en\">Koazoy Loam</span>"
+  caption: "نمای گروه <span dir=\"ltr\" lang=\"en\">Tsey Loam</span> بالای درهٔ <span dir=\"ltr\" lang=\"en\">Dzheyrakh</span>: Zub، <span dir=\"ltr\" lang=\"en\">Bolshaya Medveditsa</span>، <span dir=\"ltr\" lang=\"en\">Gaikomd</span> و <span dir=\"ltr\" lang=\"en\">Koazoy Loam</span>؛ <span dir=\"ltr\" lang=\"en\">Knyazhna Olga</span> در منتهی‌الیه راست. عکس: مجموعهٔ <span dir=\"ltr\" lang=\"en\">Alexander Yakovenko</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-skalisty-range-limestone-overview-and-recent-ascents/aaj-13201217602-01.jpg
 ---
 

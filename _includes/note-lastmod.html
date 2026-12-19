@@ -1,0 +1,19 @@
+{% comment %}
+ISO lastmod for a document on this site.
+Pass: doc=<page or post>
+Priority: last_modified_at, then _data/blog_site_lastmod.yml keyed by filename
+stem (git date on this site), then the document date. Jekyll `slug` drops the
+YYYY-MM-DD- prefix, so look up the file stem instead. Never invents a timestamp.
+{% endcomment %}
+{%- assign _lm_doc = include.doc -%}
+{%- assign _lm = _lm_doc.last_modified_at -%}
+{%- unless _lm -%}
+  {%- assign _lm_key = _lm_doc.path | split: '/' | last | split: '.' | first -%}
+  {%- if _lm_key and site.data.blog_site_lastmod[_lm_key] -%}
+    {%- assign _lm = site.data.blog_site_lastmod[_lm_key] -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- unless _lm -%}
+  {%- assign _lm = _lm_doc.date -%}
+{%- endunless -%}
+{{- _lm -}}

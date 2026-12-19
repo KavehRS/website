@@ -24,7 +24,7 @@ translation_of:
 image:
   file: aaj-13201217612-01.jpg
   alt: "نمای پانوراما از صخره‌های دو سمت Ship Island Creek"
-  caption: "نمای پانوراما از صخره‌های بالای دو سمت Ship Island Creek که از Ship Island Lake سمت چپ می‌ریزد و به Middle Fork Salmon River می‌رود. عکس: <span dir="ltr" lang="en">Cody Goldberg</span>."
+  caption: "نمای پانوراما از صخره‌های بالای دو سمت Ship Island Creek که از Ship Island Lake سمت چپ می‌ریزد و به Middle Fork Salmon River می‌رود. عکس: <span dir=\"ltr\" lang=\"en\">Cody Goldberg</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-litner-group-many-first-ascents/aaj-13201217612-01.jpg
 ---
 
