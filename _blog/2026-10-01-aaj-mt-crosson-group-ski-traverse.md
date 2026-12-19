@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "رو استربا و شان جردن گروه Mt. Crosson را اسکی کردند و با پک‌رفت به <span dir="ltr" lang="en">Lake Minchumina</span> رسیدند"
+title: "رو استربا و شان جردن گروه Mt. Crosson را اسکی کردند و با پک‌رفت به <span dir=\"ltr\" lang=\"en\">Lake Minchumina</span> رسیدند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان رو استربا: در مهٔ ۲۰۲۵ با شان جردن سه قلهٔ گروه Mt. Crosson را گرفتند، یال شمال‌غربی را اسکی کردند و حدود ۱۵۸ کیلومتر با اسکی و پک‌رفت تا <span dir="ltr" lang="en">Lake Minchumina</span> رفتند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان رو استربا: در مهٔ ۲۰۲۵ با شان جردن سه قلهٔ گروه Mt. Crosson را گرفتند، یال شمال‌غربی را اسکی کردند و حدود ۱۵۸ کیلومتر با اسکی و پک‌رفت تا <span dir=\"ltr\" lang=\"en\">Lake Minchumina</span> رفتند."
 date: 2026-10-01 12:57:00 +0330
 tags:
 - "American Alpine Journal"
@@ -23,8 +23,8 @@ translation_of:
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217617-01.jpg
-  alt: "شان جردن به‌سوی قلهٔ ۱۲۸۰۰ فوتی Crosson؛ <span dir="ltr" lang="en">Foraker</span> و Sultana Ridge در پس‌زمینه"
-  caption: "شان جردن راه می‌افتد به‌سوی قلهٔ ۱۲۸۰۰ فوتی Crosson. Mt. <span dir="ltr" lang="en">Foraker</span> و Sultana Ridge در پس‌زمینه. عکس: <span dir="ltr" lang="en">Roo Streba</span>."
+  alt: "شان جردن به‌سوی قلهٔ ۱۲۸۰۰ فوتی Crosson؛ <span dir=\"ltr\" lang=\"en\">Foraker</span> و Sultana Ridge در پس‌زمینه"
+  caption: "شان جردن راه می‌افتد به‌سوی قلهٔ ۱۲۸۰۰ فوتی Crosson. Mt. <span dir=\"ltr\" lang=\"en\">Foraker</span> و Sultana Ridge در پس‌زمینه. عکس: <span dir=\"ltr\" lang=\"en\">Roo Streba</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-mt-crosson-group-ski-traverse/aaj-13201217617-01.jpg
 ---
 

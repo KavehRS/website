@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "سم بویس و لانی چاپکو مسیر‌های جدید روی <span dir="ltr" lang="en">Jebel Um Ejil</span> و <span dir="ltr" lang="en">Jebel Rum</span> گشودند"
+title: "سم بویس و لانی چاپکو مسیر‌های جدید روی <span dir=\"ltr\" lang=\"en\">Jebel Um Ejil</span> و <span dir=\"ltr\" lang=\"en\">Jebel Rum</span> گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان سم بویس: در ۲۰۲۵ با لانی چاپکو مسیر‌هایی از جمله <span dir="ltr" lang="en">Makluba</span>، <span dir="ltr" lang="en">Abu Khalifa</span>، Shai-Hulud، The Scarab، Muad’Dib و Salam را در <span dir="ltr" lang="en">Wadi Rum</span> گشودند."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان سم بویس: در ۲۰۲۵ با لانی چاپکو مسیر‌هایی از جمله <span dir=\"ltr\" lang=\"en\">Makluba</span>، <span dir=\"ltr\" lang=\"en\">Abu Khalifa</span>، Shai-Hulud، The Scarab، Muad’Dib و Salam را در <span dir=\"ltr\" lang=\"en\">Wadi Rum</span> گشودند."
 date: 2026-10-01 12:50:00 +0330
 tags:
 - "American Alpine Journal"
@@ -15,17 +15,17 @@ aaj_slug: 2026-10-01-aaj-jebel-um-ejil-and-jebel-rum-many-new
 aaj_id: '13201217610'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217610
-original_title: "<span dir="ltr" lang="en">Jebel Um Ejil</span> and <span dir="ltr" lang="en">Jebel Rum</span>, Many New Routes"
+original_title: "<span dir=\"ltr\" lang=\"en\">Jebel Um Ejil</span> and <span dir=\"ltr\" lang=\"en\">Jebel Rum</span>, Many New Routes"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/jebel-um-ejil-and-jebel-rum-many-new-routes/
   lang: en
-  title: "<span dir="ltr" lang="en">Jebel Um Ejil</span> and <span dir="ltr" lang="en">Jebel Rum</span>, Many New Routes"
+  title: "<span dir=\"ltr\" lang=\"en\">Jebel Um Ejil</span> and <span dir=\"ltr\" lang=\"en\">Jebel Rum</span>, Many New Routes"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217610-01.jpg
-  alt: "لانی چاپکو در اولین صعود <span dir="ltr" lang="en">Makluba</span> روی <span dir="ltr" lang="en">Jebel Um Ejil</span>"
-  caption: "لانی چاپکو در اولین صعود <span dir="ltr" lang="en">Makluba</span> روی <span dir="ltr" lang="en">Jebel Um Ejil</span>. عکس: <span dir="ltr" lang="en">Sam Boyce</span>."
+  alt: "لانی چاپکو در اولین صعود <span dir=\"ltr\" lang=\"en\">Makluba</span> روی <span dir=\"ltr\" lang=\"en\">Jebel Um Ejil</span>"
+  caption: "لانی چاپکو در اولین صعود <span dir=\"ltr\" lang=\"en\">Makluba</span> روی <span dir=\"ltr\" lang=\"en\">Jebel Um Ejil</span>. عکس: <span dir=\"ltr\" lang=\"en\">Sam Boyce</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-jebel-um-ejil-and-jebel-rum-many-new/aaj-13201217610-01.jpg
 ---
 

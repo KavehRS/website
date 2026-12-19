@@ -108,7 +108,8 @@
   "description": {{ page.description | default: page.excerpt | strip_html | truncate: 300 | jsonify }},
   "inLanguage": {{ page.lang | default: site.lang | jsonify }},
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
-  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+  {%- capture page_lastmod %}{% include note-lastmod.html doc=page %}{% endcapture -%}
+  "dateModified": {{ page_lastmod | strip | date_to_xmlschema | jsonify }},
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "{{ page.url | absolute_url }}"
@@ -163,6 +164,8 @@
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | jsonify }},
   "url": "{{ page.url | absolute_url }}",
+  {%- capture hub_lastmod %}{% include hub-lastmod.html %}{% endcapture -%}
+  "dateModified": {{ hub_lastmod | strip | date_to_xmlschema | jsonify }},
   "inLanguage": "fa-IR",
   "isPartOf": {
     "@type": "WebSite",

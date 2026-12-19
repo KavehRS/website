@@ -15,16 +15,16 @@ aaj_slug: 2026-10-01-aaj-cerro-steffen-west-face
 aaj_id: '13201217490'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217490
-original_title: "<span dir="ltr" lang="es">Cerro Steffen</span>, West Face"
+original_title: "<span dir=\"ltr\" lang=\"es\">Cerro Steffen</span>, West Face"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/cerro-steffen-west-face/
   lang: en
-  title: "<span dir="ltr" lang="es">Cerro Steffen</span>, West Face"
+  title: "<span dir=\"ltr\" lang=\"es\">Cerro Steffen</span>, West Face"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217490-01.jpg
-  alt: "فارکاس، آنوین و دی پرینزیو روی قلهٔ <span dir="ltr" lang="es">Cerro Steffen</span>"
+  alt: "فارکاس، آنوین و دی پرینزیو روی قلهٔ <span dir=\"ltr\" lang=\"es\">Cerro Steffen</span>"
   caption: "روی قله در هوای عالی. از چپ: پالوما فارکاس، کاتالینا آنوین و آنجلینا دی پرینزیو. عکس: <span dir=\"ltr\" lang=\"en\">Angie Di Prinzio</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-cerro-steffen-west-face/aaj-13201217490-01.jpg
 ---

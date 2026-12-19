@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "مت کارپنتر، اندرو تومبوش و همراهان شش مسیر نو در <span dir="ltr" lang="en">Miter Basin</span> گشودند"
+title: "مت کارپنتر، اندرو تومبوش و همراهان شش مسیر نو در <span dir=\"ltr\" lang=\"en\">Miter Basin</span> گشودند"
 lang: fa-IR
 dir_attr: rtl
-description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان مت کارپنتر: تیر ۱۴۰۴ با اندرو تومبوش، دانیل دان و رت انگلیش شش مسیر نو در <span dir="ltr" lang="en">Miter Basin</span> نزدیک <span dir="ltr" lang="en">Mt. Whitney</span> گشودند، از جمله Spankin’ the Marmot (5.12-)."
+description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان مت کارپنتر: تیر ۱۴۰۴ با اندرو تومبوش، دانیل دان و رت انگلیش شش مسیر نو در <span dir=\"ltr\" lang=\"en\">Miter Basin</span> نزدیک <span dir=\"ltr\" lang=\"en\">Mt. Whitney</span> گشودند، از جمله Spankin’ the Marmot (5.12-)."
 date: 2026-10-01 12:47:00 +0330
 tags:
 - "American Alpine Journal"
@@ -15,17 +15,17 @@ aaj_slug: 2026-10-01-aaj-miter-basin-six-new-routes
 aaj_id: '13201217607'
 source: American Alpine Journal
 source_url: https://publications.americanalpineclub.org/articles/13201217607
-original_title: "<span dir="ltr" lang="en">Miter Basin</span>, Six New Routes"
+original_title: "<span dir=\"ltr\" lang=\"en\">Miter Basin</span>, Six New Routes"
 translation_of:
   url: https://americanalpineclub.org/publications/aaj/miter-basin-six-new-routes/
   lang: en
-  title: "<span dir="ltr" lang="en">Miter Basin</span>, Six New Routes"
+  title: "<span dir=\"ltr\" lang=\"en\">Miter Basin</span>, Six New Routes"
   site: American Alpine Journal
   kind: گزارش American Alpine Journal
 image:
   file: aaj-13201217607-01.jpg
-  alt: "مسیر‌های نو روی Sky Blue Spires در <span dir="ltr" lang="en">Miter Basin</span>"
-  caption: "مسیر‌های نو روی Sky Blue Spires: (۱) Hawg Ripper (در امتداد خط افق چپ)، (۲) Bofa Spire، (۳) The Conclavity، (۴) Spankin’ the Marmot (معروف به Andrew’s Crack)، و (۵) Journey to the Center of the Earth. عکس: <span dir="ltr" lang="en">Daniel Dunn</span>."
+  alt: "مسیر‌های نو روی Sky Blue Spires در <span dir=\"ltr\" lang=\"en\">Miter Basin</span>"
+  caption: "مسیر‌های نو روی Sky Blue Spires: (۱) Hawg Ripper (در امتداد خط افق چپ)، (۲) Bofa Spire، (۳) The Conclavity، (۴) Spankin’ the Marmot (معروف به Andrew’s Crack)، و (۵) Journey to the Center of the Earth. عکس: <span dir=\"ltr\" lang=\"en\">Daniel Dunn</span>."
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-miter-basin-six-new-routes/aaj-13201217607-01.jpg
 ---
 
