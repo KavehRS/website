@@ -28,7 +28,7 @@ image:
   path: https://alpinschool.github.io/aaj-media/2026-10-01-aaj-eleven-new-routes-in-oman/aaj-13201217615-01.jpg
 ---
 
-عمان، Western Hajar · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۷
+عمان، Western Hajar · سال صعود: ۲۰۲۵ · سال انتشار: ۲۰۲۶ · جلد ۶۸
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217615-01.jpg" %}{% endcapture %}
 <figure class="source-photo">
@@ -38,19 +38,19 @@ image:
 
 اکسپدیشن عمان در بهمن و اسفند ۱۴۰۳ (فوریه و مارس ۲۰۲۵) پایان پروژهٔ Eagle Team باشگاه آلپاین ایتالیا (CAI) بود که روی سنگ‌نوردان جوان امیدبخش تمرکز داشت. Eagle Team را ماتئو دلا بوردلا (Matteo Della Bordella) تصور کرد، CAI تأمین کرد، و برای این سفر با حمایت Club Alpino Accademico Italiano (CAAI) سازمان شد. سنگ‌نوردان ۱۱ مسیر جدید گشودند و همهٔ شرکت‌کنندگان — بعضی باتجربه، بعضی هنوز تازه‌کار — آهک عمان را زمین کامل برای رها کردن خیال دیدند.
 
-ورود اول میان برج‌های قبلاً صعودشدهٔ Al Hamra (Jebel Fokha) بود، جایی تیم مسیرهای Old Style (۱۷۵ متر، UIAA VI) را روی رخ شمالی قلهٔ شرقی Al Hamra Tower و Evening Coffee (۱۸۰ متر، VIII+ حداکثر) را روی قلهٔ شرقی Jebel Fokha اضافه کرد.
+ورود اول میان برج‌های قبلاً صعودشدهٔ Al Hamra (Jebel Fokha) بود، جایی تیم مسیر‌های Old Style (۱۷۵ متر، <span dir="ltr">UIAA</span> VI) را روی رخ شمالی قلهٔ شرقی Al Hamra Tower و Evening Coffee (۱۸۰ متر، VIII+ حداکثر) را روی قلهٔ شرقی Jebel Fokha اضافه کرد.
 
 در Wadi Misfat Al Abriyeen سه مسیر جدید گرفتند، هر کدام حدود ۱۲۰ متر؛ سخت‌ترین، روی دیوارهٔ غربی دره، کراکس 7c+ روی سقف داشت.
 
-بهترین زمین بی‌شک منطقهٔ Jebel Kawr و Wadi Damm نزدیک بود. اولین مسیر درخور ذکر صعود یال‌به‌علاوهٔبرج Dreaming the Tower بود (۴۰۰ متر به‌علاوه ۲۵۰ متر اسکرامبل/تراورس، UIAA VI)، مسیر کلاسیک روی Said Wall رو به شمال.
+بهترین زمین بی‌شک منطقهٔ Jebel Kawr و Wadi Damm نزدیک بود. اولین مسیر درخور ذکر صعود یال‌به‌علاوهٔ برج Dreaming the Tower بود (۴۰۰ متر به‌علاوه ۲۵۰ متر اسکرامبل/تراورس، <span dir="ltr">UIAA</span> VI)، مسیر کلاسیک روی Said Wall رو به شمال.
 
 روی همان دیواره ماتئو مونفرینی (Matteo Monfrini)، مارکو گیزیو و ریکاردو وولپیانو (Riccardo Volpiano) قطعهٔ مرکزی سفر را پیدا کردند، Drips of Joy (۵۰۰ متر، 7b حداکثر، 7a اجباری). شکاف قوسی اورهنگ به اسلب فشردهٔ آب‌تراشیده رسید که سنگ‌نوردان را تا بالا همراهی کرد — «چکه‌های شادی» همنام مسیر. به‌خاطر طول و سختی فنی تیم مجبور به بیواک شد. بولت کم گذاشتند، فقط شش تا برای حمایت سرطناب و سه تا در کارگاه.
 
 در روز استراحت بالای Wadi Damm دیوارهٔ رو به غرب Jebel Al Wal را کشف کردند که Via Patatonia (۲۵۰ متر، VII) و Dattero d’Oro (۲۲۰ متر، VII) داد.
 
-روزهای آخر سفر شور بالا ماند و حتی در Wadi Nakhar شناخته‌شده چند نگاه به دیواره — و به هم در تیم — کافی بود تا All You Need Is a Date (۱۲۰ متر، V+) و Pole Crack اورهنگ (۱۲۰ متر، 7a) را بگشایند، هر دو وولپیانو و گیزیو. هم‌زمان روی دیوارهٔ درست روبه‌رو بونالدا (Bonalda)، لو روسو (Lo Russo) و کوچیتو (Cocito) Via Vento del Deserto را گشودند (۱۴۰ متر، VIII).
+روز‌های آخر سفر شور بالا ماند و حتی در Wadi Nakhar شناخته‌شده چند نگاه به دیواره — و به هم در تیم — کافی بود تا All You Need Is a Date (۱۲۰ متر، V+) و Pole Crack اورهنگ (۱۲۰ متر، 7a) را بگشایند، هر دو وولپیانو و گیزیو. هم‌زمان روی دیوارهٔ درست روبه‌رو بونالدا (Bonalda)، لو روسو (Lo Russo) و کوچیتو (Cocito) Via Vento del Deserto را گشودند (۱۴۰ متر، VIII).
 
-پاورقی مجله: مرور این اکسپدیشن و عکس بیشتر در وب‌سایت Club Alpino Accademico Italiano آمده. همان جا صفحهٔ توصیف طول‌به‌طول و فتو‌توپوی همهٔ مسیرهای صعودشده هست.
+پاورقی مجله: مرور این اکسپدیشن و عکس بیشتر در وب‌سایت Club Alpino Accademico Italiano آمده. همان جا صفحهٔ توصیف طول‌به‌طول و فتو‌توپوی همهٔ مسیر‌های صعودشده هست.
 
 {% capture _src %}{% include aaj-media-url.html slug=page.aaj_slug file="aaj-13201217615-02.jpg" %}{% endcapture %}
 <figure class="source-photo">

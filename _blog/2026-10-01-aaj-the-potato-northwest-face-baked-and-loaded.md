@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "آرون دیویس و دیوید تلیچیا Baked and Loaded را روی رخ شمال‌غربی The Potato گشودند"
+title: "آرون دیویس و دیوید تلیچیا مسیر پخته و بارگیری‌شده را روی رخ شمال‌غربی سیب‌زمینی (the Potato) گشودند"
 lang: fa-IR
 dir_attr: rtl
 description: "<span dir=\"ltr\" lang=\"en\">AAJ</span> ۲۰۲۶ از زبان آرون دیویس: در فوریهٔ ۲۰۲۵ با دیوید تلیچیا مسیر <span dir=\"ltr\" lang=\"en\">Baked and Loaded</span> (۹۵۰ فوت، ۹ طول، <span dir=\"ltr\">III 5.10 PG-13</span>) را روی رخ شمال‌غربی <span dir=\"ltr\" lang=\"en\">the Potato</span> گشودند."
@@ -46,7 +46,7 @@ image:
 <figcaption><span dir="ltr" lang="en">Baked and Loaded</span> (۹۵۰ فوت، ۹ طول، <span dir="ltr">III 5.10 PG-13</span>) روی رخ شمال‌غربی <span dir="ltr" lang="en">the Potato</span> در <span dir="ltr" lang="en">Mendoza Canyon</span>. عکس: <span dir="ltr" lang="en">Aaron Davis</span>.</figcaption>
 </figure>
 
-یک هفته بعد، ۸ فوریه، ساعت شش صبح راهپیمایی را شروع کردیم. نزدیک‌شدن باز هم سه ساعت طول کشید. تا نقطهٔ قبلی صعود کردیم و تمام روز سرطناب را عوض کردیم. صعود سراسر با حمایت جداشدنی رفت. نه طول و یک اسکرمل کوتاه بعد روی قله بودیم. پایین که آمدیم لنگرهای رپیل ساختیم تا مسیر با یک طناب ۷۰ متری صعود و فرود شود.
+یک هفته بعد، ۸ فوریه، ساعت شش صبح راهپیمایی را شروع کردیم. نزدیک‌شدن باز هم سه ساعت طول کشید. تا نقطهٔ قبلی صعود کردیم و تمام روز سرطناب را عوض کردیم. صعود سراسر با حمایت جداشدنی رفت. نه طول و یک اسکرمل کوتاه بعد روی قله بودیم. پایین که آمدیم لنگر‌های رپیل ساختیم تا مسیر با یک طناب ۷۰ متری صعود و فرود شود.
 
 تنها مسیر نیمه‌محبوب اطراف روی سازند مجاور، <span dir="ltr" lang="en">the Bullet</span>، نامش <span dir="ltr" lang="en">Lock and Load</span> است. پس مسیرمان روی <span dir="ltr" lang="en">the Potato</span> را <span dir="ltr" lang="en">Baked and Loaded</span> گذاشتیم (۹۵۰ فوت، ۹ طول، <span dir="ltr">III 5.10 PG-13</span>).
 
