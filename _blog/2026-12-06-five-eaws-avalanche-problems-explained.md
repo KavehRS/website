@@ -7,7 +7,7 @@ description: "پنج مشکل بهمن چیست و پیش‌بینی خطر به
 date: 2026-12-06
 tags: [Mountaineering, اسکی کوهستان, کوهنورد با اسکی, بهمن‌شناسی, مشکلات بهمن, خطر ریزش بهمن, اسکی تورینگ, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/five-eaws-avalanche-problems-explained/"
+  url: "https://skimo.info/blog/five-eaws-avalanche-problems-explained/"
   lang: "en"
   title: "The Five EAWS Avalanche Problems Explained for Ski Tourers"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-06-five-eaws-avalanche-problems-explained/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/five-eaws-avalanche-problems-explained/"
+    href: "https://skimo.info/blog/five-eaws-avalanche-problems-explained/"
   - lang: "de"
     href: "https://skimo.info/de/blog/fuenf-eaws-lawinenprobleme-fuer-skitouren/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/cinq-problemes-avalancheux-eaws-ski-de-randonnee/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/five-eaws-avalanche-problems-explained/"
+    href: "https://skimo.info/blog/five-eaws-avalanche-problems-explained/"
 related:
   - title: "خواندن پیش‌بینی خطر بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
     url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/

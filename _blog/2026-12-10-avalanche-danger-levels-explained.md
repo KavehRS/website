@@ -7,7 +7,7 @@ description: "سطح خطر بهمن یعنی چه؟ مقیاس ۱ تا ۵ سر�
 date: 2026-12-10
 tags: [Mountaineering, سطح خطر بهمن, پیش‌بینی خطر بهمن, بهمن‌شناسی, مشکلات بهمن, کوهنورد با اسکی, اسکی کوهستان, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/avalanche-danger-levels-explained/"
+  url: "https://skimo.info/blog/avalanche-danger-levels-explained/"
   lang: "en"
   title: "Avalanche Danger Levels Explained for Ski Touring"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-10-avalanche-danger-levels-explained/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/avalanche-danger-levels-explained/"
+    href: "https://skimo.info/blog/avalanche-danger-levels-explained/"
   - lang: "de"
     href: "https://skimo.info/de/blog/lawinenwarnstufen-erklaert/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/niveaux-de-risque-d-avalanche/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/avalanche-danger-levels-explained/"
+    href: "https://skimo.info/blog/avalanche-danger-levels-explained/"
 related:
   - title: "خواندن پیش‌بینی خطر بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
     url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/

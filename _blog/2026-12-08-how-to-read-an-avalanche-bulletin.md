@@ -7,7 +7,7 @@ description: "پیش‌بینی خطر بهمن را چطور بخوانیم؟ �
 date: 2026-12-08
 tags: [Mountaineering, پیش‌بینی خطر بهمن, بهمن‌شناسی, سطح خطر بهمن, مشکلات بهمن, کوهنورد با اسکی, اسکی کوهستان, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/how-to-read-an-avalanche-bulletin/"
+  url: "https://skimo.info/blog/how-to-read-an-avalanche-bulletin/"
   lang: "en"
   title: "How to Read an Avalanche Bulletin for Ski Touring"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-08-how-to-read-an-avalanche-bulletin/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/how-to-read-an-avalanche-bulletin/"
+    href: "https://skimo.info/blog/how-to-read-an-avalanche-bulletin/"
   - lang: "de"
     href: "https://skimo.info/de/blog/lawinenlagebericht-richtig-lesen/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/comment-lire-le-bera/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/how-to-read-an-avalanche-bulletin/"
+    href: "https://skimo.info/blog/how-to-read-an-avalanche-bulletin/"
 related:
   - title: "پنج مشکل بهمن برای کوهنورد با اسکی؛ از بهمن‌شناسی تا انتخاب زمین"
     url: /blog/2026-12-06-five-eaws-avalanche-problems-explained/

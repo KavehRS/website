@@ -29,7 +29,11 @@ layout: compress
           {% if alt.lang == self_hreflang or alt.lang == page_lang %}
             {% assign has_self_alt = true %}
           {% endif %}
-    <link rel="alternate" hreflang="{{ alt.lang | escape }}" href="{{ alt.href | escape }}">
+          {% assign alt_href = alt.href %}
+          {% if alt_href contains 'https://skimo.info/en/' %}
+            {% assign alt_href = alt_href | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
+          {% endif %}
+    <link rel="alternate" hreflang="{{ alt.lang | escape }}" href="{{ alt_href | escape }}">
         {% endif %}
       {% endfor %}
       {% unless has_self_alt %}
@@ -38,6 +42,9 @@ layout: compress
     {% elsif page.translation_of %}
       {% assign self_hreflang = page_lang | split: '-' | first %}
       {% assign orig_url = page.translation_of.url | default: page.translation_of %}
+      {% if orig_url contains 'https://skimo.info/en/' %}
+        {% assign orig_url = orig_url | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
+      {% endif %}
       {% assign orig_lang = page.translation_of.lang | default: 'en' %}
       {% if orig_url and orig_url != '' %}
     <link rel="alternate" hreflang="{{ self_hreflang | escape }}" href="{{ page.url | absolute_url }}">
