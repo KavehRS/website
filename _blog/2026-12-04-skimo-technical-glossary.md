@@ -7,7 +7,7 @@ description: "واژه‌نامهٔ فارسی اسکی کوهستان و اسک
 date: 2026-12-04
 tags: [Mountaineering, اسکی کوهستان, اسکی تورینگ, کوهنوردی با اسکی, واژه‌نامه, ترنسیور بهمن, بهمن‌شناسی, آموزش]
 translation_of:
-  url: "https://skimo.info/en/glossary/"
+  url: "https://skimo.info/glossary/"
   lang: "en"
   title: "Multilingual Technical Glossary"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-04-skimo-technical-glossary/"
   - lang: "en"
-    href: "https://skimo.info/en/glossary/"
+    href: "https://skimo.info/glossary/"
   - lang: "de"
     href: "https://skimo.info/de/glossary/"
   - lang: "fr"
     href: "https://skimo.info/fr/glossary/"
   - lang: "x-default"
-    href: "https://skimo.info/en/glossary/"
+    href: "https://skimo.info/glossary/"
 related:
   - title: "اسکی کوهستان چیست؟ کوهنوردی با اسکی و تفاوت با اسکی تورینگ"
     url: /blog/2026-12-04-what-is-ski-mountaineering/

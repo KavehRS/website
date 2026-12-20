@@ -7,7 +7,7 @@ description: "اسکی کوهستان چیست و با اسکی تورینگ و 
 date: 2026-12-04
 tags: [Mountaineering, اسکی کوهستان, کوهنوردی با اسکی, اسکی تورینگ, کوهنورد با اسکی, SkiMo, بهمن‌شناسی, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/what-is-ski-mountaineering/"
+  url: "https://skimo.info/blog/what-is-ski-mountaineering/"
   lang: "en"
   title: "What Is Ski Mountaineering?"
   site: "skimo.info"
@@ -15,13 +15,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-04-what-is-ski-mountaineering/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/what-is-ski-mountaineering/"
+    href: "https://skimo.info/blog/what-is-ski-mountaineering/"
   - lang: "de"
     href: "https://skimo.info/de/blog/was-ist-skibergsteigen/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/quest-ce-que-le-ski-alpinisme/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/what-is-ski-mountaineering/"
+    href: "https://skimo.info/blog/what-is-ski-mountaineering/"
 related:
   - title: "واژه‌نامهٔ اسکی کوهستان و اسکی تورینگ: ۴۰ اصطلاح فنی"
     url: /blog/2026-12-04-skimo-technical-glossary/

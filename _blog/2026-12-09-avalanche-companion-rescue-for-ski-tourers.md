@@ -7,7 +7,7 @@ description: "امداد و نجات همراهان در بهمن یعنی چه�
 date: 2026-12-09
 tags: [Mountaineering, امداد و نجات همراهان, ترنسیور بهمن, حفاری اصولی, میل سونداژ بهمن, کوهنورد با اسکی, اسکی کوهستان, بهمن‌شناسی, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/avalanche-companion-rescue-for-ski-tourers/"
+  url: "https://skimo.info/blog/avalanche-companion-rescue-for-ski-tourers/"
   lang: "en"
   title: "Avalanche Companion Rescue for Ski Tourers"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/avalanche-companion-rescue-for-ski-tourers/"
+    href: "https://skimo.info/blog/avalanche-companion-rescue-for-ski-tourers/"
   - lang: "de"
     href: "https://skimo.info/de/blog/kameradenrettung-nach-lawinenverschuettung/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/secours-entre-pratiquants-apres-ensevelissement/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/avalanche-companion-rescue-for-ski-tourers/"
+    href: "https://skimo.info/blog/avalanche-companion-rescue-for-ski-tourers/"
 related:
   - title: "ترنسیور بهمن: مراحل جست‌وجو برای کوهنورد با اسکی"
     url: /blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/

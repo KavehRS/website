@@ -7,7 +7,7 @@ description: "ترنسیور بهمن چیست و جست‌وجو چطور پی�
 date: 2026-12-07
 tags: [Mountaineering, ترنسیور بهمن, کوهنورد با اسکی, اسکی کوهستان, میل سونداژ بهمن, امداد و نجات همراهان, بهمن‌شناسی, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/avalanche-transceiver-search-for-ski-tourers/"
+  url: "https://skimo.info/blog/avalanche-transceiver-search-for-ski-tourers/"
   lang: "en"
   title: "Avalanche Transceiver Search for Ski Tourers"
   site: "skimo.info"
@@ -16,13 +16,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/avalanche-transceiver-search-for-ski-tourers/"
+    href: "https://skimo.info/blog/avalanche-transceiver-search-for-ski-tourers/"
   - lang: "de"
     href: "https://skimo.info/de/blog/lvs-suche-bei-skitouren/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/recherche-dva-ski-de-randonnee/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/avalanche-transceiver-search-for-ski-tourers/"
+    href: "https://skimo.info/blog/avalanche-transceiver-search-for-ski-tourers/"
 related:
   - title: "خواندن پیش‌بینی خطر بهمن برای کوهنورد با اسکی؛ سطح خطر و مشکلات بهمن"
     url: /blog/2026-12-08-how-to-read-an-avalanche-bulletin/

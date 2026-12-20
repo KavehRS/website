@@ -36,7 +36,7 @@ description: "توضیح یکتا و دقیق فارسی (حدود ۱۲۰ تا �
 date: YYYY-MM-DD
 tags: [Mountaineering, اسکی کوهستان, SkiMo, ایمنی بهمن, آموزش]
 translation_of:
-  url: "https://skimo.info/en/blog/<slug>/"
+  url: "https://skimo.info/blog/<slug>/"
   lang: "en"
   title: "Exact Original English Title"
   site: "skimo.info"
@@ -46,13 +46,13 @@ alternates:
   - lang: "fa"
     href: "https://www.kavehrs.com/blog/YYYY-MM-DD-<slug>/"
   - lang: "en"
-    href: "https://skimo.info/en/blog/<slug>/"
+    href: "https://skimo.info/blog/<slug>/"
   - lang: "de"
     href: "https://skimo.info/de/blog/<de-slug>/"
   - lang: "fr"
     href: "https://skimo.info/fr/blog/<fr-slug>/"
   - lang: "x-default"
-    href: "https://skimo.info/en/blog/<slug>/"
+    href: "https://skimo.info/blog/<slug>/"
 # image: /assets/blog/YYYY-MM-DD-<slug>/cover.jpg
 ---
 ```
