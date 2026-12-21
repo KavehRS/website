@@ -66,7 +66,7 @@ image:
 
 ## با پرسش میدانی بخوانید
 
-پرسشی از فصل قبل انتخاب کنید: چرا پوسته شکل گرفت، چرا فرودها از هم پاشید، چرا عبارت پیش‌بینی خطر بهمن گروه را گیج کرد. پیش‌بینی خطر بهمن پیش‌بینی رسمی منطقه‌ای است که معمولاً در فصل روزانه منتشر می‌شود (<span dir="ltr" lang="en">avalanche bulletin</span>).
+پرسشی از فصل قبل انتخاب کنید: چرا پوسته شکل گرفت، چرا فرود‌ها از هم پاشید، چرا عبارت پیش‌بینی خطر بهمن گروه را گیج کرد. پیش‌بینی خطر بهمن پیش‌بینی رسمی منطقه‌ای است که معمولاً در فصل روزانه منتشر می‌شود (<span dir="ltr" lang="en">avalanche bulletin</span>).
 
 خواندن به‌سوی پرسش واقعی از جمع عنوان‌های چشمگیر بهتر است. اگر مقاله پرسش شما را پاسخ نمی‌دهد، آن هم یک یافته است. چکیده را به نصیحت شیب تبدیل نکنید.
 
@@ -126,7 +126,7 @@ image:
 ## منابع
 
 - <bdi dir="ltr"><a href="https://www.slf.ch/en/" rel="noopener"><span dir="ltr" lang="en">WSL Institute for Snow and Avalanche Research SLF</span></a></bdi> — مؤسسهٔ پژوهش برف و بهمن؛ زمینهٔ آموزشی، نه پیش‌بینی زنده.
-- <bdi dir="ltr"><a href="https://www.avalanches.org/" rel="noopener"><span dir="ltr" lang="en">European Avalanche Warning Services (EAWS)</span></a></bdi> — استانداردهای مشترک هشدار بهمن اروپا و تعریف مشکلات.
+- <bdi dir="ltr"><a href="https://www.avalanches.org/" rel="noopener"><span dir="ltr" lang="en">European Avalanche Warning Services (EAWS)</span></a></bdi> — استاندارد‌های مشترک هشدار بهمن اروپا و تعریف مشکلات.
 - <bdi dir="ltr"><a href="https://www.alpine-rescue.org/" rel="noopener"><span dir="ltr" lang="en">International Commission for Alpine Rescue (ICAR)</span></a></bdi> — توصیه‌ها و زمینهٔ آموزش امداد آلپی بین‌المللی.
 - <bdi dir="ltr"><a href="https://www.theuiaa.org/" rel="noopener"><span dir="ltr" lang="en">UIAA</span></a></bdi> — زمینهٔ فدراسیون جهانی کوهنوردی.
 

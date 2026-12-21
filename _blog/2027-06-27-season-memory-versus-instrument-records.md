@@ -75,7 +75,7 @@ image:
 
 ## ایده‌ها را به کار بگیرید
 
-در روز کم‌خطر بعدی، یک ناسازگاری حافظه–ابزار را به تعهدی که گفته شود تبدیل کنید و یک خط بازبینی بنویسید.
+در روز کم‌خطر بعدی، یک ناسازگاری حافظه–ابزار را به تعهدی تبدیل کنید که گفته شود و یک خط بازبینی بنویسید.
 
 ## قضاوت زیر فشار اجتماعی
 
@@ -121,7 +121,7 @@ image:
 ## منابع
 
 - <bdi dir="ltr"><a href="https://www.slf.ch/en/" rel="noopener"><span dir="ltr" lang="en">WSL Institute for Snow and Avalanche Research SLF</span></a></bdi> — مؤسسهٔ پژوهش برف و بهمن؛ زمینهٔ آموزشی، نه پیش‌بینی زنده.
-- <bdi dir="ltr"><a href="https://www.avalanches.org/" rel="noopener"><span dir="ltr" lang="en">European Avalanche Warning Services (EAWS)</span></a></bdi> — استانداردها و تعریف‌های مشترک هشدار بهمن اروپا.
+- <bdi dir="ltr"><a href="https://www.avalanches.org/" rel="noopener"><span dir="ltr" lang="en">European Avalanche Warning Services (EAWS)</span></a></bdi> — استاندارد‌ها و تعریف‌های مشترک هشدار بهمن اروپا.
 - <bdi dir="ltr"><a href="https://www.alpine-rescue.org/" rel="noopener"><span dir="ltr" lang="en">International Commission for Alpine Rescue (ICAR)</span></a></bdi> — توصیه‌ها و زمینهٔ آموزش امداد آلپی.
 - <bdi dir="ltr"><a href="https://www.theuiaa.org/" rel="noopener"><span dir="ltr" lang="en">UIAA</span></a></bdi> — فدراسیون جهانی کوهنوردی؛ زمینهٔ آموزش.
 
