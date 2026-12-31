@@ -4,11 +4,13 @@ This document operationalizes the standing publishing rules stated by the site o
 
 Companion Cursor rule: `.cursor/rules/skimo-persian-notes.mdc`.
 
+> **Changed on 2026-12-27 (owner decision):** new Persian translations are published in the Persian journal of SKIMO (`https://skimo.info/fa/blog/<slug>/`, file `_posts/fa/YYYY-MM-DD-<slug>.md` in `Alpinschool/skimo.info`). Do not add new translations to `_blog/` here. Sections 2 and 7 describe the translations already published on kavehrs.com; for new ones, follow `docs/CONTENT-AUTHORING.md` in the skimo.info repo. The review passes, terminology, orthography, and image rules below apply on both sites. Migration record: `docs/migrations/2026-12-skimo-fa/`.
+
 ---
 
 ## 1. Publishing Mandate & Scope
 
-1. **1-to-1 Persian coverage:** Every article, guide, and glossary entry published on `https://skimo.info` receives a Persian translation published as a note in `_blog/YYYY-MM-DD-<slug>.md` (URL: `https://www.kavehrs.com/blog/YYYY-MM-DD-<slug>/`, listed automatically on `https://www.kavehrs.com/notes/`).
+1. **1-to-1 Persian coverage:** Every article, guide, and glossary entry published on `https://skimo.info` receives a Persian translation, published on `https://skimo.info/fa/`. Translations published on kavehrs.com up to 2026-12-31 stay there.
 2. **Operator & editorial honesty:** The operator is Kaveh Rezaei Shiraz (`https://www.kavehrs.com`). Never invent legal details, certifications, or expert reviewers.
 3. **Safety & review flags:** Any `skimo.info` safety content marked `pending_external_review` MUST retain:
    - the Mountain Safety Notice (`هشدار ایمنی کوهستان`) preserving exact warning strength (e.g., `آموزش آلپی دارای گواهی معتبر`, never softened to `آموزش رسمی کوهستان`), and

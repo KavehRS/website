@@ -1,6 +1,6 @@
 # Daily GitHub Pages rebuild so future-dated notes (future: false) become
-# visible on their publication day at 06:00 UTC — matching the skimo.info
-# pre-generated content cadence.
+# visible on their publication day at 06:00 UTC. The queued Persian translations
+# moved to the skimo.info repo on 2026-12-31 (docs/migrations/2026-12-skimo-fa/).
 #
 # Do not modify search-pings.yml here. Hourly ping automation (when enabled)
 # or the skimo.info fallback remain separate.
