@@ -1,13 +1,14 @@
-<footer class="site-footer" dir="ltr">
+{% assign fa = false %}{% if page_dir == 'rtl' %}{% assign fa = true %}{% endif %}
+<footer class="site-footer" dir="{{ page_dir }}">
   <div class="site-footer-inner">
     <div class="site-footer-top">
       <a class="site-footer-brand" href="{{ '/' | relative_url }}">
-        <img class="site-logo" src="{{ '/assets/images/brand/seal-v1-final-color.png' | relative_url }}" alt="Kaveh Rezaei Shiraz" width="778" height="778">
+        <img class="site-logo" src="{{ '/assets/images/brand/seal-v1-final-color-192.png' | relative_url }}" alt="{% if fa %}{{ site.author.name }}{% else %}Kaveh Rezaei Shiraz{% endif %}" width="192" height="192" loading="lazy">
       </a>
       <form class="site-footer-search" action="{{ '/notes/' | relative_url }}" method="get" role="search">
-        <label class="visually-hidden" for="footer-q">Search notes</label>
-        <input id="footer-q" type="search" name="q" placeholder="Search notes" autocomplete="off">
-        <button type="submit" aria-label="Search">
+        <label class="visually-hidden" for="footer-q">{% if fa %}جست‌وجو در یادداشت‌ها{% else %}Search notes{% endif %}</label>
+        <input id="footer-q" type="search" name="q" placeholder="{% if fa %}جست‌وجو در یادداشت‌ها{% else %}Search notes{% endif %}" autocomplete="off">
+        <button type="submit" aria-label="{% if fa %}جست‌وجو{% else %}Search{% endif %}">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.2 15.2 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
         </button>
       </form>
@@ -35,28 +36,34 @@
     </div>
     <div class="site-footer-bottom">
       <div class="site-footer-meta">
-        <p class="site-footer-copy">&copy; {{ site.time | date: '%Y' }} Kaveh Rezaei Shiraz</p>
+        <p class="site-footer-copy">&copy; {{ site.time | date: '%Y' }} {% if fa %}{{ site.author.name }}{% else %}Kaveh Rezaei Shiraz{% endif %}</p>
         {% unless page.url == '/' %}
         <p class="site-footer-updated"><bdi lang="fa" dir="rtl">آخرین به‌روزرسانی: {% include jalali-date.html date=site.time %}</bdi></p>
         {% endunless %}
       </div>
       <div class="site-footer-columns">
-        <nav aria-label="Sites">
+        <nav aria-labelledby="footer-pages">
+          <h2 class="site-footer-heading" id="footer-pages">{% if fa %}صفحه‌ها{% else %}Pages{% endif %}</h2>
           <ul class="site-footer-col">
-            <li><a href="https://www.theuiaa.org/">UIAA</a></li>
-            <li><a href="https://skimo.info/">Ski mountaineering</a></li>
-            <li><a href="https://climbingschool.ir/">Tehran Climbing School</a></li>
-            <li><a href="https://iceclimbing.sport/">UIAA Ice Climbing</a></li>
-            <li><a href="https://ismf-ski.com/">ISMF</a></li>
+            {% for item in site.data.navigation %}
+            <li><a href="{{ item.url | relative_url }}">{% if fa %}{{ item.fa }}{% else %}{{ item.en }}{% endif %}</a></li>
+            {% endfor %}
           </ul>
         </nav>
-        <nav aria-label="Pages">
+        <nav aria-labelledby="footer-projects">
+          <h2 class="site-footer-heading" id="footer-projects">{% if fa %}پروژه‌ها{% else %}Projects{% endif %}</h2>
           <ul class="site-footer-col">
-            <li><a href="{{ '/' | relative_url }}">Home</a></li>
-            <li><a href="{{ '/#about' | relative_url }}">About</a></li>
-            <li><a href="{{ '/#professional' | relative_url }}">Work</a></li>
-            <li><a href="{{ '/notes/' | relative_url }}">Notes</a></li>
-            <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+            {% for project in site.data.projects %}{% unless project.group == "external" %}
+            <li><a href="{{ project.url }}" rel="noopener"><bdi lang="en">{{ project.name }}</bdi></a></li>
+            {% endunless %}{% endfor %}
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-external">
+          <h2 class="site-footer-heading" id="footer-external">{% if fa %}منابع بیرونی{% else %}External resources{% endif %}</h2>
+          <ul class="site-footer-col">
+            {% for project in site.data.projects %}{% if project.group == "external" %}
+            <li><a href="{{ project.url }}" rel="noopener"><bdi lang="en">{{ project.name }}</bdi></a></li>
+            {% endif %}{% endfor %}
           </ul>
         </nav>
       </div>

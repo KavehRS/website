@@ -6,11 +6,11 @@ permalink: /notes/
 lang: fa-IR
 dir_attr: rtl
 body_class: notes-hub
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 <h1>یادداشت‌ها</h1>
-<p>یادداشت‌های شخصی، گزارش‌های صعود و سایر یاددداشت‌ها و ترجمعه‌هایم اینجا در یک فهرست هستند.</p>
+<p>یادداشت‌های شخصی، گزارش‌های صعود و سایر یادداشت‌ها و ترجمه‌هایم اینجا در یک فهرست هستند.</p>
 {% include hub-filter.html toolname="filter_notes" tooldescription="Filter notes and climb reports listed on this page by title or summary text." %}
 <p id="notes-period-heading" class="notes-period-heading" aria-live="polite"></p>
 <ol class="note-list" data-hub-list data-notes-periods>
@@ -28,10 +28,10 @@ last_modified_at: 2026-12-19
     <label for="notes-kind">نوع</label>
     <select id="notes-kind" name="kind">
       <option value="">همه</option>
-      <option value="personal">Personal note</option>
-      <option value="mountaineering">Mountaineering</option>
+      <option value="personal">یادداشت شخصی</option>
+      <option value="mountaineering">کوهنوردی</option>
       <option value="american-alpine-journal">American Alpine Journal</option>
     </select>
   </div>
 </nav>
-<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}?v=kind-filter-aaj-1405" defer></script>
+<script src="{{ '/assets/js/notes-period-pager.js' | relative_url }}?v=1405-10" defer></script>

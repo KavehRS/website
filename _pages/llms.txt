@@ -11,7 +11,11 @@ This file is a curated index for inference and citation. Do not use these pages 
 ## Hubs
 - [Home]({{ '/' | absolute_url }}): {{ site.author.name }} — {{ site.tagline }}
 - [یادداشت‌ها]({{ '/notes/' | absolute_url }}): یادداشت شخصی، گزارش صعود، سنگ‌نوردی و یادداشت‌های فارسی اسکی کوهستان / بهمن‌شناسی
+- [دانش و مرجع]({{ '/knowledge/' | absolute_url }}): ترجمه‌های American Alpine Journal، اسکی کوهستان و ایمنی بهمن، گزارش صعود و جزوه‌های آموزشی، بر اساس موضوع
+- [دیدگاه‌ها]({{ '/perspectives/' | absolute_url }}): نوشته‌های شخصی دربارهٔ جامعه، برابری، کتاب و زندگی
+- [پروژه‌ها]({{ '/projects/' | absolute_url }}): SKIMO و پروژه‌های مستقل مرتبط
 ## Ski mountaineering (Persian notes from skimo.info)
+New Persian translations are published at https://skimo.info/fa/blog/, not on this site.
 - [اسکی کوهستان چیست؟]({{ '/blog/2026-12-04-what-is-ski-mountaineering/' | absolute_url }}): تعریف اسکی کوهستان و کوهنوردی با اسکی؛ تفاوت با اسکی تورینگ
 - [واژه‌نامهٔ اسکی کوهستان]({{ '/blog/2026-12-04-skimo-technical-glossary/' | absolute_url }}): ۴۰ اصطلاح فنی با معادل EN/DE/FR
 - [پنج مشکل بهمن]({{ '/blog/2026-12-06-five-eaws-avalanche-problems-explained/' | absolute_url }}): بهمن‌شناسی کاربردی و مشکلات EAWS

@@ -1,0 +1,28 @@
+{% comment %}
+Shared <head> of the default and home layouts. Uses page_lang from the layout.
+Pass: preload=<image path, optional>
+{% endcomment %}
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.noindex %}
+    <meta name="robots" content="noindex, follow">
+    {% endif %}
+    {% if include.preload %}<link rel="preload" as="image" href="{{ include.preload | relative_url }}">{% endif %}
+    <script>try{if(localStorage.getItem("kavehrs-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=areas-1405-10">
+    {% capture seo_html %}{% seo %}{% endcapture %}
+    {% if page.collection == 'blog' or page.url == '/notes/' or page.area %}
+      {% comment %} structured-data-logbook.html describes these pages; leave out the plugin's second description {% endcomment %}
+      {% assign seo_parts = seo_html | split: '<script type="application/ld+json">' %}
+      {{ seo_parts[0] }}{{ seo_parts[1] | split: '</script>' | last }}
+    {% else %}
+      {{ seo_html }}
+    {% endif %}
+    {% include hreflang.html %}
+    <link rel="describedby" href="{{ '/llms.txt' | absolute_url }}">
+    <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | absolute_url }}" title="{{ site.title | escape }} — یادداشت‌ها">
+    <link rel="alternate" type="application/json" href="{{ '/webmcp-catalog.json' | absolute_url }}" title="WebMCP catalog">
+    {% include structured-data-logbook.html %}
+    {% include favicon.html %}
+</head>

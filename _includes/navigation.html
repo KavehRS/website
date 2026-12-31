@@ -1,7 +1,7 @@
-<nav id="site-nav" class="site-nav" aria-label="Primary">
-  <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
-  <a href="{% if page.url == '/' %}#about{% else %}{{ '/#about' | relative_url }}{% endif %}">About</a>
-  <a href="{% if page.url == '/' %}#professional{% else %}{{ '/#professional' | relative_url }}{% endif %}">Work</a>
-  <a href="{{ '/notes/' | relative_url }}" {% if page.url == '/notes/' or page.collection == 'blog' %}aria-current="page"{% endif %}>Notes</a>
-  <a href="{{ '/contact/' | relative_url }}" {% if page.url == '/contact/' %}aria-current="page"{% endif %}>Contact</a>
+<nav id="site-nav" class="site-nav" aria-label="{% if page_dir == 'rtl' %}منوی اصلی{% else %}Primary{% endif %}">
+  {% for item in site.data.navigation %}
+  {% assign nav_current = nil %}
+  {% if page.url == item.url %}{% assign nav_current = "page" %}{% elsif item.url == '/notes/' and page.collection == 'blog' %}{% assign nav_current = "true" %}{% endif %}
+  <a href="{% if page.url == '/' and item.url contains '#' %}{{ item.url | remove_first: '/' }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if nav_current %} aria-current="{{ nav_current }}"{% endif %}>{% if page_dir == 'rtl' %}{{ item.fa }}{% else %}{{ item.en }}{% endif %}</a>
+  {% endfor %}
 </nav>

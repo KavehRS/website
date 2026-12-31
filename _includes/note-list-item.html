@@ -12,10 +12,12 @@ Pass: post=<document>
 {% endif %}
 <li data-note-kind="{{ note_kind_attr }}">
   <div class="note-meta">
-    {% if note_label == "American Alpine Journal" or note_label == "Mountaineering" or note_label == "Personal note" %}
-    <span dir="ltr" lang="en">{{ note_label }}</span>
+    {% if page.dir_attr == "rtl" and note_kind_attr == "mountaineering" %}
+    <span>کوهنوردی</span>
+    {% elsif page.dir_attr == "rtl" and note_kind_attr == "personal" %}
+    <span>یادداشت شخصی</span>
     {% else %}
-    <span>{{ note_label }}</span>
+    <span dir="ltr" lang="en">{{ note_label }}</span>
     {% endif %}
     {% if include.post.date %}
     <time datetime="{{ include.post.date | date_to_xmlschema }}">{% include jalali-date.html date=include.post.date %}</time>

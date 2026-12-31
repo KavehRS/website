@@ -1,0 +1,18 @@
+{% comment %}
+Sets note_topic for a blog post: aaj, ski, climbs, society, or life (_data/topics.yml).
+Pass: post=<document>
+{% endcomment %}
+{% assign nt_post = include.post %}
+{% assign note_topic = "life" %}
+{% assign nt_stem = nt_post.path | split: "/" | last | split: "." | first %}
+{% if nt_post.tags contains "American Alpine Journal" %}
+  {% assign note_topic = "aaj" %}
+{% elsif nt_post.translation_of.url contains "skimo.info" %}
+  {% assign note_topic = "ski" %}
+{% elsif nt_post.tags contains "Mountaineering" %}
+  {% unless site.data.topics.personal_notes contains nt_stem %}{% assign note_topic = "climbs" %}{% endunless %}
+{% else %}
+  {% for tag in site.data.topics.society_tags %}
+    {% if nt_post.tags contains tag %}{% assign note_topic = "society" %}{% endif %}
+  {% endfor %}
+{% endif %}

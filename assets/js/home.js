@@ -11,7 +11,7 @@
       themeBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
       themeBtn.setAttribute(
         "aria-label",
-        isDark ? "Switch to light theme" : "Switch to dark theme"
+        themeBtn.getAttribute(isDark ? "data-label-light" : "data-label-dark")
       );
     }
 

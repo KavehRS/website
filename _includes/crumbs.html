@@ -1,0 +1,6 @@
+<nav class="crumbs" aria-label="مسیر صفحه">
+  <small>
+    <a href="{{ '/' | relative_url }}">خانه</a>
+    {% if page.collection == 'blog' %}· <a href="{{ '/notes/' | relative_url }}">یادداشت‌ها</a>{% else %}· <span aria-current="page">{{ page.heading | default: page.title }}</span>{% endif %}
+  </small>
+</nav>

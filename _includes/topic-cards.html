@@ -1,0 +1,11 @@
+{% comment %}
+Published notes of one topic with their summaries, newest first.
+Pass: topic=<key of _data/topics.yml>
+{% endcomment %}
+{% assign tc_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
+<ol class="note-list">
+  {% for post in tc_notes %}
+    {% include note-topic.html post=post %}
+    {% if note_topic == include.topic %}{% include note-list-item.html post=post %}{% endif %}
+  {% endfor %}
+</ol>

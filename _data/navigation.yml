@@ -1,0 +1,9 @@
+# Primary navigation, footer page links, and the 404 page.
+# Labels follow the language of the page that shows them.
+- { url: /, en: Home, fa: خانه }
+- { url: "/#about", en: About, fa: دربارهٔ من }
+- { url: /knowledge/, en: Knowledge, fa: دانش و مرجع }
+- { url: /perspectives/, en: Perspectives, fa: دیدگاه‌ها }
+- { url: /notes/, en: Notes, fa: یادداشت‌ها }
+- { url: /projects/, en: Projects, fa: پروژه‌ها }
+- { url: /contact/, en: Contact, fa: تماس }
