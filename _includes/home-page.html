@@ -27,6 +27,31 @@ Notes list renders dynamically from site.blog (non-redirect entries).
   </p>
 </section>
 
+<section class="band band-sand band-compact" id="explore">
+  <div class="band-inner">
+    <h2>What you&rsquo;ll find here</h2>
+    <ul class="area-list">
+      <li>
+        <h3><a href="#about">About me</a> <span lang="fa" dir="rtl">دربارهٔ من</span></h3>
+        <p>Who I am, what I work on, and what I do outdoors.</p>
+      </li>
+      <li>
+        <h3><a href="{{ '/knowledge/' | relative_url }}">Knowledge</a> <span lang="fa" dir="rtl">دانش و مرجع</span></h3>
+        <p>In Persian: American Alpine Journal translations, avalanche safety, climb reports, and training material.</p>
+      </li>
+      <li>
+        <h3><a href="{{ '/perspectives/' | relative_url }}">Perspectives</a> <span lang="fa" dir="rtl">دیدگاه‌ها</span></h3>
+        <p>In Persian: society, equality, books, and everyday life.</p>
+      </li>
+      <li>
+        <h3><a href="{{ '/projects/' | relative_url }}">Projects</a> <span lang="fa" dir="rtl">پروژه‌ها</span></h3>
+        <p>SKIMO, Tehran Climbing School, and related websites.</p>
+      </li>
+    </ul>
+    <p class="section-more"><a href="{{ '/notes/' | relative_url }}">All notes, newest first &rarr;</a></p>
+  </div>
+</section>
+
 <section class="band band-light" id="about">
   <div class="band-inner">
     <p class="eyebrow eyebrow-pine">About</p>
@@ -40,6 +65,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
           alt="کاوه رضائی‌شیراز با لپ‌تاپ روی یال کوهستانی بالای ابرها."
           width="400"
           height="400"
+          loading="lazy"
           decoding="async">
       </figure>
 
@@ -62,7 +88,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
           <span class="interest-index">03</span>
           <div>
             <h3>Mountains</h3>
-            <p>I&rsquo;m a mountaineer and climber &mdash; drawn to high ridges, rock climbing, ice climbing, dry tooling, and <a href="{{ 'https://Skimo.info' | relative_url }}">Ski Mountaineering</a>.</p>
+            <p>I&rsquo;m a mountaineer and climber &mdash; drawn to high ridges, rock climbing, ice climbing, dry tooling, and <a href="https://skimo.info/">Ski Mountaineering</a>.</p>
           </div>
         </li>
       </ol>
@@ -115,6 +141,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
             alt="یخ‌نوردی روی آبشار یخی خور؛ دو نفر از پایین مسیر را نگاه می‌کنند."
             width="650"
             height="863"
+            loading="lazy"
             decoding="async">
         </a>
         <figcaption><a href="{{ '/blog/2023-01-05-ice-climbing-khor-5/' | relative_url }}">یخ‌نوردی خور</a></figcaption>
@@ -126,6 +153,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
             alt="دیوارهٔ سنگ‌نوردی فشند با مسیرهای علامت‌گذاری‌شده روی سنگ."
             width="1280"
             height="960"
+            loading="lazy"
             decoding="async">
         </a>
         <figcaption><a href="{{ '/blog/2022-06-15-fashand-climbing-routes/' | relative_url }}">مسیرهای سنگ‌نوردی فشند</a></figcaption>
@@ -137,6 +165,7 @@ Notes list renders dynamically from site.blog (non-redirect entries).
             alt="کوهنوردان با کوله در مسیر برفی میان درختان به‌سوی پناهگاه پلنگچال."
             width="837"
             height="491"
+            loading="lazy"
             decoding="async">
         </a>
         <figcaption><a href="{{ '/blog/2024-02-02-palangchal-shelter/' | relative_url }}">مسیر زمستانی پلنگچال</a></figcaption>
@@ -161,5 +190,22 @@ Notes list renders dynamically from site.blog (non-redirect entries).
     {% else %}
     <p class="project-empty">Notes will appear here when they are published.</p>
     {% endif %}
+  </div>
+</section>
+
+<section class="band band-light band-compact" id="projects">
+  <div class="band-inner">
+    <p class="eyebrow eyebrow-pine">Projects</p>
+    <h2>Projects</h2>
+    <p class="lede lede-muted">Each of these is a website of its own.</p>
+    <ul class="practice-list">
+      {% for project in site.data.projects %}{% unless project.group == "external" %}
+      <li>
+        <h3><a href="{{ project.url }}" rel="noopener">{{ project.name }}</a></h3>
+        <p>{{ project.description_en }}</p>
+      </li>
+      {% endunless %}{% endfor %}
+    </ul>
+    <p class="section-more"><a href="{{ '/projects/' | relative_url }}">About these projects &rarr;</a></p>
   </div>
 </section>

@@ -1,0 +1,27 @@
+# Topics that /knowledge/, /perspectives/, and the topic link on each note use.
+# _includes/note-topic.html picks the topic of a note from its tags and source,
+# so notes need no extra front matter. /notes/ lists every note and does not
+# depend on this file.
+aaj:
+  title: American Alpine Journal
+  lang: en
+  url: "/knowledge/#aaj"
+ski:
+  title: اسکی کوهستان و ایمنی بهمن
+  url: "/knowledge/#ski"
+climbs:
+  title: گزارش صعود و سنگ‌نوردی
+  url: "/knowledge/#climbs"
+society:
+  title: جامعه و برابری
+  url: "/perspectives/#society"
+life:
+  title: زندگی و تجربه
+  url: "/perspectives/#life"
+
+# Tags that put a personal note under "society"; other personal notes go to "life"
+society_tags: [حقوق زنان, زنان, سیاست]
+
+# Personal notes that carry a mountaineering tag (file name without .md)
+personal_notes:
+  - 2026-08-18-mountaineering-return-knowledge

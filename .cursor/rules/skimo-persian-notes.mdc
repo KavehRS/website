@@ -7,9 +7,11 @@ alwaysApply: true
 
 Standing decisions stated by the site owner (Kaveh Rezaei Shiraz, https://www.kavehrs.com) on 2026-12-04. These apply to **every** Persian translation of `skimo.info` content published on `kavehrs.com`. Full operational workflow and reference tables live in `docs/skimo-persian-notes-workflow.md`.
 
-## 1. Mandatory Persian edition under `/notes/`
+**Where translations go (owner decision, 2026-12-27):** new Persian translations are published in the Persian journal of SKIMO (`_posts/fa/` in `Alpinschool/skimo.info`, URL `https://skimo.info/fa/blog/<slug>/`), not in `_blog/` here. The queue dated 2027-01-01 to 2027-11-30 moved there; see `docs/migrations/2026-12-skimo-fa/`. Never add a translation to both sites. Translations already published here stay at their URLs, and sections 3 to 6 keep applying to them. File shape and front matter for new translations: `docs/CONTENT-AUTHORING.md` in the skimo.info repo.
 
-- Every article, guide, and glossary entry published on `https://skimo.info` gets a Persian translation published as a note in `_blog/YYYY-MM-DD-<slug>.md` (URL `/blog/YYYY-MM-DD-<slug>/`, listed on `https://www.kavehrs.com/notes/`).
+## 1. Mandatory Persian edition
+
+- Every article, guide, and glossary entry published on `https://skimo.info` gets a Persian translation, published on `https://skimo.info/fa/`.
 - Do not invent legal data, credentials, or expert reviewers. Operator is Kaveh Rezaei Shiraz (`https://www.kavehrs.com`).
 - Safety content without a credentialed reviewer MUST keep the `pending external expert review` flag and Mountain Safety Notice (`هشدار ایمنی کوهستان`), rendered as `در انتظار بازبینی متخصص مستقل (خارج از تیم تحریریه)` — never `متخصص مستقل خارجی` (which reads as "foreign/non-Iranian expert").
 

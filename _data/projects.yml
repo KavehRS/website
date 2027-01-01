@@ -1,0 +1,40 @@
+# Projects page, homepage, and footer.
+# group: owned | independent | collaboration | external
+# Add an entry only for a real project, with facts its own site states.
+- name: SKIMO
+  url: https://skimo.info/
+  group: owned
+  description: مرجع و مجلهٔ چندزبانهٔ اسکی کوهستان و اسکی تورینگ. بنیان‌گذار و ناشر آن هستم و ترجمه‌های فارسی تازه‌ام دربارهٔ اسکی کوهستان را هم آنجا منتشر می‌کنم.
+  description_en: A multilingual reference and journal on ski mountaineering and ski touring. I founded and publish it.
+  link: { url: "https://skimo.info/fa/blog/", title: مجلهٔ فارسی SKIMO }
+- name: ClimbingSchool.ir
+  title: مدرسهٔ کوهنوردی تهران
+  url: https://climbingschool.ir/
+  group: independent
+  description: آموزش و برنامه‌های صعود در ایران و خارج از ایران، با سه واحد تخصصی و یک کتابخانه.
+  description_en: Tehran Climbing School, with courses, climbing programmes, and a library.
+- name: Logbook.rocks
+  title: واحد آلپاین مدرسهٔ کوهنوردی تهران
+  url: https://logbook.rocks/
+  group: independent
+  description: کوهنوردی، یخ‌نوردی، درای‌تولینگ، صعودهای بلند و میکس، با بخش‌هایی برای دفترچهٔ مسیر، گزارش صعود و بایگانی تجربه.
+  description_en: The alpine unit of Tehran Climbing School, with sections for a route logbook, climb reports, and an archive.
+- name: Sport-Climbing.ir
+  title: واحد سنگ‌نوردی و صعود ورزشی مدرسهٔ کوهنوردی تهران
+  # sport-climbing.ir is not registered (NXDOMAIN, 2026-12-27); the live site has no hyphen
+  url: https://sportclimbing.ir/
+  group: independent
+  description: سنگ‌نوردی، دیواره‌نوردی و صعود ورزشی.
+  description_en: The rock and sport climbing unit of Tehran Climbing School.
+- name: UIAA
+  url: https://www.theuiaa.org/
+  group: external
+  description: فدراسیون جهانی کوهنوردی.
+- name: UIAA Ice Climbing
+  url: https://iceclimbing.sport/
+  group: external
+  description: وب‌سایت یخ‌نوردی UIAA.
+- name: ISMF
+  url: https://ismf-ski.com/
+  group: external
+  description: فدراسیون بین‌المللی اسکی کوهستان.

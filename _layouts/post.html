@@ -1,18 +1,11 @@
 ---
 layout: default
 ---
-{% if page.collection == 'blog' %}
-<nav class="crumbs" aria-label="مسیر صفحه" style="margin-bottom: 0.75rem;">
-  <small>
-    <a href="{{ '/' | relative_url }}">خانه</a>
-    · <a href="{{ '/notes/' | relative_url }}">یادداشت‌ها</a>
-  </small>
-</nav>
-{% endif %}
+{% if page.collection == 'blog' %}{% include crumbs.html %}{% endif %}
 
 <h1 class="post-headline">{{ page.title }}</h1>
 {% if page.date %}
-<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}"><small>{% include jalali-date.html date=page.date %}</small></time></p>
+<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}"><small>{% include jalali-date.html date=page.date %}</small></time>{% if page.collection == 'blog' %}{% include note-topic.html post=page %}{% assign topic = site.data.topics[note_topic] %} <small>· موضوع: <a href="{{ topic.url | relative_url }}"{% if topic.lang %} lang="{{ topic.lang }}"{% endif %}>{{ topic.title }}</a></small>{% endif %}</p>
 {% endif %}
 {% if page.translation_of %}
   {% assign orig_url = page.translation_of.url | default: page.translation_of %}
@@ -69,10 +62,3 @@ layout: default
 {% endif %}
 
 {% include related-links.html %}
-
-<!-- Comments only for posts -->
-{% if page.path contains '_posts' %}
-  {% if site.disqus-shortname %}
-    {% include disqus.html %}
-  {% endif %}
-{% endif %}

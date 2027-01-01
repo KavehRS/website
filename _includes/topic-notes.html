@@ -1,0 +1,20 @@
+{% comment %}
+Published notes of one topic, newest first. Sets topic_count.
+Pass: topic=<key of _data/topics.yml>, limit=<n, optional>
+{% endcomment %}
+{% assign tn_notes = site.blog | where_exp: "post", "post.layout != 'redirect'" | where_exp: "post", "post.date <= site.time" | sort: "date" | reverse %}
+{% assign topic_count = 0 %}
+<ol class="topic-list">
+  {% for post in tn_notes %}
+    {% include note-topic.html post=post %}
+    {% if note_topic == include.topic %}
+      {% assign topic_count = topic_count | plus: 1 %}
+      {% unless include.limit and topic_count > include.limit %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{% include jalali-date.html date=post.date %}</time>
+  </li>
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+</ol>

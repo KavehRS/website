@@ -1,0 +1,31 @@
+    {% if page.alternates and page.alternates.size > 0 %}
+      {% assign has_self_alt = false %}
+      {% assign self_hreflang = page_lang | split: '-' | first %}
+      {% for alt in page.alternates %}
+        {% if alt.lang and alt.href %}
+          {% if alt.lang == self_hreflang or alt.lang == page_lang %}
+            {% assign has_self_alt = true %}
+          {% endif %}
+          {% assign alt_href = alt.href %}
+          {% if alt_href contains 'https://skimo.info/en/' %}
+            {% assign alt_href = alt_href | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
+          {% endif %}
+    <link rel="alternate" hreflang="{{ alt.lang | escape }}" href="{{ alt_href | escape }}">
+        {% endif %}
+      {% endfor %}
+      {% unless has_self_alt %}
+    <link rel="alternate" hreflang="{{ self_hreflang | escape }}" href="{{ page.url | absolute_url }}">
+      {% endunless %}
+    {% comment %} Only skimo.info links back; other sources do not, so hreflang would be one-sided {% endcomment %}
+    {% elsif page.translation_of.url contains 'https://skimo.info/' %}
+      {% assign self_hreflang = page_lang | split: '-' | first %}
+      {% assign orig_url = page.translation_of.url | default: page.translation_of %}
+      {% if orig_url contains 'https://skimo.info/en/' %}
+        {% assign orig_url = orig_url | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
+      {% endif %}
+      {% assign orig_lang = page.translation_of.lang | default: 'en' %}
+      {% if orig_url and orig_url != '' %}
+    <link rel="alternate" hreflang="{{ self_hreflang | escape }}" href="{{ page.url | absolute_url }}">
+    <link rel="alternate" hreflang="{{ orig_lang | escape }}" href="{{ orig_url | escape }}">
+      {% endif %}
+    {% endif %}

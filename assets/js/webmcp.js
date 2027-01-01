@@ -40,7 +40,7 @@
   function allowedPath(path, catalog) {
     if (!path || typeof path !== 'string' || path.charAt(0) !== '/') return false;
     if (path.indexOf('//') !== -1 || path.indexOf('\\') !== -1) return false;
-    if (path === '/' || path === '/notes/' || path === '/blog/') return true;
+    if (path === '/' || path === '/notes/' || path === '/blog/' || path === '/knowledge/' || path === '/perspectives/' || path === '/projects/') return true;
     var lists = allNotes(catalog);
     for (var i = 0; i < lists.length; i++) {
       if (lists[i].url === path) return true;

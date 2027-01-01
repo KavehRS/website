@@ -30,7 +30,7 @@ Instagram agent: `.cursor/agents/instagram.md`
 5. Images in `assets/blog/YYYY-MM-DD-<slug>/` matching the URL path (`.gitkeep` if photos come later)
 6. Body from the template sections — rewrite all prose; never ship placeholders like `{{عنوان}}`
 7. Hub `/notes/` only; related UI = `یادداشت‌های مرتبط :` + flat list matched by shared tags. Do not recreate `/tech/`
-8. Homepage `/` lists the newest notes from `site.blog` via `_includes/home-latest.html`, linking to `/notes/` — do **not** hardcode teasers in `index.md`
+8. Homepage `/` lists the newest notes from `site.blog` via `_includes/home-page.html`, linking to `/notes/` — do **not** hardcode teasers in `index.md`
 9. If `image:` is set, the post layout shows it at the top of the note (and as OG cover)
 10. `bundle exec jekyll build` must succeed; `_drafts/` must not appear in `_site/`. Do not republish `_drafts/`
 

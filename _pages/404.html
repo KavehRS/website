@@ -7,4 +7,9 @@ sitemap: false
 ---
 
 <h1>صفحه پیدا نشد</h1>
-<p>صفحه‌ای که دنبالش هستید وجود ندارد. به <a href="{{ '/' | relative_url }}">صفحه اصلی</a> برگردید.</p>
+<p>صفحه‌ای که دنبالش هستید وجود ندارد. به <a href="{{ '/' | relative_url }}">صفحهٔ اصلی</a> برگردید یا یکی از این بخش‌ها را باز کنید:</p>
+<ul>
+  {% for item in site.data.navigation %}{% unless item.url == '/' or item.url contains '#' %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.fa }}</a></li>
+  {% endunless %}{% endfor %}
+</ul>

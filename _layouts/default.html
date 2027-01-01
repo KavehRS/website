@@ -12,54 +12,10 @@ layout: compress
 {% endif %}
 <html lang="{{ page_lang }}" dir="{{ page_dir }}">
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    {% if page.noindex %}
-    <meta name="robots" content="noindex, follow">
-    {% endif %}
-    <script>try{if(localStorage.getItem("kavehrs-theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
-    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=aaj-notes-1405">
-    {% seo %}
-    {% if page.alternates and page.alternates.size > 0 %}
-      {% assign has_self_alt = false %}
-      {% assign self_hreflang = page_lang | split: '-' | first %}
-      {% for alt in page.alternates %}
-        {% if alt.lang and alt.href %}
-          {% if alt.lang == self_hreflang or alt.lang == page_lang %}
-            {% assign has_self_alt = true %}
-          {% endif %}
-          {% assign alt_href = alt.href %}
-          {% if alt_href contains 'https://skimo.info/en/' %}
-            {% assign alt_href = alt_href | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
-          {% endif %}
-    <link rel="alternate" hreflang="{{ alt.lang | escape }}" href="{{ alt_href | escape }}">
-        {% endif %}
-      {% endfor %}
-      {% unless has_self_alt %}
-    <link rel="alternate" hreflang="{{ self_hreflang | escape }}" href="{{ page.url | absolute_url }}">
-      {% endunless %}
-    {% elsif page.translation_of %}
-      {% assign self_hreflang = page_lang | split: '-' | first %}
-      {% assign orig_url = page.translation_of.url | default: page.translation_of %}
-      {% if orig_url contains 'https://skimo.info/en/' %}
-        {% assign orig_url = orig_url | replace: 'https://skimo.info/en/', 'https://skimo.info/' %}
-      {% endif %}
-      {% assign orig_lang = page.translation_of.lang | default: 'en' %}
-      {% if orig_url and orig_url != '' %}
-    <link rel="alternate" hreflang="{{ self_hreflang | escape }}" href="{{ page.url | absolute_url }}">
-    <link rel="alternate" hreflang="{{ orig_lang | escape }}" href="{{ orig_url | escape }}">
-      {% endif %}
-    {% endif %}
-    <link rel="describedby" href="{{ '/llms.txt' | absolute_url }}">
-    <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | absolute_url }}" title="{{ site.title | escape }} — یادداشت‌ها">
-    <link rel="alternate" type="application/json" href="{{ '/webmcp-catalog.json' | absolute_url }}" title="WebMCP catalog">
-    {% include structured-data-logbook.html %}
-    {% include favicon.html %}
-</head>
+{% include head.html %}
 
 <body class="site-page{% if page.body_class %} {{ page.body_class }}{% endif %}">
-    <a class="skip-link" href="#content">Skip to content</a>
+    <a class="skip-link" href="#content">{% if page_dir == 'rtl' %}رفتن به متن اصلی{% else %}Skip to content{% endif %}</a>
     {% include site-header.html %}
 
     <main id="content"{% if page.main_class %} class="{{ page.main_class }}"{% endif %}>
@@ -71,7 +27,7 @@ layout: compress
     {% include site-footer.html %}
 
     {% include analytics.html %}
-    <script src="{{ '/assets/js/home.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/home.js' | relative_url }}?v=1405-10" defer></script>
     <script src="{{ '/assets/js/webmcp.js' | relative_url }}" defer></script>
 </body>
 
